@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/cover.svg" width="100%" alt="Folkbench MCP">
+<img src="docs/cover.svg" width="100%" alt="Folkbench MCP · 日報、API 中継サービスの比較、エージェントスキル">
 
 [![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
@@ -10,56 +10,25 @@
 
 </div>
 
-# Folkbench MCP · AI API の実測データ、料金比較、日報
+# Folkbench MCP サーバー
 
-**可用率がどちらも 100% なら、長時間のコーディングにはどの経路を選ぶべきでしょうか。**
+この MCP サーバー（Model Context Protocol、stdio）はローカルで動作します。8 つの読み取り専用ツールで [Folkbench](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-home) の公開データを参照できます。推論リクエストの中継や新たな測定は行いません。
 
-[Folkbench](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-home) は AI モデルを提供する API 中継サービスの評価サイトです。同じモデルでも、事業者や料金グループによって結果は変わります。可用率、安定性、応答時間、検体数と料金をまとめて比較できます。
-
-Folkbench MCP は Model Context Protocol を使って、Codex や Claude Code などのローカルクライアントから公開データを調べるためのツールです。
+[Claude Code](docs/clients.md#claude-code)、[Codex](docs/clients.md#codex)、[Cursor](docs/clients.md#cursor)、[VS Code](docs/clients.md#vs-code) から接続できます。
 
 > GPT-6.3 Astra の最新の日報を調べて。可用率、安定性、検体数を並べ、料金が不明な項目と出典を示して。
 
 登録とメール認証を済ませてから、[マイページ](https://folkbench.com/ja/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-keys#keys)でキーを作成してください。公開ランキングはログインせずに閲覧できます。
 
-## 目的別の入口
-
-- モデルを扱うサービスを探すなら[中継サービス一覧](https://folkbench.com/ja/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stations)と[比較ページ](https://folkbench.com/ja/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-compare)。
-- 長時間の処理なら[安定性](https://folkbench.com/ja/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stability)、[応答速度](https://folkbench.com/ja/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-latency)、[セッション費用](https://folkbench.com/ja/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-cost)。
-- 判定条件や実験の詳細は[評価方法](https://folkbench.com/ja/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-methods)、[ブログ](https://folkbench.com/ja/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-blog)、[研究論文](https://folkbench.com/ja/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-research)。
-
-[クイックテスト](https://folkbench.com/ja/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-quick-test)で自分の接続先も確認できます。ゲストは1日2回、[登録してログイン](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)すると1日5回です。MCP とは別枠です。
-
-## 公開データで確かめる
-
-[2026年12月21日の記録](https://folkbench.com/data/v1/daily/2026-12-21.json)には、[GPT-6.3 Astra](https://folkbench.com/ja/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-model) の実測値を持つ8社が掲載されています。次の2件は当時の順位とグループ名です。
-
-| サービスとグループ | 可用率 | 検体数 | 安定性 | プローブ一致数 | 入力 / 出力 |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| #2 [AiCode](https://folkbench.com/ja/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-aicode) · `018 OpenAI 不降智` | 100% | 48 | 84.81% | 19/30 | 1.44 / 7.20 |
-| #3 [Khala](https://folkbench.com/ja/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-khala) · `GPT 高速稳定组` | 100% | 47 | 90.82% | 19/30 | 1.60 / 8.00 |
-
-単価は100万トークン当たりの人民元です。入力10万、出力2万トークンなら AiCode は **0.288元**、Khala は **0.320元**。キャッシュ割引、再試行、追加費用は含みません。
-
-安定性は Khala が 6.01 ポイント上回りました。測定期間には30分のずれがあり、各グループの検体は50件未満です。中断で損失が出る作業なら、実際のタスクを両方で試す価値があります。19/30 という一致数だけでモデルの入れ替えは判断できません。
-
-記録のバージョン `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
-
-`compare_relays` の引数例です。30日を過ぎた場合は上記の記録をご覧ください。
-
-```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
-```
-
 <a id="quickstart"></a>
 
-## 接続方法
+## Claude Code、Codex、Cursor、VS Code の MCP 設定
 
 1. [Folkbench に登録](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)してメールを認証します。「マイページ → アクセスキー」でキーを作成します。表示は一度だけです。
 2. Node.js 22.18+ または 24 LTS を用意し、リポジトリをダウンロードして展開します。クライアントが参照できる環境変数 `FOLKBENCH_MCP_KEY` にキーを保存します。
 3. 設定例のパスを実際の絶対パスに変更し、クライアントを再起動します。モデル提供元の API キーは不要です。秘密情報をチャットやリポジトリに載せないでください。
 
-[Codex · Claude Code · Cursor · VS Code](docs/clients.md)
+[Codex · Claude Code · Cursor · VS Code](docs/clients.md#setup)
 
 Codex の `~/.codex/config.toml` に追加する設定です。
 
@@ -86,6 +55,41 @@ env_vars = ["FOLKBENCH_MCP_KEY"]
 必要なフォルダーを丸ごと配置すると、[日報](skills/folkbench-daily/SKILL.md)、[料金と品質の比較](skills/folkbench-compare/SKILL.md)、[論文検索](skills/folkbench-research/SKILL.md)を利用できます。
 
 [Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+## LLM API の料金・応答速度・安定性を比較
+
+Claude、GPT、Gemini の各モデルについて、事業者や料金グループごとに可用率、安定性、応答時間、料金を比較できます。
+
+**可用率がどちらも 100% なら、長時間のコーディングにはどちらを選びますか？** [GPT の日報の例](#comparison)では、推定料金の差はわずか 0.032 元でしたが、安定性には 6.01 ポイントの差がありました。
+
+- モデルを扱うサービスを探すなら[中継サービス一覧](https://folkbench.com/ja/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stations)と[比較ページ](https://folkbench.com/ja/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-compare)。
+- 長時間の処理なら[安定性](https://folkbench.com/ja/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stability)、[応答速度](https://folkbench.com/ja/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-latency)、[セッション費用](https://folkbench.com/ja/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-cost)。
+- 判定条件や実験の詳細は[評価方法](https://folkbench.com/ja/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-methods)、[ブログ](https://folkbench.com/ja/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-blog)、[研究論文](https://folkbench.com/ja/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-research)。
+
+[クイックテスト](https://folkbench.com/ja/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-quick-test)で自分の接続先も確認できます。ゲストは1日2回、[登録してログイン](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)すると1日5回です。MCP とは別枠です。
+
+<a id="comparison"></a>
+
+## GPT API の料金と安定性を日報で比較
+
+[2026年12月21日の記録](https://folkbench.com/data/v1/daily/2026-12-21.json)には、[GPT-6.3 Astra](https://folkbench.com/ja/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-model) の実測値を持つ8社が掲載されています。次の2件は当時の順位とグループ名です。
+
+| サービスとグループ | 可用率 | 検体数 | 安定性 | プローブ一致数 | 入力 / 出力 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| #2 [AiCode](https://folkbench.com/ja/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-aicode) · `018 OpenAI 不降智` | 100% | 48 | 84.81% | 19/30 | 1.44 / 7.20 |
+| #3 [Khala](https://folkbench.com/ja/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-khala) · `GPT 高速稳定组` | 100% | 47 | 90.82% | 19/30 | 1.60 / 8.00 |
+
+単価は100万トークン当たりの人民元です。入力10万、出力2万トークンなら AiCode は **0.288元**、Khala は **0.320元**。キャッシュ割引、再試行、追加費用は含みません。
+
+安定性は Khala が 6.01 ポイント上回りました。測定期間には30分のずれがあり、各グループの検体は50件未満です。中断で損失が出る作業なら、実際のタスクを両方で試す価値があります。19/30 という一致数だけでモデルの入れ替えは判断できません。
+
+記録のバージョン `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
+
+`compare_relays` の引数例です。30日を過ぎた場合は上記の記録をご覧ください。
+
+```json
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+```
 
 ## 公開時刻と利用上限
 

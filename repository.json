@@ -1,0 +1,30 @@
+{
+  "owner": "realMatthewhsu",
+  "name": "folkbench-mcp",
+  "visibility": "public",
+  "default_branch": "main",
+  "description": "中转站 · 按 Claude、GPT、Gemini 型号查看 AI 中转站排行榜，对比价格、可用率、稳定性和延迟。附 API 中转站推荐与评测、比价算例和降智检测记录。 ｜ MCP · Folkbench MCP Server for Claude Code, Codex, Cursor and VS Code. 8 read-only tools and 3 Agent Skills.",
+  "homepage": "https://folkbench.com",
+  "topics": [
+    "ai-api",
+    "api-relay",
+    "zhongzhuan",
+    "leaderboard",
+    "price-comparison",
+    "api-pricing",
+    "llm-api",
+    "llm-pricing",
+    "claude-api",
+    "openai-api",
+    "gemini",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "model-context-protocol",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "vscode"
+  ]
+}
