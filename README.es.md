@@ -4,63 +4,20 @@
 
 [![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/es/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[Ranking de API de IA](https://folkbench.com/es/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-rankings) · [Verificación de modelos](https://folkbench.com/es/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-arena) · [Crear cuenta](https://folkbench.com/register?lang=es&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-register) · [Conectar MCP](#quickstart)**
+**[Patrocinadores](#sponsors) · [Folkbench MCP](#mcp) · [Conectar MCP](#quickstart)**
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **Español** · [Русский](README.ru.md)
 
 </div>
 
-# Servidor MCP de Folkbench
+# Folkbench · Evaluación y precios de API de IA
 
-Este servidor local usa Model Context Protocol (MCP) mediante stdio. Sus ocho herramientas de solo lectura consultan los datos publicados por [Folkbench](https://folkbench.com/es/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-home). El servidor no reenvía solicitudes a los modelos ni ejecuta pruebas nuevas.
+[Folkbench](https://folkbench.com/es/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-home) evalúa servicios que dan acceso a Claude, GPT y Gemini mediante API. Elige el modelo exacto que usas en Claude Code, Codex o tu aplicación y compara la disponibilidad, la estabilidad, el tiempo hasta el primer token y los precios de cada grupo.
 
-Configura el servidor en [Claude Code](docs/clients.md#claude-code), [Codex](docs/clients.md#codex), [Cursor](docs/clients.md#cursor) o [VS Code](docs/clients.md#vs-code).
+[Ranking](https://folkbench.com/es/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-rankings) · [Comparar proveedores](https://folkbench.com/es/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-compare) · [Verificación de modelos](https://folkbench.com/es/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-arena) · [Prueba rápida](https://folkbench.com/es/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-quick-test) · [Estudios](https://folkbench.com/es/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-research)
 
-> Busca el último informe de Folkbench sobre GPT-6.3 Astra. Muestra disponibilidad, estabilidad y muestras en una tabla. Indica qué precios faltan y enlaza la fuente.
-
-Regístrate, verifica tu correo y crea una clave en el [panel personal](https://folkbench.com/es/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-keys#keys). Puedes consultar los rankings públicos sin iniciar sesión.
-
-<a id="quickstart"></a>
-
-## Configuración de MCP en Claude Code, Codex, Cursor y VS Code
-
-1. [Regístrate en Folkbench](https://folkbench.com/register?lang=es&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-register) y verifica tu correo. En **Panel personal → Claves de acceso**, crea una clave y guárdala de inmediato. Solo se muestra una vez.
-2. Descarga y descomprime el repositorio. Usa Node.js 22.18+ o 24 LTS. Guarda la clave en la variable de entorno `FOLKBENCH_MCP_KEY` que recibe tu cliente.
-3. Sustituye la ruta del ejemplo por la ruta absoluta del archivo y reinicia el cliente. No necesitas la clave del proveedor de IA. Mantén las credenciales fuera de chats y repositorios.
-
-[Codex · Claude Code · Cursor · VS Code](docs/clients.md#setup)
-
-Para Codex, agrega esta entrada a `~/.codex/config.toml`.
-
-```toml
-[mcp_servers.folkbench]
-command = "node"
-args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
-env_vars = ["FOLKBENCH_MCP_KEY"]
-```
-
-## Herramientas de solo lectura
-
-| Herramienta | Consulta |
-| --- | --- |
-| `get_daily_digest` | Cobertura, nuevas incorporaciones y artículos. Incluye hasta cinco servicios medidos si especificas un modelo. |
-| `get_station` | Modelos, grupos, seguridad de datos y condiciones de reembolso. |
-| `get_model_rankings` | Disponibilidad, estabilidad, latencia y costo estimado por sesión. |
-| `compare_relays` | Entre dos y cinco proveedores para un mismo modelo. |
-| `get_integrity` | Coincidencias, muestras y fecha de las pruebas del mismo grupo, modelo y protocolo directo. |
-| `get_prices` | Precios oficiales de referencia y tarifas por grupo, con moneda y unidad. |
-| `list_snapshots` | Fechas con archivos disponibles en los últimos 30 días. |
-| `search_content` | Artículos y estudios por idioma y palabra clave. |
-
-Para usar las habilidades de [informes diarios](skills/folkbench-daily/SKILL.md), [comparación](skills/folkbench-compare/SKILL.md) e [investigación](skills/folkbench-research/SKILL.md), coloca cada carpeta completa en el directorio correspondiente.
-
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
-
-## Precios, latencia y estabilidad de las API de IA
-
-Compara proveedores de API de Claude, GPT y Gemini. Elige un modelo y consulta la disponibilidad, la estabilidad, la latencia, el número de muestras y las tarifas de cada grupo.
-
-**Dos rutas tienen un 100 % de disponibilidad. ¿Cuál conviene para una tarde de programación?** En [este informe de GPT](#comparison), la diferencia de costo estimado fue de apenas 0,032 CNY y la de estabilidad fue de 6,01 puntos porcentuales.
+<details>
+<summary>Directorio, mediciones y metodología</summary>
 
 - Encuentra el modelo que usas en el [directorio](https://folkbench.com/es/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-stations) y [compara proveedores](https://folkbench.com/es/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-compare).
 - Para tareas largas, revisa la [estabilidad](https://folkbench.com/es/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-stability), la [latencia](https://folkbench.com/es/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-latency) y el [costo por sesión](https://folkbench.com/es/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-cost).
@@ -68,9 +25,41 @@ Compara proveedores de API de Claude, GPT y Gemini. Elige un modelo y consulta l
 
 Con la [prueba rápida](https://folkbench.com/es/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-quick-test) puedes evaluar tu propia conexión. Los visitantes tienen dos pruebas al día. Al [registrarte e iniciar sesión](https://folkbench.com/register?lang=es&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-register) tienes cinco. El límite de MCP se cuenta por separado.
 
+</details>
+
+<a id="sponsors"></a>
+
+## Patrocinadores
+
+Estos proveedores apoyan a Folkbench y facilitaron las descripciones y ofertas. Consulta las condiciones vigentes en cada sitio. Los enlaces pueden generar comisiones. El patrocinio se muestra por separado de los resultados medidos.
+
+<table>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td><a href="https://folkbench.com/go/modelflare?source=readme_es"><b>Modelflare</b></a><br>Havenbyte LLC (EE. UU.) ofrece GPT, Claude, Gemini, Grok y más de 40 modelos de imagen y video. Admite rutas de respaldo y registra latencia, uso y costo. Algunos grupos de OpenAI compensan aciertos de caché inferiores al 65 %, 75 % u 85 %. Una primera recarga de US$20 o US$50 habilita GPT a 0,015× o Claude a 0,03×, respectivamente.</td>
+</tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme_es"><b>FluxLane</b></a><br>Puerta de enlace para equipos que usan GPT, Claude, Gemini, DeepSeek y GLM. Ofrece enrutamiento, rutas de respaldo e informes de evaluación. Empresas y universidades de China pueden solicitar contratos, facturas y transferencias bancarias. Tarifas desde 0,1× y US$2 de prueba para nuevos usuarios.</td>
+</tr>
+</table>
+
+El plan avanzado incluye un espacio en el README. [Registra tu servicio](https://folkbench.com/es/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-sponsors), guarda la información en chino e inglés y solicita la publicación. El equipo revisa y publica cada ficha manualmente.
+
+<a id="mcp"></a>
+
+## Folkbench MCP
+
+Pregunta en **Claude Code, Codex, Cursor o VS Code** qué ruta fue más estable y cuánto costaría para tu volumen de uso. Folkbench MCP consulta las mediciones y tarifas publicadas. Tu asistente compara, calcula y enlaza las fuentes.
+
 <a id="comparison"></a>
 
-## Precios y estabilidad de la API de GPT en un informe diario
+> Compara AiCode y Khala para GPT-6.3 Astra con Folkbench. ¿Qué grupo fue más estable? ¿Cuánto más pagaría por 100 000 tokens de entrada y 20 000 de salida?
+
+**Ejemplo de respuesta** · En el [archivo del 21 de diciembre de 2026](https://folkbench.com/data/v1/daily/2026-12-21.json), ambos grupos tuvieron un 100 % de disponibilidad. La estabilidad de `GPT 高速稳定组` de Khala fue del **90,82 %** (47 muestras). La de `018 OpenAI 不降智` de AiCode fue del **84,81 %** (48 muestras). El costo estimado sería de 0,320 y 0,288 CNY respectivamente, **0,032 CNY más por tarea** con Khala. Las ventanas difieren en 30 minutos. Se excluyen descuentos de caché, reintentos y cargos adicionales.
+
+<details>
+<summary>Ver mediciones, cálculo de costos y fuente</summary>
 
 El [archivo del 21 de diciembre de 2026](https://folkbench.com/data/v1/daily/2026-12-21.json) contiene mediciones de ocho proveedores para [GPT-6.3 Astra](https://folkbench.com/es/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-model). Estos dos conservan el puesto y el nombre de grupo originales.
 
@@ -91,13 +80,69 @@ Argumentos para `compare_relays`. Después de 30 días puedes revisar el archivo
 {"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
 ```
 
-## Actualización y límites
+</details>
+
+<a id="quickstart"></a>
+
+### Inicio rápido
+
+**[Descargar el código](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [Crear clave](https://folkbench.com/es/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-keys#keys)**
+
+[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+
+1. [Regístrate en Folkbench](https://folkbench.com/register?lang=es&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-register) y verifica tu correo. En **Panel personal → Claves de acceso**, crea una clave y guárdala de inmediato. Solo se muestra una vez.
+2. Descarga y descomprime el repositorio. Usa Node.js 22.18+ o 24 LTS. Guarda la clave en la variable de entorno `FOLKBENCH_MCP_KEY` que recibe tu cliente.
+3. Sustituye la ruta del ejemplo por la ruta absoluta del archivo. No necesitas la clave del proveedor de IA. Mantén las credenciales fuera de chats y repositorios.
+4. Reinicia tu cliente y pregunta «Según el último informe de Folkbench, ¿qué modelos Claude tienen mediciones y cuántos proveedores hay por modelo? Incluye la fecha y la fuente».
+
+<details>
+<summary>Codex · ~/.codex/config.toml</summary>
+
+Para Codex, agrega esta entrada a `~/.codex/config.toml`.
+
+```toml
+[mcp_servers.folkbench]
+command = "node"
+args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
+env_vars = ["FOLKBENCH_MCP_KEY"]
+```
+
+</details>
+
+El servidor local se conecta por stdio. Solo lee información publicada. No reenvía solicitudes a modelos, cambia la configuración ni ejecuta pruebas nuevas.
+
+<a id="tools"></a>
+
+<details>
+<summary>Ocho herramientas de solo lectura y habilidades</summary>
+
+| Herramienta | Consulta |
+| --- | --- |
+| `get_daily_digest` | Cobertura, nuevas incorporaciones y artículos. Incluye hasta cinco servicios medidos si especificas un modelo. |
+| `get_station` | Modelos, grupos, seguridad de datos y condiciones de reembolso. |
+| `get_model_rankings` | Disponibilidad, estabilidad, latencia y costo estimado por sesión. |
+| `compare_relays` | Entre dos y cinco proveedores para un mismo modelo. |
+| `get_integrity` | Coincidencias, muestras y fecha de las pruebas del mismo grupo, modelo y protocolo directo. |
+| `get_prices` | Precios oficiales de referencia y tarifas por grupo, con moneda y unidad. |
+| `list_snapshots` | Fechas con archivos disponibles en los últimos 30 días. |
+| `search_content` | Artículos y estudios por idioma y palabra clave. |
+
+Para usar las habilidades de [informes diarios](skills/folkbench-daily/SKILL.md), [comparación](skills/folkbench-compare/SKILL.md) e [investigación](skills/folkbench-research/SKILL.md), coloca cada carpeta completa en el directorio correspondiente.
+
+[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+</details>
+
+<details>
+<summary>Actualización y límites</summary>
 
 Telegram rota los modelos a las 10:00 y 18:00, hora de Pekín. MCP consulta el [archivo diario](https://folkbench.com/data/v1/daily.json) bajo demanda. La publicación se intenta a las 20:30. Si falla o los datos no cambian, se conserva la versión anterior. Consulta el [historial de fechas](https://folkbench.com/data/v1/history.json).
 
 Solo se comparan resultados publicados con una medida de disponibilidad y al menos tres muestras. El orden puede reflejar acuerdos comerciales y ajustes editoriales. Algunos precios carecen de mediciones. Al citar los datos, incluye Folkbench, fecha, versión y enlace al archivo.
 
 La primera versión es gratuita. Las tres claves activas por cuenta comparten 30 llamadas por minuto, 500 por día y tres simultáneas. El cupo diario se restablece a medianoche en Pekín. La conexión y la lista de herramientas no consumen cuota. Las llamadas aceptadas cuentan aunque fallen. El historial de 30 días excluye argumentos y respuestas.
+
+</details>
 
 [Telegram](https://t.me/+C_E8eL1ZevM4MTY9) · [QQ 203286875](https://qm.qq.com/q/71NzSTrPVK) · Código y habilidades bajo [Apache-2.0](LICENSE). Datos públicos bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se excluyen nombres, logotipos, imágenes de marca y materiales de terceros.
 

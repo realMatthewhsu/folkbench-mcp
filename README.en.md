@@ -4,81 +4,20 @@
 
 [![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/en/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[AI API rankings](https://folkbench.com/en/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-rankings) · [Model checks](https://folkbench.com/en/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-arena) · [Create an account](https://folkbench.com/register?lang=en&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-register) · [Connect MCP](#quickstart)**
+**[Sponsors](#sponsors) · [Folkbench MCP](#mcp) · [Set up MCP](#quickstart)**
 
 [简体中文](README.md) · **English** · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)
 
 </div>
 
-# Folkbench MCP Server
+# Folkbench · AI API benchmarks and pricing
 
-Use this local Model Context Protocol (MCP) server to read daily reports, compare API prices and find research published by [Folkbench](https://folkbench.com/en/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-home). It connects over stdio and comes with [eight read-only tools](#tools) and [three optional Agent Skills](#skills). It reads published results without routing inference requests or running new tests.
+[Folkbench](https://folkbench.com/en/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-home) benchmarks third-party API services that offer access to Claude, GPT and Gemini. Pick the exact model you use in Claude Code, Codex or your own application. Compare availability, stability, time to first token and prices for each provider’s service groups.
 
-Start the local server from [Claude Code](docs/clients.md#claude-code), [Codex](docs/clients.md#codex), [Cursor](docs/clients.md#cursor), or [VS Code](docs/clients.md#vs-code).
+[Rankings](https://folkbench.com/en/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-rankings) · [Compare providers](https://folkbench.com/en/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-compare) · [Model checks](https://folkbench.com/en/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-arena) · [Quick test](https://folkbench.com/en/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-quick-test) · [Research](https://folkbench.com/en/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-research)
 
-[Set up the MCP server](#quickstart) with a verified email and a key from your [personal dashboard](https://folkbench.com/en/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-keys#keys). You can browse the public rankings without signing in.
-
-<a id="quickstart"></a>
-
-## MCP setup for Claude Code, Codex, Cursor and VS Code
-
-1. [Register with Folkbench](https://folkbench.com/register?lang=en&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-register), verify your email and open **Personal dashboard → Access keys** from the account menu. Create a key for this device and save it immediately. You will only see it once.
-2. Download and extract the repository. Use Node.js 22.18+ or 24 LTS. No dependency installation or build is required. Set `FOLKBENCH_MCP_KEY` in the environment that launches your client.
-3. Open the [client configuration guide](docs/clients.md#setup). Merge your client's template into your configuration and replace the sample path with an absolute path.
-4. Restart your client. Ask it to run `list_snapshots`, then use the latest published date to list Claude models with measured routes in `get_daily_digest`.
-
-For [Codex](https://developers.openai.com/codex/mcp/), add this entry to `~/.codex/config.toml`.
-
-```toml
-[mcp_servers.folkbench]
-command = "node"
-args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
-env_vars = ["FOLKBENCH_MCP_KEY"]
-```
-
-The local process sends tool names and arguments to Folkbench and uses your personal key for authentication. Keep secrets out of chats, screenshots, issues and repositories. No model provider key is needed.
-
-## Questions to ask your coding assistant
-
-| Task | Try this prompt |
-| :--- | :--- |
-| Choose a provider for Claude Code | List Claude models with measured routes in the latest Folkbench report. Let me choose one, then compare sample sizes, availability and stability for each group on that date. Link the source. |
-| Estimate Codex costs | Compare GPT-6.3 Astra prices on Folkbench for 100,000 input and 20,000 output tokens. Group estimates by currency and flag missing prices. |
-| Compare Gemini API latency | Use Folkbench to find Gemini models with measurements. Let me pick one, then compare time to first token, sample size and observation window on the current board. Flag missing data. |
-| Check model consistency | Ask me for the provider, model and group. Fetch the matching direct probes from Folkbench. Show agreements, comparable answers, timestamps and sources. Flag missing evidence. |
-
-<a id="tools"></a>
-
-## Eight read-only MCP tools
-
-| Tool | Scope |
-| :--- | :--- |
-| `get_daily_digest` | Read coverage, new relays and recent articles. Add `model_id` for up to five measured relays. |
-| `get_station` | Search by name or slug for listed models, groups, data security and refund terms. |
-| `get_model_rankings` | Check a model's measured groups, sample sizes, availability, stability, latency and estimated session cost. |
-| `compare_relays` | Compare two to five stations for one exact model, keeping the original ranks. |
-| `get_integrity` | Read dated direct-probe results for the same station, model, protocol and group. |
-| `get_prices` | Compare official reference prices and group quotes with units, currency and dates. |
-| `list_snapshots` | Discover published dates and versions in the past 30 Beijing calendar days. |
-| `search_content` | Search blog articles and research by keyword and language. Get summaries and source links. |
-
-<a id="skills"></a>
-
-## Optional Agent Skills
-
-Place each selected folder, including `SKILL.md`, in your client's skills directory.
-
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
-
-- [**folkbench-daily**](skills/folkbench-daily/SKILL.md) — Compare coverage and availability across the last two published dates.
-- [**folkbench-compare**](skills/folkbench-compare/SKILL.md) — Compare prices for 1M input and 200k output tokens a day.
-- [**folkbench-research**](skills/folkbench-research/SKILL.md) — Find and cite studies about reasoning effort.
-
-## LLM API pricing, latency and reliability
-
-Compare API providers for the same Claude, GPT or Gemini model. Check availability, latency, sample sizes and prices for each service group.
-
-**Two GPT routes show 100% availability. Which would you use for an afternoon of coding?** In [this daily report](#comparison), the estimated costs differed by ¥0.032, but the stability scores were 6.01 percentage points apart.
+<details>
+<summary>Explore the directory, benchmarks and methodology</summary>
 
 | Question | Where to look |
 | :--- | :--- |
@@ -90,9 +29,41 @@ Compare API providers for the same Claude, GPT or Gemini model. Check availabili
 
 Use a [quick test](https://folkbench.com/en/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-quick-test) to check a route you already use. Guests get two checks per day. [Sign up and log in](https://folkbench.com/register?lang=en&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-register) for five daily checks and the option to retrieve the model list from your own endpoint. Website tests and MCP calls have separate limits.
 
+</details>
+
+<a id="sponsors"></a>
+
+## Sponsors
+
+These providers support Folkbench. They supplied the descriptions and offers below. Check their current terms before buying. Links may earn us a commission. Paid placements are separate from measured rankings.
+
+<table>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td><a href="https://folkbench.com/go/modelflare?source=readme_en"><b>Modelflare</b></a><br>Havenbyte LLC (US) supports GPT, Claude, Gemini, Grok and 40+ image and video models. One key can use ordered fallback and backup groups. Logs show latency, usage and costs. Selected OpenAI groups offer compensation below 65%, 75% or 85% cache hit rates. First deposits of US$20 or US$50 unlock GPT at 0.015× or Claude at 0.03× respectively.</td>
+</tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme_en"><b>FluxLane</b></a><br>An API gateway for teams using GPT, Claude, Gemini, DeepSeek and GLM. Offers policy routing, failover and model test reports. Businesses and universities in China can request contracts, invoices and bank transfers. Rates start at 0.1×, with US$2 in trial credit for new users.</td>
+</tr>
+</table>
+
+The Advanced plan includes a README sponsorship. [Register your service](https://folkbench.com/en/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-sponsors), save your Chinese and English descriptions and request publication. The team reviews and adds each listing by hand.
+
+<a id="mcp"></a>
+
+## Folkbench MCP
+
+Ask **Claude Code, Codex, Cursor or VS Code** which route held up better and what it would cost for your workload. Folkbench MCP retrieves published measurements and prices. Your assistant can compare them, do the math and link the source.
+
 <a id="comparison"></a>
 
-## GPT API pricing and stability in a daily benchmark
+> Use Folkbench to compare AiCode and Khala for GPT-6.3 Astra. Which group had higher stability? For 100,000 input and 20,000 output tokens, how much extra would I pay?
+
+**Example answer** · In the [December 21, 2026 archive](https://folkbench.com/data/v1/daily/2026-12-21.json), both groups had 100% availability. Khala’s `GPT 高速稳定组` scored **90.82%** for stability across 47 samples. AiCode’s `018 OpenAI 不降智` scored **84.81%** across 48. Your estimated cost would be ¥0.320 versus ¥0.288, or **¥0.032 more per run** for Khala. The measurement windows differed by 30 minutes. Estimates exclude cache discounts, retries and fees.
+
+<details>
+<summary>See the measured groups, price calculation and source version</summary>
 
 The [December 21, 2026 archive](https://folkbench.com/data/v1/daily/2026-12-21.json) contained eight measured relays for [GPT-6.3 Astra](https://folkbench.com/en/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-model). Here are two, with the original ranks and group labels.
 
@@ -105,11 +76,6 @@ The [December 21, 2026 archive](https://folkbench.com/data/v1/daily/2026-12-21.j
 
 Assume 100,000 input and 20,000 output tokens. AiCode costs `0.1 × 1.44 + 0.02 × 7.20 = ¥0.288`. Khala costs `0.1 × 1.60 + 0.02 × 8.00 = ¥0.320`. These estimates exclude cache discounts, retries and extra fees.
 
-**AiCode would save ¥0.032. Khala's measured stability was 6.01 percentage points higher.** If a single interruption would force a restart, repeat your actual workload on both groups before deciding. Each matched 19 of 30 comparable probe answers. That alone cannot establish model substitution.
-
-<details>
-<summary>Source version and arguments for compare_relays</summary>
-
 Snapshot `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`. For dates outside the 30-day window, check the linked archive. For a recent comparison, pick a date with `list_snapshots`.
 
 ```json
@@ -118,7 +84,79 @@ Snapshot `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e393
 
 </details>
 
-## Frequently asked questions
+<a id="quickstart"></a>
+
+### Quick start
+
+**[Download source](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [Create a key](https://folkbench.com/en/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-keys#keys)**
+
+[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+
+1. [Register with Folkbench](https://folkbench.com/register?lang=en&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-register), verify your email and open **Personal dashboard → Access keys** from the account menu. Create a key for this device and save it immediately. You will only see it once.
+2. Download and extract the repository. Use Node.js 22.18+ or 24 LTS. No dependency installation or build is required. Set `FOLKBENCH_MCP_KEY` in the environment that launches your client.
+3. Open the [client configuration guide](docs/clients.md#setup). Merge your client's template into your configuration and replace the sample path with an absolute path.
+4. Restart your client and ask “Use the latest Folkbench report to list Claude models with measurements, the provider count for each, the archive date and the source.”
+
+<details>
+<summary>Codex · ~/.codex/config.toml</summary>
+
+For [Codex](https://developers.openai.com/codex/mcp/), add this entry to `~/.codex/config.toml`.
+
+```toml
+[mcp_servers.folkbench]
+command = "node"
+args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
+env_vars = ["FOLKBENCH_MCP_KEY"]
+```
+
+The local process sends tool names and arguments to Folkbench and uses your personal key for authentication. Keep secrets out of chats, screenshots, issues and repositories. No model provider key is needed.
+
+</details>
+
+Folkbench MCP is an open-source Model Context Protocol server. It runs locally over stdio, reads published data and never forwards inference requests, changes your provider or starts a new test.
+
+### More questions to ask
+
+| Task | Try this prompt |
+| :--- | :--- |
+| Choose a provider for Claude Code | List Claude models with measured routes in the latest Folkbench report. Let me choose one, then compare sample sizes, availability and stability for each group on that date. Link the source. |
+| Estimate Codex costs | Compare GPT-6.3 Astra prices on Folkbench for 100,000 input and 20,000 output tokens. Group estimates by currency and flag missing prices. |
+| Compare Gemini API latency | Use Folkbench to find Gemini models with measurements. Let me pick one, then compare time to first token, sample size and observation window on the current board. Flag missing data. |
+| Check model consistency | Ask me for the provider, model and group. Fetch the matching direct probes from Folkbench. Show agreements, comparable answers, timestamps and sources. Flag missing evidence. |
+| Find research | Find Folkbench research on reasoning effort. Give me the date, summary and original link for each paper. |
+
+<a id="tools"></a>
+
+<details>
+<summary>Eight read-only tools and their inputs</summary>
+
+| Tool | Scope |
+| :--- | :--- |
+| `get_daily_digest` | Read coverage, new relays and recent articles. Add `model_id` for up to five measured relays. |
+| `get_station` | Search by name or slug for listed models, groups, data security and refund terms. |
+| `get_model_rankings` | Check a model's measured groups, sample sizes, availability, stability, latency and estimated session cost. |
+| `compare_relays` | Compare two to five stations for one exact model, keeping the original ranks. |
+| `get_integrity` | Read dated direct-probe results for the same station, model, protocol and group. |
+| `get_prices` | Compare official reference prices and group quotes with units, currency and dates. |
+| `list_snapshots` | Discover published dates and versions in the past 30 Beijing calendar days. |
+| `search_content` | Search blog articles and research by keyword and language. Get summaries and source links. |
+
+</details>
+
+<a id="skills"></a>
+
+### Optional Agent Skills
+
+Place each selected folder, including `SKILL.md`, in your client's skills directory.
+
+[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+- [**folkbench-daily**](skills/folkbench-daily/SKILL.md) — Compare coverage and availability across the last two published dates.
+- [**folkbench-compare**](skills/folkbench-compare/SKILL.md) — Compare prices for 1M input and 200k output tokens a day.
+- [**folkbench-research**](skills/folkbench-research/SKILL.md) — Find and cite studies about reasoning effort.
+
+<details>
+<summary>FAQ and usage limits</summary>
 
 **Does the first provider in a ranking fit my workload?** Check the exact model and group first. For long jobs, compare stability and sample sizes. For interactive work, check time to first token on the current board. Use `compare_relays` for two to five providers on the same date and `get_prices` to check their quotes.
 
@@ -130,7 +168,9 @@ Snapshot `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e393
 
 **How much can I use?** The first version is free. Three active keys per verified account share 30 calls a minute, 500 daily and three concurrent calls. Daily usage resets at midnight Beijing time. Handshakes and tool discovery are free. Accepted calls count even if execution fails. The dashboard keeps 30 days of call metadata and omits arguments and responses.
 
-## Community and license
+</details>
+
+### Community and license
 
 [Telegram](https://t.me/+C_E8eL1ZevM4MTY9) · [QQ 203286875](https://qm.qq.com/q/71NzSTrPVK) · [Folkbench blog](https://folkbench.com/en/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-blog)
 

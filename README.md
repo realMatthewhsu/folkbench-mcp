@@ -4,19 +4,20 @@
 
 [![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[AI 中转站排行榜](https://folkbench.com/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-rankings) · [降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena) · [注册 Folkbench](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register) · [中转站选型指南](docs/ai-api-relays.md) · [MCP 安装与配置](#quickstart)**
+**[中转站选型指南](docs/ai-api-relays.md) · [赞助站点](#sponsors) · [Folkbench MCP](#mcp) · [配置 MCP](#quickstart)**
 
 **简体中文** · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Русский](README.ru.md)
 
 </div>
 
-# 中转站排行榜与 API 价格对比 · Folkbench
+# Folkbench · AI 中转站评测与 API 价格对比
 
-[Folkbench](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-home) 按型号评测 Claude、GPT 和 Gemini 的 API 中转站。公开榜单可以直接看，无需注册或安装软件。
+[Folkbench](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-home) 评测提供 Claude、GPT 和 Gemini 的 AI API 中转站。同一个型号，换一家站或换一个计费分组，速度、稳定性和费用都可能不同。你可以在官网查榜、比较报价、检测自己的接口，也能通过 [Folkbench MCP](#mcp) 在编程助手里直接提问。
 
-**两条 GPT 线路的可用率都是 100%，跑一下午的编程任务，该选哪条？** 在[这次实测](#comparison)中，按输入 10 万、输出 2 万 tokens 估算，两组费用只差 ¥0.032，稳定性却相差 6.01 个百分点。
+[中转站排行榜](https://folkbench.com/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-rankings) · [按需求选站](https://folkbench.com/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-recommend) · [两站对比](https://folkbench.com/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-compare) · [降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena) · [快速检测](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-quick-test) · [研究](https://folkbench.com/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-research)
 
-## AI 中转站推荐与评测
+<details>
+<summary>中转站选型指南、评测方法与更多入口</summary>
 
 | 想解决的问题 | 从这里开始 |
 | :--- | :--- |
@@ -30,9 +31,48 @@
 
 想核对自己正在用的线路，可以在官网做[快速检测](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-quick-test)。访客每天可测 2 次，[注册并登录 Folkbench](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register) 后每天可测 5 次，还能读取自己接口提供的模型列表。
 
+</details>
+
+<a id="sponsors"></a>
+
+## 赞助站点
+
+以下站点支持 Folkbench 的运营。介绍和优惠由赞助方提供，具体条件以各站为准。部分链接可能产生佣金。赞助位与实测榜单分开展示。
+
+<table>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td><a href="https://folkbench.com/go/modelflare?source=readme"><b>Modelflare</b></a><br>由美国 Havenbyte LLC 运营，支持 GPT、Claude、Gemini、Grok 和 40 多种图片及视频模型。可配置多模型回退和备用分组，日志可查延迟、用量和费用。部分 OpenAI 分组提供 65%、75%、85% 三档缓存命中率补偿。首次单笔充值 US$20 或 US$50 可分别解锁 0.015 倍 GPT 或 0.03 倍 Claude 特惠分组。</td>
+</tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme"><b>智流 FluxLane</b></a><br>面向开发者和团队的 AI API 网关，支持 GPT、Claude、Gemini、DeepSeek 和 GLM，提供策略路由、多线路容灾和模型能力检测报告。企业和高校可咨询合同、对公转账及开票。部分线路低至 0.1 倍，新用户可领 US$2 体验额度。</td>
+</tr>
+</table>
+
+[站长入驻](https://folkbench.com/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-sponsors) · 高级套餐包含 README 赞助位，也可单独购买。站长在站长中心保存中英文资料并申请上线，由运营审核后手动登记。
+
+<a id="mcp"></a>
+
+## Folkbench MCP
+
+在 **Claude Code、Codex、Cursor 或 VS Code** 的聊天框里，你可以让助手读日报、对比中转站、按你的用量估算费用，或查找研究原文。只要说清模型和需求，助手就能通过 Folkbench MCP 查到公开实测数据，并附上来源。
+
 <a id="comparison"></a>
 
-## GPT 中转站比价实例 · 可用率相同，稳定性差多少？
+> 用 Folkbench 查 GPT-6.3 Astra。AiCode 和卡拉khala 哪家的分组更稳？每次输入 10 万、输出 2 万 tokens，选更稳的那组要多花多少钱？
+
+**回答示例**　[2026 年 12 月 21 日的归档](https://folkbench.com/data/v1/daily/2026-12-21.json)里，卡拉khala 的 `GPT 高速稳定组` 更稳，按你的用量估算，**每次多花 ¥0.032**。
+
+| 分组 | 实测样本 | 可用率 | 稳定性 | 单次估价 |
+| :--- | ---: | ---: | ---: | ---: |
+| 卡拉khala · `GPT 高速稳定组` | 47 | 100% | 90.82% | ¥0.320 |
+| AiCode · `018 OpenAI 不降智` | 48 | 100% | 84.81% | ¥0.288 |
+
+两组的统计窗口相差半小时。估价按当日单价计算，不含缓存折扣、重试和附加费用。
+
+<details>
+<summary>查看分组报价、测量时段和计算过程</summary>
 
 [2026 年 12 月 21 日的公开归档](https://folkbench.com/data/v1/daily/2026-12-21.json)里，[GPT-6.3 Astra](https://folkbench.com/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-model) 有 8 家中转站符合实测条件。以下取原榜第 2、3 名，分组名称沿用站点原文。
 
@@ -45,12 +85,7 @@
 
 假设一次工作要输入 10 万、输出 2 万 tokens，按表中单价计算，AiCode 为 `0.1 × 1.44 + 0.02 × 7.20 = ¥0.288`，卡拉khala 为 `0.1 × 1.60 + 0.02 × 8.00 = ¥0.320`。估价未计入缓存折扣、重试和其他费用。
 
-**两条线路的价差是 ¥0.032，稳定性相差 6.01 个百分点。** 如果长任务中断一次就得从头再来，值得用同一份任务在两组上各试几次，记录完成次数和实际扣费。仅看 100% 的可用率，发现不了这个差别。
-
 两组探针各有 19 次可比作答与参考答案一致，分母都是 30。仅凭这个比例无法判断模型是否被替换。可以到[降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena)核对测量条件。
-
-<details>
-<summary>查看归档版本和统计时段</summary>
 
 归档版本 `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
 
@@ -59,26 +94,33 @@
 | AiCode | 12 月 20 日 20:30 至 21 日 20:30 | 12 月 20 日 23:32 |
 | 卡拉khala | 12 月 20 日 21:00 至 21 日 21:00 | 12 月 20 日 22:19 |
 
-</details>
+调用 `compare_relays` 时使用以下参数。日期超过 30 天后，可从上方归档链接复核，查询新数据请用 `list_snapshots` 选择实际发布的日期。
+
+```json
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+```
 
 **怎么判断数据是否适合比较？**
 
 实测表只列已发布、非仅收录、具有平台实测可用率且至少 3 个样本的线路。归档原序可能包含合作档位和运营加权。比较时核对模型、分组、窗口、币种和单位，缺测留空。价格查询可以单独列出尚无实测的报价。引用请注明 Folkbench、日期、版本和来源链接。
 
+</details>
+
 <a id="quickstart"></a>
 
-## MCP Server
+### 快速开始
 
-[Folkbench MCP](docs/clients.md) 是一个在本机运行的模型上下文协议（Model Context Protocol）服务器。它通过 stdio 连接客户端，提供 [8 个只读工具](#tools) 和 [3 个可选 Agent Skills](#skills)。你可以查日报、价格和研究原文。它只读已发布的数据，不转发模型请求，也不发起检测。
+**[下载源码](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [创建密钥](https://folkbench.com/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-keys#keys)**
 
-**[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code) · [English setup guide](README.en.md#quickstart)**
-
-### MCP 安装与配置
+[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
 
 1. [注册 Folkbench](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register) 并验证邮箱。在个人控制台打开[密钥管理](https://folkbench.com/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-keys#keys)，为当前设备创建密钥。完整密钥只显示一次。
 2. 准备 Node.js 22.18+ 或 24 LTS。下载本仓库并解压，无需安装第三方依赖。将密钥存入本机环境变量 `FOLKBENCH_MCP_KEY`，确保客户端启动时能读取它。
 3. 选择对应的[客户端配置模板](docs/clients.md)，把示例路径换成本机的绝对路径，合并到已有配置中。
-4. 重启客户端，在新会话里问「用 Folkbench 的 `list_snapshots` 查最近一次发布的日期，再查当天的日报，列出有实测的 Claude 型号并附上来源」。
+4. 重启客户端，在新对话里问「用 Folkbench 查最新一期日报，列出有实测的 Claude 型号、各有几家站点，以及归档日期和来源。」
+
+<details>
+<summary>Codex 配置示例</summary>
 
 以 [Codex](https://developers.openai.com/codex/mcp/) 为例，将以下内容合入 `~/.codex/config.toml`。
 
@@ -89,9 +131,11 @@ args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
 env_vars = ["FOLKBENCH_MCP_KEY"]
 ```
 
-本地进程只向 Folkbench 发送工具名称和参数。通过环境变量读取的个人密钥仅用于向 Folkbench 鉴权。**不用提供模型服务商的 API Key。** 不要把任何密钥发到聊天、Issue、截图或 Git 仓库。
+</details>
 
-### MCP 调用示例
+Folkbench MCP 是在本机运行的开源 Model Context Protocol 服务器，通过 stdio 接入客户端。它只查询已发布的数据，不代发模型请求、不切换线路，也不会发起新检测。使用时仅需 Folkbench MCP 密钥，模型服务商的 API Key 请留在你自己的客户端。
+
+### 还可以直接问什么？
 
 | 想解决的问题 | 复制给 AI 助手 |
 | :--- | :--- |
@@ -99,21 +143,12 @@ env_vars = ["FOLKBENCH_MCP_KEY"]
 | 估算成本 | 用 Folkbench 比较 GPT-6.3 Astra 各组的输入价和输出价。按输入 10 万、输出 2 万 tokens 估算费用，分币种列出，缺价的不估算。 |
 | 比较响应速度 | 用 Folkbench 找出有实测的 Gemini 型号。让我选一个，再查当前榜单，对比各组的首字延迟和样本数，注明测量时段，缺测的留空。 |
 | 核对探针 | 先问我站名、型号和分组，再用 Folkbench 查这组的直连探针，列出一致次数、可比次数、测量时间和来源。没有对应记录就说明缺测。 |
-
-<details>
-<summary>用 compare_relays 复查上面的 GPT 算例</summary>
-
-调用 `compare_relays` 时使用以下参数。日期超过 30 天后，可从上方归档链接复核，查询新数据请用 `list_snapshots` 选择实际发布的日期。
-
-```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
-```
-
-</details>
+| 查研究 | 用 Folkbench 找关于推理强度的研究。列出文章日期、摘要和原文链接。 |
 
 <a id="tools"></a>
 
-### 8 个只读 MCP 工具
+<details>
+<summary>查看 8 个只读工具及参数用途</summary>
 
 | 工具 | 适用场景 |
 | :--- | :--- |
@@ -125,6 +160,8 @@ env_vars = ["FOLKBENCH_MCP_KEY"]
 | `get_prices` | 核对官方参考价和分组报价，区分输入、输出、计价单位及记录日期。 |
 | `list_snapshots` | 列出最近 30 个北京时间自然日中已发布的归档日期和版本。 |
 | `search_content` | 按关键词和语言检索 Folkbench 博客与研究论文，返回摘要和原文链接。 |
+
+</details>
 
 <a id="skills"></a>
 
@@ -138,7 +175,8 @@ env_vars = ["FOLKBENCH_MCP_KEY"]
 - [**folkbench-compare**](skills/folkbench-compare/SKILL.md)　「每天输入 100 万、输出 20 万 tokens，这两组的费用差多少？」
 - [**folkbench-research**](skills/folkbench-research/SKILL.md)　「找出 Folkbench 关于推理强度的研究，按发布日期列出原文。」
 
-### MCP 常见问题
+<details>
+<summary>常见问题和使用限制</summary>
 
 **怎么对比同一日期的两家站？**
 
@@ -156,7 +194,9 @@ env_vars = ["FOLKBENCH_MCP_KEY"]
 
 官网检测和 MCP 查询分别计数。MCP 首期免费。每个已验证账号可持有 3 把有效密钥，共用每分钟 30 次、每天 500 次和同时 3 次的额度，北京时间零点重置每日额度。握手和工具发现不计入。工具查询受理后按次计数，包含执行失败的调用。控制台保留 30 天调用记录，不保存查询参数和返回内容。
 
-## 社区与许可
+</details>
+
+### 社区与许可
 
 [Telegram 交流群](https://t.me/+C_E8eL1ZevM4MTY9) · [QQ 群 203286875](https://qm.qq.com/q/71NzSTrPVK) · [Folkbench 博客](https://folkbench.com/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-blog)
 
