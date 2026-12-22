@@ -54,30 +54,38 @@ Pregunta en **Claude Code, Codex, Cursor o VS Code** qué ruta fue más estable 
 
 <a id="comparison"></a>
 
-> Compara AiCode y Khala para GPT-6.3 Astra con Folkbench. ¿Qué grupo fue más estable? ¿Cuánto más pagaría por 100 000 tokens de entrada y 20 000 de salida?
+> Compara GPT-6.3 Astra en Modelflare y FluxLane con Folkbench. Voy a hacer 100 revisiones de código con 100 000 tokens de entrada y 20 000 de salida por revisión. ¿Qué grupo fue más estable y cuánto cambia el costo total?
 
-**Ejemplo de respuesta** · En el [archivo del 21 de diciembre de 2026](https://folkbench.com/data/v1/daily/2026-12-21.json), ambos grupos tuvieron un 100 % de disponibilidad. La estabilidad de `GPT 高速稳定组` de Khala fue del **90,82 %** (47 muestras). La de `018 OpenAI 不降智` de AiCode fue del **84,81 %** (48 muestras). El costo estimado sería de 0,320 y 0,288 CNY respectivamente, **0,032 CNY más por tarea** con Khala. Las ventanas difieren en 30 minutos. Se excluyen descuentos de caché, reintentos y cargos adicionales.
+**Ejemplo de respuesta** · En las [mediciones del 21 de diciembre de 2026](https://folkbench.com/data/v1/daily/2026-12-21.json), **Modelflare superó a FluxLane en estabilidad por 14,10 puntos porcentuales**. FluxLane tuvo mayor disponibilidad. Con las tarifas de ese día, las 100 revisiones costarían unos **0,06 CNY menos** en Modelflare.
+
+| Proveedor y grupo | Muestras | Disponibilidad | Estabilidad | Costo de 100 revisiones |
+| :--- | ---: | ---: | ---: | ---: |
+| [Modelflare](https://folkbench.com/es/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-modelflare) · `openai-first-topup` | 157 | 98,09 % | 95,45 % | 15,94 CNY |
+| [FluxLane](https://folkbench.com/es/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100 % | 81,35 % | 16,00 CNY |
 
 <details>
-<summary>Ver mediciones, cálculo de costos y fuente</summary>
+<summary>Ver cálculo, puestos originales y resultados de las pruebas</summary>
 
-El [archivo del 21 de diciembre de 2026](https://folkbench.com/data/v1/daily/2026-12-21.json) contiene mediciones de ocho proveedores para [GPT-6.3 Astra](https://folkbench.com/es/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-model). Estos dos conservan el puesto y el nombre de grupo originales.
+Los dos grupos de [GPT-6.3 Astra](https://folkbench.com/es/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-model) se midieron del 20 de diciembre a las 13:00 al 21 de diciembre a las 13:00 UTC. Precios en CNY por millón de tokens.
 
-| Proveedor y grupo | Disponibilidad | Muestras | Estabilidad | Coincidencias | Entrada / salida |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| #2 [AiCode](https://folkbench.com/es/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-aicode) · `018 OpenAI 不降智` | 100 % | 48 | 84,81 % | 19/30 | 1,44 / 7,20 |
-| #3 [Khala](https://folkbench.com/es/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-example-khala) · `GPT 高速稳定组` | 100 % | 47 | 90,82 % | 19/30 | 1,60 / 8,00 |
+| Puesto | Proveedor | Entrada | Salida | Coincidencias / respuestas comparables |
+| ---: | :--- | ---: | ---: | ---: |
+| 1 | Modelflare | 0,7968 | 3,984 | 689/690 |
+| 6 | FluxLane | 0,80 | 4,00 | Sin datos |
 
-Precios en CNY por millón de tokens. Con 100 000 tokens de entrada y 20 000 de salida, AiCode costaría **0,288 CNY** y Khala **0,320 CNY**, sin descuentos de caché, reintentos ni cargos adicionales.
+Las 100 revisiones suman 10 millones de tokens de entrada y 2 millones de salida. El cálculo usa las tarifas sin redondear y excluye descuentos de caché, reintentos y cargos adicionales.
 
-La diferencia sería de 0,032 CNY. Khala registró 6,01 puntos porcentuales más de estabilidad. Las ventanas de medición tenían 30 minutos de diferencia. Si una interrupción te obliga a reiniciar el trabajo, prueba la misma tarea en ambos grupos. Acertar 19 de 30 respuestas comparables no basta para probar que se sustituyó un modelo.
+- Modelflare · `10 × 0,7968 + 2 × 3,984 = 15,936 CNY`
+- FluxLane · `10 × 0,80 + 2 × 4,00 = 16,00 CNY`
+
+La prueba de Modelflare se realizó el 21 de diciembre a las 00:15 UTC. El archivo no incluye una prueba directa comparable para este grupo de FluxLane.
 
 Versión del archivo `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
 
-Argumentos para `compare_relays`. Después de 30 días puedes revisar el archivo en el enlace anterior.
+Usa estos argumentos con `compare_relays`. Después de 30 días, consulta el archivo enlazado arriba. Para datos recientes, elige una fecha con `list_snapshots`.
 
 ```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["modelflare","fluxlane"]}
 ```
 
 </details>

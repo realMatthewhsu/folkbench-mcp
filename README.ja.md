@@ -54,30 +54,38 @@
 
 <a id="comparison"></a>
 
-> Folkbench で GPT-6.3 Astra の AiCode と Khala を比較して。安定性が高いのはどちら？入力10万、出力2万トークンなら差額はいくら？
+> Folkbench で Modelflare と FluxLane の GPT-6.3 Astra を比較して。コードレビューを100回、毎回入力10万・出力2万トークンで実行すると、どちらのグループが安定していて、総額はいくら違う？
 
-**回答例**　[2026年12月21日の記録](https://folkbench.com/data/v1/daily/2026-12-21.json)では、可用率はどちらも100%です。安定性は Khala の `GPT 高速稳定组` が **90.82%**（47件）、AiCode の `018 OpenAI 不降智` が **84.81%**（48件）でした。推定額はそれぞれ0.320元と0.288元で、Khala のほうが **1回当たり0.032元**高くなります。測定期間には30分のずれがあります。キャッシュ割引、再試行、追加費用は含みません。
+**回答例**　[2026年12月21日の実測](https://folkbench.com/data/v1/daily/2026-12-21.json)では、**安定性は Modelflare が14.10ポイント上**で、可用率は FluxLane が上回りました。当日の単価なら100回の合計で Modelflare が約 **0.06元**安くなります。
+
+| サービスとグループ | 測定件数 | 可用率 | 安定性 | 100回分の推定額 |
+| :--- | ---: | ---: | ---: | ---: |
+| [Modelflare](https://folkbench.com/ja/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-modelflare) · `openai-first-topup` | 157 | 98.09% | 95.45% | 15.94元 |
+| [FluxLane](https://folkbench.com/ja/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100% | 81.35% | 16.00元 |
 
 <details>
-<summary>測定値、料金の計算、出典を確認する</summary>
+<summary>計算方法、掲載順位、プローブの結果を見る</summary>
 
-[2026年12月21日の記録](https://folkbench.com/data/v1/daily/2026-12-21.json)には、[GPT-6.3 Astra](https://folkbench.com/ja/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-model) の実測値を持つ8社が掲載されています。次の2件は当時の順位とグループ名です。
+[GPT-6.3 Astra](https://folkbench.com/ja/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-model) の測定期間は両グループとも12月20日13:00から21日13:00まで（UTC）です。単価は100万トークン当たりの人民元です。
 
-| サービスとグループ | 可用率 | 検体数 | 安定性 | プローブ一致数 | 入力 / 出力 |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| #2 [AiCode](https://folkbench.com/ja/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-aicode) · `018 OpenAI 不降智` | 100% | 48 | 84.81% | 19/30 | 1.44 / 7.20 |
-| #3 [Khala](https://folkbench.com/ja/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-example-khala) · `GPT 高速稳定组` | 100% | 47 | 90.82% | 19/30 | 1.60 / 8.00 |
+| 順位 | サービス | 入力 | 出力 | プローブ一致数 / 比較可能な回答数 |
+| ---: | :--- | ---: | ---: | ---: |
+| 1 | Modelflare | 0.7968 | 3.984 | 689/690 |
+| 6 | FluxLane | 0.80 | 4.00 | データなし |
 
-単価は100万トークン当たりの人民元です。入力10万、出力2万トークンなら AiCode は **0.288元**、Khala は **0.320元**。キャッシュ割引、再試行、追加費用は含みません。
+100回の合計は入力1,000万、出力200万トークンです。丸める前の単価を使い、キャッシュ割引、再試行、追加費用は含めていません。
 
-安定性は Khala が 6.01 ポイント上回りました。測定期間には30分のずれがあり、各グループの検体は50件未満です。中断で損失が出る作業なら、実際のタスクを両方で試す価値があります。19/30 という一致数だけでモデルの入れ替えは判断できません。
+- Modelflare · `10 × 0.7968 + 2 × 3.984 = 15.936元`
+- FluxLane · `10 × 0.80 + 2 × 4.00 = 16.00元`
+
+Modelflare のプローブは12月21日00:15（UTC）に測定されました。この期間の記録には、FluxLane の該当グループで比較できる直接接続のプローブ結果がありません。
 
 記録のバージョン `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
 
-`compare_relays` の引数例です。30日を過ぎた場合は上記の記録をご覧ください。
+以下は `compare_relays` に渡す引数です。30日を過ぎたら上記の記録をご覧ください。最近の結果を調べるには `list_snapshots` で公開日を選びます。
 
 ```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["modelflare","fluxlane"]}
 ```
 
 </details>

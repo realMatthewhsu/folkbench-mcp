@@ -54,30 +54,38 @@
 
 <a id="comparison"></a>
 
-> Сравни через Folkbench группы AiCode и Khala для GPT-6.3 Astra. Какая группа стабильнее? Сколько я доплачу за 100 000 входных и 20 000 выходных токенов?
+> Сравни через Folkbench группы GPT-6.3 Astra у Modelflare и FluxLane. Мне нужно 100 проверок кода, каждая на 100 000 входных и 20 000 выходных токенов. Какая группа стабильнее и сколько составит разница в цене?
 
-**Пример ответа** · В [архиве за 21 декабря 2026 года](https://folkbench.com/data/v1/daily/2026-12-21.json) доступность обеих групп составила 100 %. Стабильность `GPT 高速稳定组` у Khala составила **90,82 %** (47 замеров), а `018 OpenAI 不降智` у AiCode — **84,81 %** (48 замеров). Расчётная стоимость — 0,320 и 0,288 CNY соответственно. У Khala **на 0,032 CNY дороже за задачу**. Окна наблюдения сдвинуты на полчаса. Скидки за кеширование, повторы и сборы не учтены.
+**Пример ответа** · По [замерам за 21 декабря 2026 года](https://folkbench.com/data/v1/daily/2026-12-21.json) **стабильность у Modelflare выше на 14,10 процентного пункта**. У FluxLane выше доступность. По тарифам на тот день 100 проверок у Modelflare обошлись бы примерно **на 0,06 юаня дешевле**.
+
+| Сервис и группа | Замеры | Доступность | Стабильность | Стоимость 100 проверок |
+| :--- | ---: | ---: | ---: | ---: |
+| [Modelflare](https://folkbench.com/ru/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-example-modelflare) · `openai-first-topup` | 157 | 98,09 % | 95,45 % | 15,94 CNY |
+| [FluxLane](https://folkbench.com/ru/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100 % | 81,35 % | 16,00 CNY |
 
 <details>
-<summary>Посмотреть замеры, расчёт и источник</summary>
+<summary>Посмотреть расчёт, места в рейтинге и результаты проверок</summary>
 
-В [архиве за 21 декабря 2026 года](https://folkbench.com/data/v1/daily/2026-12-21.json) есть замеры восьми поставщиков [GPT-6.3 Astra](https://folkbench.com/ru/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-example-model). Ниже указаны исходные места и названия двух групп.
+Обе группы [GPT-6.3 Astra](https://folkbench.com/ru/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-example-model) измеряли с 13:00 20 декабря до 13:00 21 декабря по UTC. Цены указаны в юанях за миллион токенов.
 
-| Поставщик и группа | Доступность | Замеры | Стабильность | Совпадения | Ввод / вывод |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| #2 [AiCode](https://folkbench.com/ru/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-example-aicode) · `018 OpenAI 不降智` | 100 % | 48 | 84,81 % | 19/30 | 1,44 / 7,20 |
-| #3 [Khala](https://folkbench.com/ru/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-example-khala) · `GPT 高速稳定组` | 100 % | 47 | 90,82 % | 19/30 | 1,60 / 8,00 |
+| Место | Сервис | Ввод | Вывод | Совпадения / сопоставимые ответы |
+| ---: | :--- | ---: | ---: | ---: |
+| 1 | Modelflare | 0,7968 | 3,984 | 689/690 |
+| 6 | FluxLane | 0,80 | 4,00 | Нет данных |
 
-Цены указаны в юанях за миллион токенов. Для 100 000 входных и 20 000 выходных токенов расчётная стоимость составит **0,288 CNY** в AiCode и **0,320 CNY** в Khala. Скидки за кеширование, повторы и дополнительные сборы не учтены.
+Для 100 проверок требуется 10 млн входных и 2 млн выходных токенов. Расчёт сделан по исходным тарифам без скидок за кеширование, повторных запросов и дополнительных сборов.
 
-Разница в цене составляет 0,032 CNY. Стабильность Khala в этой выборке выше на 6,01 процентного пункта. Окна наблюдения смещены на полчаса. Если из-за прерывания придётся повторить всю работу, стоит запустить одну задачу в обеих группах. По 19 совпадениям из 30 ответов нельзя установить подмену модели.
+- Modelflare · `10 × 0,7968 + 2 × 3,984 = 15,936 CNY`
+- FluxLane · `10 × 0,80 + 2 × 4,00 = 16,00 CNY`
+
+Проверка Modelflare прошла 21 декабря в 00:15 UTC. Для этой группы FluxLane в архиве нет сопоставимой проверки через прямое подключение.
 
 Версия архива `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
 
-Аргументы для `compare_relays`. Через 30 дней данные можно проверить по ссылке на архив выше.
+Передайте эти аргументы в `compare_relays`. Через 30 дней данные можно сверить с архивом по ссылке выше. Для свежего сравнения выберите дату с помощью `list_snapshots`.
 
 ```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["modelflare","fluxlane"]}
 ```
 
 </details>

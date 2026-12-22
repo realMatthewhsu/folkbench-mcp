@@ -60,44 +60,38 @@
 
 <a id="comparison"></a>
 
-> 用 Folkbench 查 GPT-6.3 Astra。AiCode 和卡拉khala 哪家的分组更稳？每次输入 10 万、输出 2 万 tokens，选更稳的那组要多花多少钱？
+> 用 Folkbench 比较 Modelflare 和智流 FluxLane 的 GPT-6.3 Astra。我要跑 100 次代码审查，每次输入 10 万、输出 2 万 tokens。哪组更稳？总费用差多少？
 
-**回答示例**　[2026 年 12 月 21 日的归档](https://folkbench.com/data/v1/daily/2026-12-21.json)里，卡拉khala 的 `GPT 高速稳定组` 更稳，按你的用量估算，**每次多花 ¥0.032**。
+**回答示例**　按[2026 年 12 月 21 日的实测](https://folkbench.com/data/v1/daily/2026-12-21.json)，**Modelflare 的稳定性高出 14.10 个百分点**，智流 FluxLane 的可用率更高。按当日报价跑完 100 次，两组总价只差约 **¥0.06**。
 
-| 分组 | 实测样本 | 可用率 | 稳定性 | 单次估价 |
+| 中转站与分组 | 样本 | 可用率 | 稳定性 | 100 次估价 |
 | :--- | ---: | ---: | ---: | ---: |
-| 卡拉khala · `GPT 高速稳定组` | 47 | 100% | 90.82% | ¥0.320 |
-| AiCode · `018 OpenAI 不降智` | 48 | 100% | 84.81% | ¥0.288 |
-
-两组的统计窗口相差半小时。估价按当日单价计算，不含缓存折扣、重试和附加费用。
+| [Modelflare](https://folkbench.com/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-modelflare) · `openai-first-topup` | 157 | 98.09% | 95.45% | ¥15.94 |
+| [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100% | 81.35% | ¥16.00 |
 
 <details>
-<summary>查看分组报价、测量时段和计算过程</summary>
+<summary>查看计算过程、原榜名次和探针记录</summary>
 
-[2026 年 12 月 21 日的公开归档](https://folkbench.com/data/v1/daily/2026-12-21.json)里，[GPT-6.3 Astra](https://folkbench.com/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-model) 有 8 家中转站符合实测条件。以下取原榜第 2、3 名，分组名称沿用站点原文。
+两组 [GPT-6.3 Astra](https://folkbench.com/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-model) 的统计窗口相同，均为北京时间 12 月 20 日 21:00 至 21 日 21:00。下表单价为人民币／百万 tokens。
 
-| 中转站与分组 | 可用率 | 样本 | 稳定性 | 探针一致数 | 输入 / 输出价¹ |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| #2 [AiCode](https://folkbench.com/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-aicode) · `018 OpenAI 不降智` | 100% | 48 | 84.81% | 19/30 | ¥1.44 / ¥7.20 |
-| #3 [卡拉khala](https://folkbench.com/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-khala) · `GPT 高速稳定组` | 100% | 47 | 90.82% | 19/30 | ¥1.60 / ¥8.00 |
+| 原榜名次 | 中转站 | 输入价 | 输出价 | 探针一致数 / 可比次数 |
+| ---: | :--- | ---: | ---: | ---: |
+| 1 | Modelflare | 0.7968 | 3.984 | 689/690 |
+| 6 | 智流 FluxLane | 0.80 | 4.00 | 暂无数据 |
 
-¹ 人民币／百万 tokens。两组数据的统计窗口错开半小时。上表只代表这次归档。
+100 次共输入 1,000 万、输出 200 万 tokens。按未舍入的单价计算，估价不含缓存折扣、重试和附加费用。
 
-假设一次工作要输入 10 万、输出 2 万 tokens，按表中单价计算，AiCode 为 `0.1 × 1.44 + 0.02 × 7.20 = ¥0.288`，卡拉khala 为 `0.1 × 1.60 + 0.02 × 8.00 = ¥0.320`。估价未计入缓存折扣、重试和其他费用。
+- Modelflare · `10 × 0.7968 + 2 × 3.984 = ¥15.936`
+- 智流 FluxLane · `10 × 0.80 + 2 × 4.00 = ¥16.00`
 
-两组探针各有 19 次可比作答与参考答案一致，分母都是 30。仅凭这个比例无法判断模型是否被替换。可以到[降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena)核对测量条件。
+Modelflare 的探针于北京时间 12 月 21 日 08:15 测量。该期归档没有智流 FluxLane 同组的可比直连探针记录。
 
 归档版本 `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
 
-| 分组 | 统计时段（北京时间） | 探针测量时间（北京时间） |
-| --- | --- | --- |
-| AiCode | 12 月 20 日 20:30 至 21 日 20:30 | 12 月 20 日 23:32 |
-| 卡拉khala | 12 月 20 日 21:00 至 21 日 21:00 | 12 月 20 日 22:19 |
-
-调用 `compare_relays` 时使用以下参数。日期超过 30 天后，可从上方归档链接复核，查询新数据请用 `list_snapshots` 选择实际发布的日期。
+用以下参数调用 `compare_relays`。超过 30 天后可通过上方归档链接复核，查询近期数据可用 `list_snapshots` 选择日期。
 
 ```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["modelflare","fluxlane"]}
 ```
 
 **怎么判断数据是否适合比较？**

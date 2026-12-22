@@ -58,28 +58,38 @@ Ask **Claude Code, Codex, Cursor or VS Code** which route held up better and wha
 
 <a id="comparison"></a>
 
-> Use Folkbench to compare AiCode and Khala for GPT-6.3 Astra. Which group had higher stability? For 100,000 input and 20,000 output tokens, how much extra would I pay?
+> Use Folkbench to compare GPT-6.3 Astra on Modelflare and FluxLane. I need 100 code reviews, each with 100,000 input and 20,000 output tokens. Which group was more stable, and how much would the total cost differ?
 
-**Example answer** · In the [December 21, 2026 archive](https://folkbench.com/data/v1/daily/2026-12-21.json), both groups had 100% availability. Khala’s `GPT 高速稳定组` scored **90.82%** for stability across 47 samples. AiCode’s `018 OpenAI 不降智` scored **84.81%** across 48. Your estimated cost would be ¥0.320 versus ¥0.288, or **¥0.032 more per run** for Khala. The measurement windows differed by 30 minutes. Estimates exclude cache discounts, retries and fees.
+**Example answer** · In the [December 21, 2026 measurements](https://folkbench.com/data/v1/daily/2026-12-21.json), **Modelflare scored 14.10 percentage points higher on stability**. FluxLane had higher availability. At the recorded prices, 100 reviews would cost about **¥0.06 less** on Modelflare.
+
+| Provider and group | Samples | Availability | Stability | Cost for 100 reviews |
+| :--- | ---: | ---: | ---: | ---: |
+| [Modelflare](https://folkbench.com/en/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-modelflare) · `openai-first-topup` | 157 | 98.09% | 95.45% | ¥15.94 |
+| [FluxLane](https://folkbench.com/en/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100% | 81.35% | ¥16.00 |
 
 <details>
-<summary>See the measured groups, price calculation and source version</summary>
+<summary>Check the calculation, published ranks and probe results</summary>
 
-The [December 21, 2026 archive](https://folkbench.com/data/v1/daily/2026-12-21.json) contained eight measured relays for [GPT-6.3 Astra](https://folkbench.com/en/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-model). Here are two, with the original ranks and group labels.
+Both [GPT-6.3 Astra](https://folkbench.com/en/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-model) groups were measured from December 20 at 13:00 to December 21 at 13:00 UTC. Prices are in CNY per million tokens.
 
-| Relay and group | Availability | Samples | Stability | Probe agreement | Input / output¹ |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| #2 [AiCode](https://folkbench.com/en/services/aicode?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-aicode) · `018 OpenAI 不降智` | 100% | 48 | 84.81% | 19/30 | ¥1.44 / ¥7.20 |
-| #3 [Khala](https://folkbench.com/en/services/khala?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-example-khala) · `GPT 高速稳定组` | 100% | 47 | 90.82% | 19/30 | ¥1.60 / ¥8.00 |
+| Rank | Provider | Input | Output | Probe matches / comparable answers |
+| ---: | :--- | ---: | ---: | ---: |
+| 1 | Modelflare | 0.7968 | 3.984 | 689/690 |
+| 6 | FluxLane | 0.80 | 4.00 | Unavailable |
 
-¹ CNY per million tokens. The windows ended at 12:30 and 13:00 UTC respectively.
+The 100 reviews use 10 million input and 2 million output tokens. These estimates use unrounded rates and exclude cache discounts, retries and fees.
 
-Assume 100,000 input and 20,000 output tokens. AiCode costs `0.1 × 1.44 + 0.02 × 7.20 = ¥0.288`. Khala costs `0.1 × 1.60 + 0.02 × 8.00 = ¥0.320`. These estimates exclude cache discounts, retries and extra fees.
+- Modelflare · `10 × 0.7968 + 2 × 3.984 = ¥15.936`
+- FluxLane · `10 × 0.80 + 2 × 4.00 = ¥16.00`
 
-Snapshot `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`. For dates outside the 30-day window, check the linked archive. For a recent comparison, pick a date with `list_snapshots`.
+The Modelflare probe was measured at 00:15 UTC on December 21. The archive contains no comparable direct probe for this FluxLane group.
+
+Snapshot `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
+
+Pass these arguments to `compare_relays`. After 30 days, use the archive link above to check the example. For recent results, pick a date with `list_snapshots`.
 
 ```json
-{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["aicode","khala"]}
+{"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["modelflare","fluxlane"]}
 ```
 
 </details>
