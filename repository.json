@@ -3,7 +3,7 @@
   "name": "folkbench-mcp",
   "visibility": "public",
   "default_branch": "main",
-  "description": "中转站 · 按 Claude、GPT、Gemini 型号查看 AI 中转站排行榜，对比价格、可用率、稳定性和延迟。附 API 中转站推荐与评测、比价算例和降智检测记录。 ｜ MCP · Folkbench MCP Server for Claude Code, Codex, Cursor and VS Code. 8 read-only tools and 3 Agent Skills.",
+  "description": "AI中转站稳定性排行榜｜API中转站成本排行榜｜Claude Code 中转站推荐｜GPT 中转站评测、比价与降智检测记录｜MCP Server",
   "homepage": "https://folkbench.com",
   "topics": [
     "ai-api",
