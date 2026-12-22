@@ -2,42 +2,25 @@
 
 <img src="docs/cover.svg" width="100%" alt="Folkbench MCP · 日報、比較與 Agent Skills">
 
-[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/zh-Hant/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
+[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/zh-Hant/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Tools](https://img.shields.io/badge/MCP%20Tools-8%20Read--Only-21634e?style=flat-square)](#tools) [![Skills](https://img.shields.io/badge/Agent%20Skills-3-c8522b?style=flat-square)](#skills) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[中轉站選型指南](docs/ai-api-relays.md) · [贊助站點](#sponsors) · [Folkbench MCP](#mcp) · [快速設定](#quickstart)**
+**[贊助站點](#sponsors) · [架構與原理](#mcp) · [實戰效果](#comparison) · [60 秒接入](#quickstart) · [8 個工具](#tools) · [Agent Skills](#skills) · [選型指南](docs/ai-api-relays.md)**
 
 [简体中文](README.md) · [English](README.en.md) · **繁體中文** · [Español](README.es.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
 </div>
 
-# Folkbench · AI 中轉站實測與比價
+# Folkbench MCP
 
-使用 Claude、GPT、Gemini 的第三方 API 中轉站時，哪怕是同一個模型，換一家站或換一個計費分組，速度、長任務穩定性與實際花費都可能差一大截。[Folkbench](https://folkbench.com/zh-Hant/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-home) 每天持續實測各家中轉站的可用率、延遲、價格與模型一致性。你可以直接在官網看榜、測自己手邊的線路，也能把 [Folkbench MCP](#mcp) 接進程式助手，邊對話邊把站比完、把帳算清。
+**替你的 AI 程式助手裝上即時 API 中轉站評測能力。**
 
-[中轉站排行榜](https://folkbench.com/zh-Hant/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-rankings) · [按需求選站](https://folkbench.com/zh-Hant/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-recommend) · [兩站比較](https://folkbench.com/zh-Hant/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-compare) · [降級監控](https://folkbench.com/zh-Hant/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-arena) · [快速檢測](https://folkbench.com/zh-Hant/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-quick-test) · [研究](https://folkbench.com/zh-Hant/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-research)
-
-<details>
-<summary>按場景直達：選站、查榜、檢測與研究</summary>
-
-| 你想了解什麼 | 直達入口 |
-| :--- | :--- |
-| 哪些站提供我要的模型？ | [中轉站目錄](https://folkbench.com/zh-Hant/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-stations) · [兩站比較](https://folkbench.com/zh-Hant/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-compare) |
-| Claude Code 配哪家中轉站合適？ | [按模型和偏好選站](https://folkbench.com/zh-Hant/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-recommend) · [Claude 分組實測](docs/ai-api-relays.md#claude) |
-| 跑長任務穩不穩？首字回應有多快？ | [穩定性榜](https://folkbench.com/zh-Hant/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-stability) · [回應速度榜](https://folkbench.com/zh-Hant/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-latency) |
-| Codex 中轉哪家更划算？ | [工作階段成本榜](https://folkbench.com/zh-Hant/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-cost) · [GPT 比價算例](#comparison) |
-| Gemini 線路目前有哪些實測資料？ | [查看 Gemini 實測樣本](docs/ai-api-relays.md#gemini) |
-| 怎麼判斷有沒有被暗中降級？ | [降級監控](https://folkbench.com/zh-Hant/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-arena) · [評測方法](https://folkbench.com/zh-Hant/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-methods) |
-| 想看深度實驗與資料複盤？ | [部落格](https://folkbench.com/zh-Hant/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-blog) · [研究論文](https://folkbench.com/zh-Hant/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-research) · [研究站](https://research.folkbench.com/) |
-
-想順手測一下自己正在用的介面，可以直接打開官網的[快速檢測](https://folkbench.com/zh-Hant/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-quick-test)：免登入每天可測 2 次，[註冊並登入](https://folkbench.com/register?lang=zh-Hant&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-register)後每天 5 次，還能直接拉取你介面底下的可用模型清單。
-
-</details>
+Folkbench MCP 是一個輕量、零依賴的本機 **Model Context Protocol (MCP) 伺服器**（內建 **8 個唯讀工具**），搭配 **3 個開箱即用的 Agent Skills**，讓 **Claude Code、Codex、Cursor、VS Code** 直接連上 [Folkbench](https://folkbench.com/zh-Hant/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-home) 每日實測資料——在對話裡問一句，Agent 就能自主查榜、比較 2–5 家中轉站、按真實 token 用量算總帳、查防降級直連探針，並附上可溯源的快照版本與來源連結。
 
 <a id="sponsors"></a>
 
 ## 贊助站點
 
-以下贊助站點支持了 Folkbench 的日常實測與維運。介紹與優惠由各站提供、具體活動以對方官網為準，部分連結含返佣；贊助展示與實測榜單完全獨立，互不影響。
+以下贊助站點支持了 Folkbench 的日常實測與維運。介紹與優惠由各站提供、具體活動以對方官網為準，部分連結含返佣；贊助展示與實測榜單及 MCP 回傳資料完全獨立。
 
 <table>
 <tr>
@@ -58,17 +41,38 @@
 
 <a id="mcp"></a>
 
-## Folkbench MCP
+## 為什麼需要 Folkbench MCP？
 
-把 Folkbench 接進 **Claude Code、Codex、Cursor 或 VS Code** 之後，不用切瀏覽器翻表，在對話框裡就能直接查每日實測、比較幾家站點、按自己的 token 用量算總帳，或者翻 Folkbench 的研究文章——每筆結果都會附上歸檔日期和來源連結。
+大模型的訓練知識停留在過去，但第三方 AI API 中轉站的真實狀態每天都在變：同一個 Claude、GPT 或 Gemini 模型，換一家站或換一個計費分組，首字延遲、長任務穩定性與實際花費都可能差一大截。單靠模型自己，面對「今天哪家穩、跑 100 次要花多少錢、這條線有沒有被降級」只能憑印象猜。
 
-它是一個在本機執行的輕量開源 MCP Server（stdio 模式、零第三方依賴），**全程唯讀**：只查詢 Folkbench 公開實測資料，不會代發模型請求，也不會改動你的線路設定。接入只需一把 Folkbench MCP 金鑰，你自己的模型 API Key 照舊留在本機用戶端，不需要交給它。
+**Folkbench MCP 補齊的正是這塊即時資料缺口**：它把 Folkbench 每日實測的可用率、穩定性、延遲、分組報價、直連探針與研究報告，封裝成 **8 個結構化唯讀工具**，讓你的程式助手按需呼叫。
+
+```mermaid
+flowchart LR
+    A["AI 程式助手<br/>Claude Code / Codex / Cursor / VS Code"]
+    B["folkbench-mcp（本機）<br/>stdio · JSON-RPC · 零依賴"]
+    C["Folkbench MCP API<br/>folkbench.com/api/mcp"]
+    D["8 個唯讀資料工具<br/>日報 · 榜單 · 比較 · 報價 · 探針 · 研究"]
+
+    A -- "本機 stdio（僅工具名與參數）" --> B
+    B -- "HTTPS + FOLKBENCH_MCP_KEY" --> C
+    C --> D
+    D -- "附日期、快照版本與出處的結構化結果" --> A
+```
+
+- **零第三方依賴**：純 Node.js（22.18+ / 24 LTS）直跑 `src/server.ts`，免 `npm install`、免建置。
+- **嚴格唯讀**：只查詢 Folkbench 已發布的公開資料，**不代發模型推論請求、不改線路設定、不觸發新檢測**。
+- **金鑰隔離**：接入僅需一把 Folkbench MCP 金鑰；你自己的模型商 API Key 留在本機用戶端，永遠不會經過本服務。
 
 <a id="comparison"></a>
 
+## 實戰效果：一句自然提問，Agent 自己查數算帳
+
 > 用 Folkbench 比較一下 Modelflare 和智流 FluxLane 的 GPT-6.3 Astra。我準備跑 100 次程式碼審查，每次大概 10 萬輸入、2 萬輸出 tokens，哪家更穩？總價差多少？
 
-**對話回覆示例**：按 [2026 年 12 月 21 日的實測歸檔](https://folkbench.com/data/v1/daily/2026-12-21.json)，**Modelflare 的穩定性高出 14.10 個百分點**，智流 FluxLane 的可用率更高；按當天報價跑完 100 次，兩組總花費只差約 **¥0.06**。
+Agent 會自動拉取同一統計窗口的資料並完成核算：
+
+**Agent 回覆示例**：按 [2026 年 12 月 21 日的實測歸檔](https://folkbench.com/data/v1/daily/2026-12-21.json)，**Modelflare 的穩定性高出 14.10 個百分點**，智流 FluxLane 的可用率更高；按當天報價跑完 100 次，兩組總花費只差約 **¥0.06**。
 
 | 中轉站與分組 | 樣本數 | 可用率 | 穩定性 | 100 次估價 |
 | :--- | ---: | ---: | ---: | ---: |
@@ -76,7 +80,7 @@
 | [智流 FluxLane](https://folkbench.com/zh-Hant/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100% | 81.35% | ¥16.00 |
 
 <details>
-<summary>展開看計算明細、原榜名次和探針記錄</summary>
+<summary>展開查看 Agent 呼叫的底層參數、計算明細和探針記錄</summary>
 
 兩組 [GPT-6.3 Astra](https://folkbench.com/zh-Hant/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-example-model) 統計窗口一致，均為北京時間 12 月 20 日 21:00 至 21 日 21:00。下表單價單位為人民幣 / 百萬 tokens：
 
@@ -105,15 +109,52 @@
 
 </details>
 
+### 還可以直接把這些交給 Agent
+
+| 場景 | 複製給 AI 助手 | Agent 自動呼叫的工具 |
+| :--- | :--- | :--- |
+| 看每日實測 | 用 Folkbench 看一下最新一期日報裡，有實測資料的 Claude 模型有哪些？我挑一個你再幫我列各家分組的樣本數、可用率和穩定性。 | `get_daily_digest` → `get_model_rankings` |
+| 按用量算成本 | 用 Folkbench 查一下 GPT-6.3 Astra 各家分組的輸入輸出單價，按每次 10 萬輸入、2 萬輸出估算總價，分幣種列出來，沒報價的略過。 | `get_prices` |
+| 比回應速度 | 用 Folkbench 看看目前哪些 Gemini 模型有實測，幫我比較一下各家分組的首字延遲和樣本數，標清楚測量時間。 | `get_daily_digest` → `get_model_rankings` |
+| 查降級探針 | 用 Folkbench 查一下某家中轉站某個分組的直連探針記錄，看看一致次數、樣本數和最近檢測時間，沒測過就直說。 | `get_integrity` |
+| 翻研究報告 | 用 Folkbench 搜一下關於推理強度（Reasoning Effort）的研究文章，給我發布日期、核心結論和原文連結。 | `search_content` |
+
 <a id="quickstart"></a>
 
-### 快速設定
+## 60 秒接入你的程式助手
 
-**[下載原始碼](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [建立金鑰](https://folkbench.com/zh-Hant/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-keys#keys)**　｜　各用戶端範本：[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+**[下載原始碼](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [建立免費金鑰](https://folkbench.com/zh-Hant/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-keys#keys)**　｜　各用戶端範本：[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
 
-1. **取得 MCP 金鑰**：[註冊 Folkbench](https://folkbench.com/register?lang=zh-Hant&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-register) 並驗證電子郵件，在個人控制台的[金鑰管理](https://folkbench.com/zh-Hant/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-keys#keys)裡新建一把金鑰（完整金鑰只在建立時顯示一次，記得馬上存好）。
-2. **下載原始碼並設環境變數**：本機需要 Node.js 22.18+（或 24 LTS）。下載本倉庫解壓縮即可，**不用跑 `npm install`**。把金鑰設進環境變數 `FOLKBENCH_MCP_KEY`，確保用戶端啟動時讀得到。
-3. **寫進用戶端設定**：參考[用戶端設定範本](docs/clients.md)，把路徑換成你本機的絕對路徑。以 [Codex](https://developers.openai.com/codex/mcp/) 為例，把下面幾行加進 `~/.codex/config.toml`：
+### 1. 取得原始碼與 MCP 金鑰（不用 `npm install`）
+
+確保本機已安裝 **Node.js 22.18+ 或 24 LTS**，複製本倉庫（或直接下載解壓縮 ZIP）：
+
+```bash
+git clone https://github.com/realMatthewhsu/folkbench-mcp.git
+```
+
+然後[註冊 Folkbench](https://folkbench.com/register?lang=zh-Hant&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-register) 並驗證電子郵件，在個人控制台的[金鑰管理](https://folkbench.com/zh-Hant/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-keys#keys)裡新建一把金鑰（完整金鑰只在建立時顯示一次，記得馬上存好），設為本機環境變數 `FOLKBENCH_MCP_KEY`。
+
+### 2. 寫進用戶端設定
+
+將下方路徑換成你本機 `folkbench-mcp/src/server.ts` 的絕對路徑（Cursor / VS Code 設定見[用戶端設定範本](docs/clients.md)）：
+
+**Claude Code**（專案根目錄 `.mcp.json`）
+
+```json
+{
+  "mcpServers": {
+    "folkbench": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/absolute/path/to/folkbench-mcp/src/server.ts"],
+      "env": { "FOLKBENCH_MCP_KEY": "${FOLKBENCH_MCP_KEY}" }
+    }
+  }
+}
+```
+
+**Codex**（`~/.codex/config.toml`，參考 [Codex MCP 文件](https://developers.openai.com/codex/mcp/)）
 
 ```toml
 [mcp_servers.folkbench]
@@ -122,51 +163,74 @@ args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
 env_vars = ["FOLKBENCH_MCP_KEY"]
 ```
 
-4. **重新啟動並測試**：重新啟動用戶端，開個新對話直接問一句：
-   > 「用 Folkbench 查最新一期日報，看看現在有哪些有實測資料的 Claude 模型，各有幾家站，順便附上日期和來源。」
+### 3. 重新啟動並驗證
 
-### 平常可以直接這樣問
+重新啟動用戶端，開個新對話問一句即可跑通：
 
-| 場景 | 複製給 AI 助手 |
-| :--- | :--- |
-| 看日報 | 用 Folkbench 看一下最新一期日報裡，有實測資料的 Claude 模型有哪些？我挑一個你再幫我列各家分組的樣本數、可用率和穩定性。 |
-| 算總成本 | 用 Folkbench 查一下 GPT-6.3 Astra 各家分組的輸入輸出單價，按每次 10 萬輸入、2 萬輸出估算總價，分幣種列出來，沒報價的略過。 |
-| 比回應速度 | 用 Folkbench 看看目前哪些 Gemini 模型有實測，幫我比較一下各家分組的首字延遲和樣本數，標清楚測量時間。 |
-| 查降級探針 | 用 Folkbench 查一下某家中轉站某個分組的直連探針記錄，看看一致次數、樣本數和最近檢測時間，沒測過就直說。 |
-| 翻研究報告 | 用 Folkbench 搜一下關於推理強度（Reasoning Effort）的研究文章，給我發布日期、核心結論和原文連結。 |
+> 「用 Folkbench 查最新一期日報，看看現在有哪些有實測資料的 Claude 模型，各有幾家站，順便附上日期和來源。」
 
 <a id="tools"></a>
 
-<details>
-<summary>查看內建的 8 個唯讀工具</summary>
+## 8 個唯讀 MCP 工具一覽
 
-| 工具 | 能做什麼 |
-| :--- | :--- |
-| `get_daily_digest` | 讀取最新或指定日期的日報：模型覆蓋、新收錄站點與新文章；傳 `model_id` 時最多回傳 5 家實測站點。 |
-| `get_station` | 按站名或短標識查站點詳情，包括模型分組、資料安全等級與退款說明。 |
-| `get_model_rankings` | 查某個模型的實測分組清單，含樣本數、可用率、穩定性、延遲與參考工作階段成本。 |
-| `compare_relays` | 橫向比較同一模型下 2–5 家站的分組表現，並保留原榜名次。 |
-| `get_integrity` | 查指定站點、模型、分組及協定的直連探針記錄（一致次數、可比次數與檢測時間）。 |
-| `get_prices` | 對照官方參考價與各站分組報價，區分輸入/輸出、幣種、計價單位和記錄日期。 |
-| `list_snapshots` | 列出最近 30 個北京時間自然日內已發布的歸檔日期與版本號。 |
-| `search_content` | 按關鍵字和語言檢索 Folkbench 部落格與研究報告，回傳摘要和原文連結。 |
+接入後用戶端會自動探索以下 8 個工具，Agent 會依你的問題自行組合呼叫：
 
-</details>
+| 類別 | 工具 | 能給 Agent 提供什麼能力 |
+| :--- | :--- | :--- |
+| **日報與歸檔** | `get_daily_digest` | 讀取最新或指定日期的日報：模型覆蓋、新收錄站點與新文章；傳 `model_id` 時最多回傳 5 家實測站點。 |
+| | `list_snapshots` | 列出最近 30 個北京時間自然日內已發布的歸檔日期與版本號。 |
+| **榜單與比較** | `get_model_rankings` | 查某個模型的實測分組清單，含樣本數、可用率、穩定性、延遲與參考工作階段成本。 |
+| | `compare_relays` | 橫向比較同一模型下 2–5 家站的分組表現，並保留原榜名次。 |
+| **站點與報價** | `get_station` | 按站名或短標識查站點詳情，包括模型分組、資料安全等級與退款說明。 |
+| | `get_prices` | 對照官方參考價與各站分組報價，區分輸入/輸出、幣種、計價單位和記錄日期。 |
+| **探針與研究** | `get_integrity` | 查指定站點、模型、分組及協定的直連探針記錄（一致次數、可比次數與檢測時間）。 |
+| | `search_content` | 按關鍵字和語言檢索 Folkbench 部落格與研究報告，回傳摘要和原文連結。 |
 
 <a id="skills"></a>
 
-### 3 個可選 Agent Skills
+## 3 個開箱即用的 Agent Skills
 
-想讓助手按固定流程做比較或複盤，可以直接把下面對應的整個資料夾（保留裡面的 `SKILL.md`）放進用戶端的 Skills 目錄：
+除了底層 MCP 工具，本倉庫還附帶 3 個依 Agent Skills 規範撰寫的工作流技能——裝進用戶端後，Agent 會按固定口徑做日報波動排查、按量比價與研究引用，不容易漏核日期或混用幣種。
 
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+**一鍵安裝（推薦）**：
 
-- [**folkbench-daily**](skills/folkbench-daily/SKILL.md) — 比較最近兩期日報，快速挑出可用率波動明顯的分組
-- [**folkbench-compare**](skills/folkbench-compare/SKILL.md) — 按你的日均 token 用量（如每日 100 萬輸入、20 萬輸出）算清兩組總費用差
-- [**folkbench-research**](skills/folkbench-research/SKILL.md) — 按主題檢索 Folkbench 研究論文，依時間整理並附原文引用
+```bash
+npx skills add realMatthewhsu/folkbench-mcp
+```
+
+也可手動將對應的完整資料夾（保留其中的 `SKILL.md`）複製到用戶端 Skills 目錄：[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+| Skill | 適用場景 | 一句話觸發示例 |
+| :--- | :--- | :--- |
+| [**folkbench-daily**](skills/folkbench-daily/SKILL.md) | 比較最近兩期日報，快速挑出可用率波動明顯的分組 | 「比較最近兩期日報，哪些分組的可用率變化值得注意？」 |
+| [**folkbench-compare**](skills/folkbench-compare/SKILL.md) | 按你的日均 token 用量算清兩組總費用差與穩定性權衡 | 「每天輸入 100 萬、輸出 20 萬 tokens，這兩組的費用差多少？」 |
+| [**folkbench-research**](skills/folkbench-research/SKILL.md) | 按主題檢索 Folkbench 研究論文並附可核驗原文引用 | 「找出 Folkbench 關於推理強度的研究，按發布日期列出原文。」 |
+
+## Folkbench 官網直達與 FAQ
+
+除了在程式助手裡用 MCP，也可以直接在網頁端看榜、比報價或檢測自己正在用的線路：
+
+[中轉站排行榜](https://folkbench.com/zh-Hant/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-rankings) · [按需求選站](https://folkbench.com/zh-Hant/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-recommend) · [兩站比較](https://folkbench.com/zh-Hant/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-compare) · [降級監控](https://folkbench.com/zh-Hant/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-arena) · [快速檢測](https://folkbench.com/zh-Hant/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-quick-test) · [研究](https://folkbench.com/zh-Hant/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-research)
 
 <details>
-<summary>常見問題與額度說明</summary>
+<summary>按場景直達官網頁面：目錄、穩定性榜、延遲榜、成本榜與選型指南</summary>
+
+| 你想了解什麼 | 直達入口 |
+| :--- | :--- |
+| 哪些站提供我要的模型？ | [中轉站目錄](https://folkbench.com/zh-Hant/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-stations) · [兩站比較](https://folkbench.com/zh-Hant/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-compare) |
+| Claude Code 配哪家中轉站合適？ | [按模型和偏好選站](https://folkbench.com/zh-Hant/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-recommend) · [Claude 分組實測](docs/ai-api-relays.md#claude) |
+| 跑長任務穩不穩？首字回應有多快？ | [穩定性榜](https://folkbench.com/zh-Hant/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-stability) · [回應速度榜](https://folkbench.com/zh-Hant/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-latency) |
+| Codex 中轉哪家更划算？ | [工作階段成本榜](https://folkbench.com/zh-Hant/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-cost) · [GPT 比價算例](#comparison) |
+| Gemini 線路目前有哪些實測資料？ | [查看 Gemini 實測樣本](docs/ai-api-relays.md#gemini) |
+| 怎麼判斷有沒有被暗中降級？ | [降級監控](https://folkbench.com/zh-Hant/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-arena) · [評測方法](https://folkbench.com/zh-Hant/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-methods) |
+| 想看深度實驗與資料複盤？ | [部落格](https://folkbench.com/zh-Hant/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-blog) · [研究論文](https://folkbench.com/zh-Hant/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-research) · [研究站](https://research.folkbench.com/) |
+
+想順手測一下自己正在用的介面，可以直接打開官網的[快速檢測](https://folkbench.com/zh-Hant/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-quick-test)：免登入每天可測 2 次，[註冊並登入](https://folkbench.com/register?lang=zh-Hant&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-register)後每天 5 次，還能直接拉取你介面底下的可用模型清單。
+
+</details>
+
+<details>
+<summary>常見問題與免費額度說明</summary>
 
 **怎麼確保比較的兩家站用的是同一天的資料？**
 先用 `list_snapshots` 選一個已發布的歸檔日期，從當天日報取得準確的 `model_id`，再把同一個日期和模型 ID 傳給 `compare_relays`（支援 2–5 家站的短標識）與 `get_prices`。查價介面也會一併列出尚無實測資料的純報價分組。

@@ -2,42 +2,25 @@
 
 <img src="docs/cover.svg" width="100%" alt="Folkbench MCP · 日报、对比与 Agent Skills">
 
-[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
+[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Tools](https://img.shields.io/badge/MCP%20Tools-8%20Read--Only-21634e?style=flat-square)](#tools) [![Skills](https://img.shields.io/badge/Agent%20Skills-3-c8522b?style=flat-square)](#skills) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[中转站选型指南](docs/ai-api-relays.md) · [赞助站点](#sponsors) · [Folkbench MCP](#mcp) · [快速配置](#quickstart)**
+**[赞助站点](#sponsors) · [架构与原理](#mcp) · [实战效果](#comparison) · [60 秒接入](#quickstart) · [8 个工具](#tools) · [Agent Skills](#skills) · [选型指南](docs/ai-api-relays.md)**
 
 **简体中文** · [English](README.en.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
 </div>
 
-# Folkbench · AI 中转站实测与比价
+# Folkbench MCP
 
-用 Claude、GPT、Gemini 的第三方 API 中转站时，哪怕是同一个模型，换一家站或换一个计费分组，速度、长任务稳定性和真实花费都可能差出一大截。[Folkbench](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-home) 每天持续实测各家中转站的可用率、延迟、价格和模型一致性。你可以直接在官网翻榜、测自己手里的线路，也可以把 [Folkbench MCP](#mcp) 接进编程助手，聊着天就把站比了、把账算了。
+**给你的 AI 编程助手装上实时 API 中转站评测能力。**
 
-[中转站排行榜](https://folkbench.com/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-rankings) · [按需求选站](https://folkbench.com/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-recommend) · [两站对比](https://folkbench.com/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-compare) · [降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena) · [快速检测](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-quick-test) · [研究](https://folkbench.com/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-research)
-
-<details>
-<summary>按场景直达：选站、查榜、检测与研究</summary>
-
-| 你想了解什么 | 直达入口 |
-| :--- | :--- |
-| 哪些站提供我要的模型？ | [中转站目录](https://folkbench.com/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-stations) · [两站对比](https://folkbench.com/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-compare) |
-| Claude Code 配哪家中转站合适？ | [按模型和偏好选站](https://folkbench.com/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-recommend) · [Claude 分组实测](docs/ai-api-relays.md#claude) |
-| 跑长任务稳不稳？首字响应有多快？ | [稳定性榜](https://folkbench.com/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-stability) · [响应速度榜](https://folkbench.com/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-latency) |
-| Codex 中转哪家更划算？ | [会话成本榜](https://folkbench.com/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-cost) · [GPT 比价算例](#comparison) |
-| Gemini 线路目前有哪些实测数据？ | [查看 Gemini 实测样本](docs/ai-api-relays.md#gemini) |
-| 怎么判断有没有被暗中降智？ | [降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena) · [评测方法](https://folkbench.com/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-methods) |
-| 想看深度实验与数据复盘？ | [博客](https://folkbench.com/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-blog) · [研究论文](https://folkbench.com/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-research) · [研究站](https://research.folkbench.com/) |
-
-想顺手测一下自己正在用的接口，可以直接打开官网的[快速检测](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-quick-test)：免登录每天能测 2 次，[注册并登录](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register)后每天 5 次，还能直接拉取你接口下的可用模型列表。
-
-</details>
+Folkbench MCP 是一个轻量、零依赖的本地 **Model Context Protocol (MCP) 服务器**（内置 **8 个只读工具**），配套 **3 个开箱即用的 Agent Skills**，把 **Claude Code、Codex、Cursor、VS Code** 直接接到 [Folkbench](https://folkbench.com/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-home) 每日实测数据上——在对话里问一句，Agent 就能自己查榜、对比 2–5 家中转站、按真实 token 用量算总账、查防降智直连探针，并附上可溯源的快照版本和来源链接。
 
 <a id="sponsors"></a>
 
 ## 赞助站点
 
-以下赞助站点支持了 Folkbench 的日常实测与运维。介绍与优惠由各站提供、具体活动以对方官网为准，部分链接含返佣；赞助展示与实测榜单完全独立，互不影响。
+以下赞助站点支持了 Folkbench 的日常实测与运维。介绍与优惠由各站提供、具体活动以对方官网为准，部分链接含返佣；赞助展示与实测榜单及 MCP 返回数据完全独立。
 
 <table>
 <tr>
@@ -58,17 +41,38 @@
 
 <a id="mcp"></a>
 
-## Folkbench MCP
+## 为什么需要 Folkbench MCP？
 
-把 Folkbench 接进 **Claude Code、Codex、Cursor 或 VS Code** 之后，不用切浏览器翻表，在对话框里就能直接查每日实测、对比几家站点、按自己的 token 用量算总账，或者翻 Folkbench 的研究文章——每条结果都会附带归档日期和来源链接。
+大模型的训练知识停留在过去，但第三方 AI API 中转站的真实状态每天都在变：同一个 Claude、GPT 或 Gemini 模型，换一家站或换一个计费分组，首字延迟、长任务稳定性和实际花费都可能差出一大截。单靠模型自己，面对「今天哪家稳、跑 100 次要花多少钱、这条线有没有被降智」只能靠猜。
 
-它是一个运行在本机的轻量开源 MCP Server（stdio 模式、零第三方依赖），**全程只读**：只查询 Folkbench 公开实测数据，不会替你发模型请求，也不会动你的线路配置。接入只需要一把 Folkbench MCP 密钥，你的模型 API Key 照旧留在本地客户端里，不需要交给它。
+**Folkbench MCP 补齐的正是这块实时数据缺口**：它把 Folkbench 每日实测的可用率、稳定性、延迟、分组报价、直连探针和研究报告，封装成 **8 个结构化只读工具**，让你的编程助手直接按需调用。
+
+```mermaid
+flowchart LR
+    A["AI 编程助手<br/>Claude Code / Codex / Cursor / VS Code"]
+    B["folkbench-mcp（本机）<br/>stdio · JSON-RPC · 零依赖"]
+    C["Folkbench MCP API<br/>folkbench.com/api/mcp"]
+    D["8 个只读数据工具<br/>日报 · 榜单 · 对比 · 报价 · 探针 · 研究"]
+
+    A -- "本地 stdio（仅工具名与参数）" --> B
+    B -- "HTTPS + FOLKBENCH_MCP_KEY" --> C
+    C --> D
+    D -- "带日期、快照版本与出处的结构化结果" --> A
+```
+
+- **零第三方依赖**：纯 Node.js（22.18+ / 24 LTS）直跑 `src/server.ts`，不用 `npm install`、不用构建。
+- **严格只读**：只查询 Folkbench 已发布的公开数据，**不代发模型推理请求、不改线路配置、不触发新检测**。
+- **密钥隔离**：接入仅需一把 Folkbench MCP 密钥；你自己的模型商 API Key 留在本地客户端，永远不会经过本服务。
 
 <a id="comparison"></a>
 
+## 实战效果：一句自然提问，Agent 自己查数算账
+
 > 用 Folkbench 对比一下 Modelflare 和智流 FluxLane 的 GPT-6.3 Astra。我准备跑 100 次代码审查，每次大概 10 万输入、2 万输出 tokens，哪家更稳？总价差多少？
 
-**对话返回示例**：按 [2026 年 12 月 21 日的实测归档](https://folkbench.com/data/v1/daily/2026-12-21.json)，**Modelflare 的稳定性高出 14.10 个百分点**，智流 FluxLane 的可用率更高；按当天报价跑完 100 次，两组总花费只差约 **¥0.06**。
+Agent 会自动拉取同一统计窗口的数据并完成核算：
+
+**Agent 回复示例**：按 [2026 年 12 月 21 日的实测归档](https://folkbench.com/data/v1/daily/2026-12-21.json)，**Modelflare 的稳定性高出 14.10 个百分点**，智流 FluxLane 的可用率更高；按当天报价跑完 100 次，两组总花费只差约 **¥0.06**。
 
 | 中转站与分组 | 样本数 | 可用率 | 稳定性 | 100 次估价 |
 | :--- | ---: | ---: | ---: | ---: |
@@ -76,7 +80,7 @@
 | [智流 FluxLane](https://folkbench.com/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100% | 81.35% | ¥16.00 |
 
 <details>
-<summary>展开看计算明细、原榜名次和探针记录</summary>
+<summary>展开查看 Agent 调用的底层参数、计算明细和探针记录</summary>
 
 两组 [GPT-6.3 Astra](https://folkbench.com/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-example-model) 统计窗口一致，均为北京时间 12 月 20 日 21:00 至 21 日 21:00。下表单价单位为人民币 / 百万 tokens：
 
@@ -105,15 +109,52 @@
 
 </details>
 
+### 还可以直接把这些交给 Agent
+
+| 场景 | 复制给 AI 助手 | Agent 自动调用的工具 |
+| :--- | :--- | :--- |
+| 逛每日实测 | 用 Folkbench 看下最新一期日报里，有实测数据的 Claude 模型有哪些？我选一个你再帮我列各家分组的样本数、可用率和稳定性。 | `get_daily_digest` → `get_model_rankings` |
+| 按用量算成本 | 用 Folkbench 查下 GPT-6.3 Astra 各家分组的输入输出单价，按每次 10 万输入、2 万输出估算总价，分币种列出来，没报价的跳过。 | `get_prices` |
+| 比响应速度 | 用 Folkbench 看看目前哪些 Gemini 模型有实测，帮我对比一下各家分组的首字延迟和样本数，标清楚测量时间。 | `get_daily_digest` → `get_model_rankings` |
+| 查防降智探针 | 用 Folkbench 查一下某家中转站某个分组的直连探针记录，看看一致次数、样本数和最近检测时间，没测过就直说。 | `get_integrity` |
+| 翻研究报告 | 用 Folkbench 搜一下关于推理强度（Reasoning Effort）的研究文章，给我发布日期、核心结论和原文链接。 | `search_content` |
+
 <a id="quickstart"></a>
 
-### 快速配置
+## 60 秒接入你的编程助手
 
-**[下载源码](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [创建密钥](https://folkbench.com/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-keys#keys)**　｜　各客户端模板：[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+**[下载源码](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [创建免费密钥](https://folkbench.com/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-keys#keys)**　｜　各客户端模板：[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
 
-1. **拿一把 MCP 密钥**：[注册 Folkbench](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register) 并验证邮箱，在个人控制台的[密钥管理](https://folkbench.com/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-keys#keys)里新建一把密钥（完整密钥只在创建时显示一次，记得顺手存好）。
-2. **下载源码并配环境变量**：本机需要 Node.js 22.18+（或 24 LTS）。下载本仓库解压即可，**不用跑 `npm install`**。把密钥写进系统环境变量 `FOLKBENCH_MCP_KEY`，确保你的客户端启动时能读到。
-3. **写进客户端配置**：参考[客户端配置模板](docs/clients.md)，把路径换成你本机的绝对路径。以 [Codex](https://developers.openai.com/codex/mcp/) 为例，把下面几行加进 `~/.codex/config.toml`：
+### 1. 获取源码与 MCP 密钥（不用 `npm install`）
+
+确保本机已安装 **Node.js 22.18+ 或 24 LTS**，克隆本仓库（或直接下载解压 ZIP）：
+
+```bash
+git clone https://github.com/realMatthewhsu/folkbench-mcp.git
+```
+
+然后[注册 Folkbench](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register) 并验证邮箱，在个人控制台的[密钥管理](https://folkbench.com/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-keys#keys)里新建一把密钥（完整密钥只在创建时显示一次，记得顺手存好），设为本机环境变量 `FOLKBENCH_MCP_KEY`。
+
+### 2. 写进客户端配置
+
+将下方路径换成你本机 `folkbench-mcp/src/server.ts` 的绝对路径（Cursor / VS Code 配置见[客户端配置模板](docs/clients.md)）：
+
+**Claude Code**（项目根 `.mcp.json`）
+
+```json
+{
+  "mcpServers": {
+    "folkbench": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/absolute/path/to/folkbench-mcp/src/server.ts"],
+      "env": { "FOLKBENCH_MCP_KEY": "${FOLKBENCH_MCP_KEY}" }
+    }
+  }
+}
+```
+
+**Codex**（`~/.codex/config.toml`，参考 [Codex MCP 文档](https://developers.openai.com/codex/mcp/)）
 
 ```toml
 [mcp_servers.folkbench]
@@ -122,51 +163,74 @@ args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
 env_vars = ["FOLKBENCH_MCP_KEY"]
 ```
 
-4. **重启验证**：重启客户端，新开一个对话直接问一句：
-   > 「用 Folkbench 查最新一期日报，看看现在有哪些有实测数据的 Claude 模型，各有几家站，顺便附上日期和来源。」
+### 3. 重启并验证
 
-### 平时可以直接这样问
+重启客户端，新开一个对话问一句即可跑通：
 
-| 场景 | 复制给 AI 助手 |
-| :--- | :--- |
-| 逛日报 | 用 Folkbench 看下最新一期日报里，有实测数据的 Claude 模型有哪些？我选一个你再帮我列各家分组的样本数、可用率和稳定性。 |
-| 算总成本 | 用 Folkbench 查下 GPT-6.3 Astra 各家分组的输入输出单价，按每次 10 万输入、2 万输出估算总价，分币种列出来，没报价的跳过。 |
-| 比响应速度 | 用 Folkbench 看看目前哪些 Gemini 模型有实测，帮我对比一下各家分组的首字延迟和样本数，标清楚测量时间。 |
-| 查防降智探针 | 用 Folkbench 查一下某家中转站某个分组的直连探针记录，看看一致次数、样本数和最近检测时间，没测过就直说。 |
-| 翻研究报告 | 用 Folkbench 搜一下关于推理强度（Reasoning Effort）的研究文章，给我发布日期、核心结论和原文链接。 |
+> 「用 Folkbench 查最新一期日报，看看现在有哪些有实测数据的 Claude 模型，各有几家站，顺便附上日期和来源。」
 
 <a id="tools"></a>
 
-<details>
-<summary>查看内置的 8 个只读工具</summary>
+## 8 个只读 MCP 工具一览
 
-| 工具 | 能做什么 |
-| :--- | :--- |
-| `get_daily_digest` | 读取最新或指定日期的日报：模型覆盖、新收录站点与新文章；传 `model_id` 时最多返回 5 家实测站点。 |
-| `get_station` | 按站名或短标识查站点详情，包括模型分组、数据安全等级和退款说明。 |
-| `get_model_rankings` | 查某个模型的实测分组列表，含样本数、可用率、稳定性、延迟与参考会话成本。 |
-| `compare_relays` | 横向对比同一模型下 2–5 家站的分组表现，并保留原榜名次。 |
-| `get_integrity` | 查指定站点、模型、分组及协议的直连探针记录（一致次数、可比次数与检测时间）。 |
-| `get_prices` | 对照官方参考价与各站分组报价，区分输入/输出、币种、计价单位和记录日期。 |
-| `list_snapshots` | 列出最近 30 个北京时间自然日内已发布的归档日期与版本号。 |
-| `search_content` | 按关键词和语言检索 Folkbench 博客与研究报告，返回摘要和原文链接。 |
+接入后客户端会自动发现以下 8 个工具，Agent 会按你的问题自行组合调用：
 
-</details>
+| 类别 | 工具 | 能给 Agent 提供什么能力 |
+| :--- | :--- | :--- |
+| **日报与归档** | `get_daily_digest` | 读取最新或指定日期的日报：模型覆盖、新收录站点与新文章；传 `model_id` 时最多返回 5 家实测站点。 |
+| | `list_snapshots` | 列出最近 30 个北京时间自然日内已发布的归档日期与版本号。 |
+| **榜单与对比** | `get_model_rankings` | 查某个模型的实测分组列表，含样本数、可用率、稳定性、延迟与参考会话成本。 |
+| | `compare_relays` | 横向对比同一模型下 2–5 家站的分组表现，并保留原榜名次。 |
+| **站点与报价** | `get_station` | 按站名或短标识查站点详情，包括模型分组、数据安全等级和退款说明。 |
+| | `get_prices` | 对照官方参考价与各站分组报价，区分输入/输出、币种、计价单位和记录日期。 |
+| **探针与研究** | `get_integrity` | 查指定站点、模型、分组及协议的直连探针记录（一致次数、可比次数与检测时间）。 |
+| | `search_content` | 按关键词和语言检索 Folkbench 博客与研究报告，返回摘要和原文链接。 |
 
 <a id="skills"></a>
 
-### 3 个可选 Agent Skills
+## 3 个开箱即用的 Agent Skills
 
-想让助手按固定套路做对比或复盘，可以直接把下面对应的整个文件夹（保留里面的 `SKILL.md`）丢进客户端的 Skills 目录：
+除了底层 MCP 工具，本仓库还附带 3 个按 Agent Skills 规范编写的工作流技能——装进客户端后，Agent 会按固定口径做日报波动排查、按量比价与研究引用，不容易漏核日期或混用币种。
 
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+**一键安装（推荐）**：
 
-- [**folkbench-daily**](skills/folkbench-daily/SKILL.md) — 对比最近两期日报，快速挑出可用率波动明显的分组
-- [**folkbench-compare**](skills/folkbench-compare/SKILL.md) — 按你的日均 token 用量（如每日 100 万输入、20 万输出）算清两组总费用差
-- [**folkbench-research**](skills/folkbench-research/SKILL.md) — 按主题检索 Folkbench 研究论文，按时间整理并附原文引用
+```bash
+npx skills add realMatthewhsu/folkbench-mcp
+```
+
+也可以手动将对应的完整文件夹（保留其中的 `SKILL.md`）复制到客户端 Skills 目录：[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+| Skill | 适用场景 | 一句话触发示例 |
+| :--- | :--- | :--- |
+| [**folkbench-daily**](skills/folkbench-daily/SKILL.md) | 对比最近两期日报，快速挑出可用率波动明显的分组 | 「比较最近两期日报，哪些分组的可用率变化值得注意？」 |
+| [**folkbench-compare**](skills/folkbench-compare/SKILL.md) | 按你的日均 token 用量算清两组总费用差与稳定性权衡 | 「每天输入 100 万、输出 20 万 tokens，这两组的费用差多少？」 |
+| [**folkbench-research**](skills/folkbench-research/SKILL.md) | 按主题检索 Folkbench 研究论文并附可核验原文引用 | 「找出 Folkbench 关于推理强度的研究，按发布日期列出原文。」 |
+
+## Folkbench 官网直达与 FAQ
+
+除了在编程助手里用 MCP，也可以直接在网页端翻榜单、比报价或检测自己正在用的线路：
+
+[中转站排行榜](https://folkbench.com/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-rankings) · [按需求选站](https://folkbench.com/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-recommend) · [两站对比](https://folkbench.com/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-compare) · [降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena) · [快速检测](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-quick-test) · [研究](https://folkbench.com/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-research)
 
 <details>
-<summary>常见问题与额度说明</summary>
+<summary>按场景直达官网页面：目录、稳定性榜、延迟榜、成本榜与选型指南</summary>
+
+| 你想了解什么 | 直达入口 |
+| :--- | :--- |
+| 哪些站提供我要的模型？ | [中转站目录](https://folkbench.com/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-stations) · [两站对比](https://folkbench.com/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-compare) |
+| Claude Code 配哪家中转站合适？ | [按模型和偏好选站](https://folkbench.com/recommend?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-recommend) · [Claude 分组实测](docs/ai-api-relays.md#claude) |
+| 跑长任务稳不稳？首字响应有多快？ | [稳定性榜](https://folkbench.com/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-stability) · [响应速度榜](https://folkbench.com/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-latency) |
+| Codex 中转哪家更划算？ | [会话成本榜](https://folkbench.com/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-cost) · [GPT 比价算例](#comparison) |
+| Gemini 线路目前有哪些实测数据？ | [查看 Gemini 实测样本](docs/ai-api-relays.md#gemini) |
+| 怎么判断有没有被暗中降智？ | [降智监控](https://folkbench.com/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-arena) · [评测方法](https://folkbench.com/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-methods) |
+| 想看深度实验与数据复盘？ | [博客](https://folkbench.com/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-blog) · [研究论文](https://folkbench.com/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-research) · [研究站](https://research.folkbench.com/) |
+
+想顺手测一下自己正在用的接口，可以直接打开官网的[快速检测](https://folkbench.com/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-quick-test)：免登录每天能测 2 次，[注册并登录](https://folkbench.com/register?lang=zh-CN&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-register)后每天 5 次，还能直接拉取你接口下的可用模型列表。
+
+</details>
+
+<details>
+<summary>常见问题与免费额度说明</summary>
 
 **怎么保证对比的两家站用的是同一天的数据？**
 先用 `list_snapshots` 选一个已发布的归档日期，从当天日报拿到准确的 `model_id`，再把同一个日期和模型 ID 传给 `compare_relays`（支持 2–5 家站的短标识）和 `get_prices`。其中查价接口也会一并列出尚无实测数据的纯报价分组。

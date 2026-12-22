@@ -2,40 +2,25 @@
 
 <img src="docs/cover.svg" width="100%" alt="Folkbench MCP · 일일 리포트, 중계 비교, 에이전트 스킬">
 
-[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/ko/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
+[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/ko/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Tools](https://img.shields.io/badge/MCP%20Tools-8%20Read--Only-21634e?style=flat-square)](#tools) [![Skills](https://img.shields.io/badge/Agent%20Skills-3-c8522b?style=flat-square)](#skills) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[스폰서](#sponsors) · [Folkbench MCP](#mcp) · [빠른 설정](#quickstart)**
+**[스폰서](#sponsors) · [동작 원리](#mcp) · [실전 예시](#comparison) · [60초 연결](#quickstart) · [8개 도구](#tools) · [Agent Skills](#skills)**
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · **한국어** · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
 </div>
 
-# Folkbench · AI API 중계 실측과 가격 비교
+# Folkbench MCP
 
-Claude, GPT, Gemini를 제공하는 서드파티 API 중계 서비스를 쓰다 보면, 같은 모델이라도 제공자나 과금 그룹만 바뀌어도 응답 속도, 긴 작업 안정성, 실제 비용이 크게 달라집니다. [Folkbench](https://folkbench.com/ko/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-home)는 각 중계 서비스의 가용률, 지연 시간, 단가, 모델 일관성을 매일 실측합니다. 웹사이트에서 순위를 보거나 내 엔드포인트를 직접 테스트할 수 있고, [Folkbench MCP](#mcp)를 연결하면 코딩 어시스턴트 대화창에서 바로 비교하고 비용까지 계산할 수 있습니다.
+**AI 코딩 에이전트에 실시간 API 중계 실측·가격·프로브 조회 기능을 연결하세요.**
 
-[순위](https://folkbench.com/ko/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-rankings) · [제공자 비교](https://folkbench.com/ko/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-compare) · [모델 점검](https://folkbench.com/ko/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-arena) · [빠른 테스트](https://folkbench.com/ko/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-quick-test) · [연구](https://folkbench.com/ko/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-research)
-
-<details>
-<summary>목적별 바로가기: 디렉터리, 측정 순위, 검증 방법</summary>
-
-| 궁금한 점 | 바로가기 |
-| :--- | :--- |
-| 내가 쓰는 모델을 어디서 제공하나? | [디렉터리](https://folkbench.com/ko/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-stations) · [중계 비교](https://folkbench.com/ko/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-compare) |
-| 긴 에이전트 작업도 잘 버티나? 첫 토큰 속도는? | [안정성](https://folkbench.com/ko/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-stability) · [지연](https://folkbench.com/ko/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-latency) |
-| 코딩 세션 한 번에 얼마쯤 나오나? | [세션 비용](https://folkbench.com/ko/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-cost) |
-| 모델 품질 저하나 바꿔치기를 어떻게 확인하나? | [모델 점검](https://folkbench.com/ko/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-arena) · [평가 방법](https://folkbench.com/ko/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-methods) |
-| 심층 실험과 데이터 분석은 어디서 보나? | [블로그](https://folkbench.com/ko/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-blog) · [연구](https://folkbench.com/ko/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-research) · [연구 사이트](https://research.folkbench.com/) |
-
-이미 쓰고 있는 엔드포인트가 궁금하다면 웹사이트의 [빠른 테스트](https://folkbench.com/ko/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-quick-test)로 바로 점검해 볼 수 있습니다. 비로그인은 하루 2회, [가입 후 로그인](https://folkbench.com/register?lang=ko&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-register)하면 하루 5회까지 가능하며 엔드포인트가 노출하는 모델 목록도 함께 조회합니다(웹 테스트와 MCP 호출 한도는 별도입니다).
-
-</details>
+Folkbench MCP는 가볍고 외부 의존성이 없는 로컬 **Model Context Protocol (MCP) 서버**(읽기 전용 도구 **8종**)와 바로 쓸 수 있는 **Agent Skills 3종**을 제공합니다. **Claude Code, Codex, Cursor, VS Code**를 [Folkbench](https://folkbench.com/ko/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-home) 일일 실측 데이터에 직접 연결해, 대화창에서 질문 한 줄로 2~5개 중계 비교, 토큰 사용량 기반 총비용 계산, 직접 프로브 확인과 출처 인용까지 자동으로 끝낼 수 있습니다.
 
 <a id="sponsors"></a>
 
 ## 스폰서
 
-아래 스폰서들이 Folkbench의 일상 측정과 운영을 지원합니다. 소개와 혜택은 각 제공자가 직접 전달한 내용이며 최신 조건은 해당 사이트에서 확인해 주세요(일부 링크에는 수수료가 포함될 수 있습니다). 스폰서 영역과 실측 순위는 완전히 분리되어 운영됩니다.
+아래 스폰서들이 Folkbench의 일상 측정과 운영을 지원합니다. 소개와 혜택은 각 제공자가 직접 전달한 내용이며 최신 조건은 해당 사이트에서 확인해 주세요(일부 링크에는 수수료가 포함될 수 있습니다). 스폰서 영역은 실측 순위 및 MCP 반환 데이터와 완전히 분리되어 운영됩니다.
 
 <table>
 <tr>
@@ -56,15 +41,36 @@ Claude, GPT, Gemini를 제공하는 서드파티 API 중계 서비스를 쓰다 
 
 <a id="mcp"></a>
 
-## Folkbench MCP
+## 왜 Folkbench MCP가 필요한가요?
 
-**Claude Code, Codex, Cursor, VS Code**에 Folkbench를 연결하면 브라우저를 오가지 않고 대화창에서 바로 일일 실측을 조회하고, 여러 제공자를 비교하며, 내 토큰 사용량 기준으로 비용을 계산하거나 연구 보고서를 찾을 수 있습니다. 모든 결과에는 아카이브 날짜와 출처 링크가 함께 붙습니다.
+LLM의 학습 지식은 과거 시점에 멈춰 있지만, Claude·GPT·Gemini 서드파티 API 중계 서비스의 실제 상태는 매일 바뀝니다. 같은 모델이라도 제공자나 과금 그룹에 따라 첫 토큰 지연, 긴 작업 안정성, 실제 비용이 크게 벌어집니다. 모델 혼자서는 "오늘 어느 쪽이 안정적인지, 100회 돌리면 얼마인지" 추측할 수밖에 없습니다.
 
-로컬에서 stdio로 동작하는 가벼운 오픈소스 MCP 서버(외부 의존성 없음)이며 **완전한 읽기 전용**입니다. 공개된 실측 데이터만 읽어 오고 추론 요청을 대신 전달하거나 경로를 바꾸거나 새 테스트를 실행하지 않습니다. Folkbench MCP 키 하나만 있으면 되고, 모델 제공자의 API 키는 로컬 클라이언트에 그대로 두시면 됩니다.
+**Folkbench MCP가 바로 이 실시간 데이터 공백을 메웁니다.** 매일 측정되는 가용률·안정성·지연·그룹 단가·직접 프로브·연구 보고서를 **8개의 구조화된 읽기 전용 MCP 도구**로 제공해 에이전트가 스스로 호출할 수 있게 합니다.
+
+```mermaid
+flowchart LR
+    A["AI 코딩 에이전트<br/>Claude Code / Codex / Cursor / VS Code"]
+    B["folkbench-mcp (로컬)<br/>stdio · JSON-RPC · 의존성 없음"]
+    C["Folkbench MCP API<br/>folkbench.com/api/mcp"]
+    D["읽기 전용 도구 8종<br/>일일 리포트 · 순위 · 비교 · 단가 · 프로브 · 연구"]
+
+    A -- "로컬 stdio (도구 이름과 인자만 전송)" --> B
+    B -- "HTTPS + FOLKBENCH_MCP_KEY" --> C
+    C --> D
+    D -- "날짜·스냅샷 버전·출처가 포함된 구조화 결과" --> A
+```
+
+- **외부 의존성 없음**: Node.js 22.18+ / 24 LTS로 `src/server.ts`를 바로 실행(`npm install`·빌드 불필요).
+- **완전한 읽기 전용**: 공개된 Folkbench 데이터만 조회하며, **추론 프록시·경로 변경·신규 테스트 실행을 하지 않습니다**.
+- **키 격리**: Folkbench MCP 키만 있으면 되며, 모델 제공자 API 키는 로컬 클라이언트에 그대로 유지됩니다.
 
 <a id="comparison"></a>
 
+## 실전 예시: 한 문장으로 비교와 비용 계산까지
+
 > Folkbench로 Modelflare랑 FluxLane의 GPT-6.3 Astra 비교해 줘. 코드 리뷰 100회 돌릴 건데 매번 입력 10만, 출력 2만 토큰 정도야. 어느 쪽이 더 안정적이고 총비용은 얼마나 차이 나?
+
+에이전트가 같은 측정 구간의 데이터를 불러와 자동으로 계산합니다:
 
 **응답 예시**: [2026년 12월 21일 실측 아카이브](https://folkbench.com/data/v1/daily/2026-12-21.json) 기준 **안정성은 Modelflare가 14.10%p 높고**, 가용률은 FluxLane이 더 높았습니다. 당일 단가로 100회를 돌리면 총비용은 Modelflare가 약 **0.06위안** 저렴합니다.
 
@@ -74,7 +80,7 @@ Claude, GPT, Gemini를 제공하는 서드파티 API 중계 서비스를 쓰다 
 | [FluxLane](https://folkbench.com/ko/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100% | 81.35% | 16.00위안 |
 
 <details>
-<summary>계산 내역, 공개 순위, 프로브 기록 보기</summary>
+<summary>호출 인자, 계산 내역, 공개 순위 및 프로브 기록 보기</summary>
 
 두 [GPT-6.3 Astra](https://folkbench.com/ko/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-example-model) 그룹 모두 동일한 24시간 구간(12월 20일 13:00 ~ 21일 13:00 UTC)에서 측정되었습니다. 단가는 100만 토큰당 위안 기준입니다.
 
@@ -99,15 +105,52 @@ Modelflare 직접 프로브는 12월 21일 00:15 UTC에 측정되었으며, 이 
 
 </details>
 
+### 이런 질문도 바로 맡겨 보세요
+
+| 상황 | 어시스턴트에 그대로 입력 | 자동 호출되는 도구 |
+| :--- | :--- | :--- |
+| 일일 리포트 훑기 | Folkbench 최신 리포트에서 실측 데이터가 있는 Claude 모델 목록 보여 줘. 내가 하나 고르면 그 날짜 기준으로 그룹별 표본 수, 가용률, 안정성 비교해 줘. | `get_daily_digest` → `get_model_rankings` |
+| 비용 계산 | Folkbench에서 GPT-6.3 Astra 그룹별 입력·출력 단가 확인해서 10만 입력 + 2만 출력 기준으로 통화별 비용 계산해 줘. 가격 없는 건 빼고. | `get_prices` |
+| Gemini 응답 속도 | Folkbench에서 실측값이 있는 Gemini 모델 찾아서 현재 순위 기준으로 첫 토큰 지연 시간, 표본 수, 측정 구간 비교해 줘. | `get_daily_digest` → `get_model_rankings` |
+| 직결 프로브 확인 | Folkbench에서 특정 제공자·모델·그룹의 직접 프로브 기록 찾아서 일치 횟수, 표본 수, 최근 측정 시각 알려 줘. 기록 없으면 없다고 해 줘. | `get_integrity` |
+| 연구 리포트 검색 | 추론 강도(Reasoning Effort)에 관한 Folkbench 연구 찾아서 날짜, 핵심 요약, 원문 링크 정리해 줘. | `search_content` |
+
 <a id="quickstart"></a>
 
-### 빠른 설정
+## 60초 연결 가이드
 
-**[소스 다운로드](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [키 만들기](https://folkbench.com/ko/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-keys#keys)**　｜　클라이언트별 템플릿: [Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+**[ZIP 다운로드](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [무료 키 만들기](https://folkbench.com/ko/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-keys#keys)**　｜　클라이언트별 템플릿: [Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
 
-1. **MCP 키 발급**: [Folkbench 가입](https://folkbench.com/register?lang=ko&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-register) 후 이메일을 인증하고 **개인 대시보드 → 액세스 키**에서 새 키를 만듭니다(전체 키는 최초 1회만 표시되니 바로 보관하세요).
-2. **소스 압축 해제 및 환경 변수 설정**: Node.js 22.18+(또는 24 LTS)가 필요합니다. 저장소를 받아 압축만 풀면 되고 **`npm install`이나 빌드는 필요 없습니다**. 클라이언트가 실행되는 환경에 `FOLKBENCH_MCP_KEY`를 설정하세요.
-3. **클라이언트 설정에 추가**: [클라이언트 설정 안내](docs/clients.md#setup)를 참고해 절대 경로로 바꿔 넣습니다. [Codex](https://developers.openai.com/codex/mcp/)라면 `~/.codex/config.toml`에 아래를 추가하면 됩니다.
+### 1. 소스 받기 & MCP 키 발급 (`npm install` 불필요)
+
+**Node.js 22.18+ 또는 24 LTS**가 필요합니다. 저장소를 클론하거나 ZIP 압축을 푸세요:
+
+```bash
+git clone https://github.com/realMatthewhsu/folkbench-mcp.git
+```
+
+[Folkbench에 가입](https://folkbench.com/register?lang=ko&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-register)해 이메일을 인증하고 **개인 대시보드 → 액세스 키**에서 키를 만든 뒤(최초 1회만 표시) 환경 변수 `FOLKBENCH_MCP_KEY`에 저장합니다.
+
+### 2. 클라이언트에 연결
+
+아래 경로를 로컬의 `folkbench-mcp/src/server.ts` 절대 경로로 바꾸세요(Cursor·VS Code는 [클라이언트 설정 안내](docs/clients.md#setup) 참고):
+
+**Claude Code** (`.mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "folkbench": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/absolute/path/to/folkbench-mcp/src/server.ts"],
+      "env": { "FOLKBENCH_MCP_KEY": "${FOLKBENCH_MCP_KEY}" }
+    }
+  }
+}
+```
+
+**Codex** (`~/.codex/config.toml` · [Codex MCP 문서](https://developers.openai.com/codex/mcp/))
 
 ```toml
 [mcp_servers.folkbench]
@@ -116,51 +159,72 @@ args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
 env_vars = ["FOLKBENCH_MCP_KEY"]
 ```
 
-4. **재시작 후 테스트**: 클라이언트를 재시작하고 새 대화에서 바로 물어보세요.
-   > "Folkbench 최신 일일 리포트에서 실측 데이터가 있는 Claude 모델이 뭐가 있는지, 모델별 제공자 수랑 아카이브 날짜·출처까지 알려 줘."
+### 3. 재시작 후 확인
 
-### 평소에는 이렇게 물어보세요
+클라이언트를 재시작하고 새 대화에서 바로 물어보세요:
 
-| 상황 | 어시스턴트에 그대로 입력 |
-| :--- | :--- |
-| 일일 리포트 훑기 | Folkbench 최신 리포트에서 실측 데이터가 있는 Claude 모델 목록 보여 줘. 내가 하나 고르면 그 날짜 기준으로 그룹별 표본 수, 가용률, 안정성 비교해 줘. |
-| 비용 계산 | Folkbench에서 GPT-6.3 Astra 그룹별 입력·출력 단가 확인해서 10만 입력 + 2만 출력 기준으로 통화별 비용 계산해 줘. 가격 없는 건 빼고. |
-| Gemini 응답 속도 | Folkbench에서 실측값이 있는 Gemini 모델 찾아서 현재 순위 기준으로 첫 토큰 지연 시간, 표본 수, 측정 구간 비교해 줘. |
-| 직결 프로브 확인 | Folkbench에서 특정 제공자·모델·그룹의 직접 프로브 기록 찾아서 일치 횟수, 표본 수, 최근 측정 시각 알려 줘. 기록 없으면 없다고 해 줘. |
-| 연구 리포트 검색 | 추론 강도(Reasoning Effort)에 관한 Folkbench 연구 찾아서 날짜, 핵심 요약, 원문 링크 정리해 줘. |
+> "Folkbench 최신 일일 리포트에서 실측 데이터가 있는 Claude 모델이 뭐가 있는지, 모델별 제공자 수랑 아카이브 날짜·출처까지 알려 줘."
 
 <a id="tools"></a>
 
-<details>
-<summary>내장 읽기 전용 도구 8개</summary>
+## 읽기 전용 MCP 도구 8종
 
-| 도구 | 역할 |
-| :--- | :--- |
-| `get_daily_digest` | 최신 또는 지정 날짜의 일일 리포트(모델 커버리지, 신규 등록 중계, 최신 글). `model_id` 지정 시 최대 5곳의 실측 결과 반환. |
-| `get_station` | 이름 또는 슬러그로 제공자의 지원 모델, 그룹, 데이터 보안 등급, 환불 조건 조회. |
-| `get_model_rankings` | 특정 모델의 실측 그룹, 표본 수, 가용률, 안정성, 지연, 예상 세션 비용 조회. |
-| `compare_relays` | 동일 모델에 대해 2~5개 제공자를 원래 순위를 유지한 채 나란히 비교. |
-| `get_integrity` | 특정 제공자·모델·프로토콜·그룹의 직접 프로브 일치 기록과 측정 시각 조회. |
-| `get_prices` | 공식 기준가와 그룹별 단가를 단위·통화·기록일과 함께 비교. |
-| `list_snapshots` | 최근 30일(베이징 시간) 내 공개된 아카이브 날짜와 스냅샷 버전 조회. |
-| `search_content` | 키워드와 언어로 Folkbench 블로그·연구 논문 검색(요약 및 원문 링크 반환). |
+연결되면 클라이언트가 아래 8개 도구를 자동 탐색해 질문에 맞게 조합 호출합니다:
 
-</details>
+| 분류 | 도구 | 에이전트에 제공하는 기능 |
+| :--- | :--- | :--- |
+| **일일 리포트·스냅샷** | `get_daily_digest` | 최신 또는 지정 날짜의 일일 리포트(모델 커버리지, 신규 중계, 최신 글; `model_id` 지정 시 최대 5곳 실측 반환). |
+| | `list_snapshots` | 최근 30일(베이징 시간) 내 공개된 아카이브 날짜와 스냅샷 버전 조회. |
+| **순위·비교** | `get_model_rankings` | 특정 모델의 실측 그룹, 표본 수, 가용률, 안정성, 지연, 예상 세션 비용 조회. |
+| | `compare_relays` | 동일 모델에 대해 2~5개 제공자를 원래 순위를 유지한 채 나란히 비교. |
+| **제공자·가격** | `get_station` | 이름 또는 슬러그로 제공자의 지원 모델, 그룹, 데이터 보안 등급, 환불 조건 조회. |
+| | `get_prices` | 공식 기준가와 그룹별 단가를 단위·통화·기록일과 함께 비교. |
+| **프로브·연구** | `get_integrity` | 특정 제공자·모델·프로토콜·그룹의 직접 프로브 일치 기록과 측정 시각 조회. |
+| | `search_content` | 키워드와 언어로 Folkbench 블로그·연구 논문 검색(요약 및 원문 링크 반환). |
 
 <a id="skills"></a>
 
-### 선택형 Agent Skills 3종
+## 바로 쓰는 Agent Skills 3종
 
-반복적인 일일 비교나 비용 계산 워크플로가 필요하면 아래 폴더(`SKILL.md` 포함)를 클라이언트 스킬 디렉터리에 넣어 두세요.
+MCP 도구와 함께 날짜 기준 통일, 통화 분리, 출처 인용 규칙이 담긴 3가지 Agent Skills를 제공합니다.
 
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+**한 줄 설치:**
 
-- [**folkbench-daily**](skills/folkbench-daily/SKILL.md) — 최근 두 번의 일일 리포트를 비교해 가용률 변화가 큰 그룹 파악
-- [**folkbench-compare**](skills/folkbench-compare/SKILL.md) — 일일 토큰 사용량(예: 입력 100만 / 출력 20만) 기준 두 그룹의 비용 차이 계산
-- [**folkbench-research**](skills/folkbench-research/SKILL.md) — 추론 강도 등 주제별 Folkbench 연구 검색 및 인용 정리
+```bash
+npx skills add realMatthewhsu/folkbench-mcp
+```
+
+또는 원하는 폴더(`SKILL.md` 포함)를 클라이언트 스킬 디렉터리에 직접 복사할 수 있습니다: [Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+| Skill | 활용 분야 | 예시 프롬프트 |
+| :--- | :--- | :--- |
+| [**folkbench-daily**](skills/folkbench-daily/SKILL.md) | 최근 두 일일 리포트 비교 및 가용률 변동 감지 | "최근 두 일일 리포트를 비교해서 가용률 변화가 큰 그룹을 뽑아 줘." |
+| [**folkbench-compare**](skills/folkbench-compare/SKILL.md) | 일일 토큰 사용량 기준 두 그룹 비용·안정성 비교 | "하루 입력 100만·출력 20만 토큰이면 이 두 그룹 비용 차이가 얼마야?" |
+| [**folkbench-research**](skills/folkbench-research/SKILL.md) | 주제별 Folkbench 연구 논문 검색 및 인용 정리 | "추론 강도에 관한 Folkbench 연구를 날짜순으로 출처와 함께 정리해 줘." |
+
+## Folkbench 웹 바로가기 & FAQ
+
+브라우저에서 순위를 둘러보거나 사용 중인 엔드포인트를 직접 테스트할 수도 있습니다:
+
+[순위](https://folkbench.com/ko/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-rankings) · [제공자 비교](https://folkbench.com/ko/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-compare) · [모델 점검](https://folkbench.com/ko/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-arena) · [빠른 테스트](https://folkbench.com/ko/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-quick-test) · [연구](https://folkbench.com/ko/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-research)
 
 <details>
-<summary>자주 묻는 질문과 사용 한도</summary>
+<summary>목적별 웹 페이지: 디렉터리, 안정성·지연·비용 순위, 평가 방법</summary>
+
+| 궁금한 점 | 바로가기 |
+| :--- | :--- |
+| 내가 쓰는 모델을 어디서 제공하나? | [디렉터리](https://folkbench.com/ko/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-stations) · [중계 비교](https://folkbench.com/ko/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-compare) |
+| 긴 에이전트 작업도 잘 버티나? 첫 토큰 속도는? | [안정성](https://folkbench.com/ko/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-stability) · [지연](https://folkbench.com/ko/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-latency) |
+| 코딩 세션 한 번에 얼마쯤 나오나? | [세션 비용](https://folkbench.com/ko/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-cost) |
+| 모델 품질 저하나 바꿔치기를 어떻게 확인하나? | [모델 점검](https://folkbench.com/ko/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-arena) · [평가 방법](https://folkbench.com/ko/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-methods) |
+| 심층 실험과 데이터 분석은 어디서 보나? | [블로그](https://folkbench.com/ko/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-blog) · [연구](https://folkbench.com/ko/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-research) · [연구 사이트](https://research.folkbench.com/) |
+
+이미 쓰고 있는 엔드포인트는 [빠른 테스트](https://folkbench.com/ko/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-quick-test)로 바로 점검할 수 있습니다(비로그인 하루 2회, [가입·로그인](https://folkbench.com/register?lang=ko&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-register) 시 하루 5회 및 모델 목록 조회; MCP와 별도 한도).
+
+</details>
+
+<details>
+<summary>자주 묻는 질문과 무료 사용 한도</summary>
 
 **순위 1위가 내 작업에도 제일 잘 맞나요?**
 먼저 정확한 모델과 그룹을 확인하세요. 긴 에이전트 작업은 안정성과 표본 수를, 대화형 작업은 첫 토큰 지연 시간을 우선 보는 편이 좋습니다. `compare_relays`로 같은 날짜에 2~5개 제공자를 비교하고 `get_prices`로 단가를 확인하세요.

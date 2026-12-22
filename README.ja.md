@@ -2,36 +2,25 @@
 
 <img src="docs/cover.svg" width="100%" alt="Folkbench MCP · 日報、API 中継サービスの比較、エージェントスキル">
 
-[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
+[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Tools](https://img.shields.io/badge/MCP%20Tools-8%20Read--Only-21634e?style=flat-square)](#tools) [![Skills](https://img.shields.io/badge/Agent%20Skills-3-c8522b?style=flat-square)](#skills) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[スポンサー](#sponsors) · [Folkbench MCP](#mcp) · [クイックスタート](#quickstart)**
+**[スポンサー](#sponsors) · [仕組み](#mcp) · [実例](#comparison) · [60 秒で接続](#quickstart) · [8 つのツール](#tools) · [Agent Skills](#skills)**
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Русский](README.ru.md) · **日本語** · [한국어](README.ko.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
 </div>
 
-# Folkbench · AI API 中継サービスの実測と料金比較
+# Folkbench MCP
 
-Claude・GPT・Gemini を扱うサードパーティの API 中継サービスは、まったく同じモデルでも事業者や料金グループが違うだけで、応答速度・長時間タスクの安定性・実コストが大きく変わります。[Folkbench](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-home) は各サービスの可用率、レイテンシ、料金、モデル挙動の一貫性を毎日実測しています。Web でランキングや自分のエンドポイントを確認できるほか、[Folkbench MCP](#mcp) をつなげばコーディングアシスタントのチャットから直接比較・試算できます。
+**コーディングエージェントに、リアルタイムの AI API 中継実測データを直結。**
 
-[ランキング](https://folkbench.com/ja/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-rankings) · [事業者の比較](https://folkbench.com/ja/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-compare) · [モデルの挙動](https://folkbench.com/ja/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-arena) · [クイックテスト](https://folkbench.com/ja/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-quick-test) · [研究論文](https://folkbench.com/ja/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-research)
-
-<details>
-<summary>目的別の入り口：サービス一覧・各種ランキング・評価方法</summary>
-
-- 使いたいモデルを扱う事業者を探す：[中継サービス一覧](https://folkbench.com/ja/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stations) · [比較ページ](https://folkbench.com/ja/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-compare)
-- 長時間タスクやコストを比べる：[安定性](https://folkbench.com/ja/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stability) · [応答速度](https://folkbench.com/ja/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-latency) · [セッション費用](https://folkbench.com/ja/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-cost)
-- 検証手法や実験レポートを読む：[評価方法](https://folkbench.com/ja/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-methods) · [ブログ](https://folkbench.com/ja/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-blog) · [研究論文](https://folkbench.com/ja/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-research)
-
-いま使っている接続先を手早く確認したい場合は、[クイックテスト](https://folkbench.com/ja/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-quick-test)を使えます。未ログインで 1 日 2 回、[登録・ログイン](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)すると 1 日 5 回まで測定でき、MCP の利用枠とは別カウントです。
-
-</details>
+Folkbench MCP は軽量・外部依存ゼロのローカル **Model Context Protocol (MCP) サーバー**（**8 つの読み取り専用ツール**内蔵）と **3 つの Agent Skills** で、**Claude Code・Codex・Cursor・VS Code** を [Folkbench](https://folkbench.com/ja/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-home) の日次実測データに直接つなぎます。チャットでひとこと聞くだけで、エージェントが 2〜5 社の比較・実トークン量での試算・直接プローブ確認を行い、スナップショット版と出典リンク付きで答えます。
 
 <a id="sponsors"></a>
 
 ## スポンサー
 
-以下のスポンサーが Folkbench の日々の測定と運営を支援しています。紹介文と特典は各社から提供されたもので、最新条件は各サイトをご確認ください（一部リンクには紹介手数料が含まれます）。スポンサー掲載と実測ランキングは完全に独立しています。
+以下のスポンサーが Folkbench の日々の測定と運営を支援しています。紹介文と特典は各社から提供されたもので、最新条件は各サイトをご確認ください（一部リンクには紹介手数料が含まれます）。スポンサー掲載と実測ランキングおよび MCP の返却データは完全に独立しています。
 
 <table>
 <tr>
@@ -52,15 +41,36 @@ Claude・GPT・Gemini を扱うサードパーティの API 中継サービス�
 
 <a id="mcp"></a>
 
-## Folkbench MCP
+## なぜ Folkbench MCP が必要か？
 
-**Claude Code、Codex、Cursor、VS Code** に Folkbench をつなぐと、ブラウザを行き来せずにチャットから日次実測の照会、複数社の比較、トークン量に応じた総額試算、研究記事の検索ができます。すべての回答にアーカイブ日付と出典リンクが付きます。
+LLM の学習知識は過去で止まっていますが、Claude・GPT・Gemini の API 中継サービスの品質と価格は毎日変化します。同じモデルでも事業者や料金グループが変わるだけで、応答速度や長時間タスクの安定性、総額は大きく異なります。モデル単体では「今日いちばん安定している経路」や「100 回実行のリアルな費用」は推測しかできません。
 
-ローカルで動作する軽量のオープンソース MCP サーバー（stdio 接続・外部依存ゼロ）で、**完全な読み取り専用**です。公開済みの実測データだけを参照するため、推論リクエストの中継やルート変更、新規テストの実行は一切行いません。必要なのは Folkbench MCP キーのみで、モデル提供元の API キーはローカルクライアントに残したまま使えます。
+**Folkbench MCP はそのリアルタイムの知識ギャップを埋めます。** 毎日公開される可用率・安定性・レイテンシ・グループ単価・直接プローブ・研究論文を **8 つの読み取り専用 MCP ツール**にまとめ、エージェントが自律的に呼び出せるようにします。
+
+```mermaid
+flowchart LR
+    A["AI コーディングエージェント<br/>Claude Code / Codex / Cursor / VS Code"]
+    B["folkbench-mcp（ローカル）<br/>stdio · JSON-RPC · 依存ゼロ"]
+    C["Folkbench MCP API<br/>folkbench.com/api/mcp"]
+    D["8 つの読み取り専用ツール<br/>日報 · ランキング · 比較 · 単価 · プローブ · 論文"]
+
+    A -- "ローカル stdio（ツール名と引数のみ）" --> B
+    B -- "HTTPS + FOLKBENCH_MCP_KEY" --> C
+    C --> D
+    D -- "日付・スナップショット版・出典付きデータ" --> A
+```
+
+- **外部依存ゼロ**：Node.js 22.18+ / 24 LTS で `src/server.ts` をそのまま起動（`npm install`・ビルド不要）。
+- **厳格な読み取り専用**：公開済みデータのみを参照し、**推論の中継・経路切替・新規テスト実行は一切行いません**。
+- **キー分離**：必要なのは Folkbench MCP キーのみ。モデル提供元の API キーはローカルクライアントに残したまま使えます。
 
 <a id="comparison"></a>
 
+## 実例：ひとこと聞くだけで比較・試算まで完了
+
 > Folkbench で Modelflare と FluxLane の GPT-6.3 Astra を比較して。コードレビューを 100 回（1 回あたり入力 10 万・出力 2 万トークン）回す場合、どっちが安定していて総額はいくら違う？
+
+エージェントが同一測定期間のデータを取得し、自動で比較・試算します：
 
 **回答例**：[2026 年 12 月 21 日の実測アーカイブ](https://folkbench.com/data/v1/daily/2026-12-21.json)では、**安定性は Modelflare が 14.10 ポイント高く**、可用率は FluxLane が上回りました。当日の単価で 100 回実行すると、総額差は Modelflare が約 **0.06 元**安い計算です。
 
@@ -97,13 +107,40 @@ Modelflare の直接プローブは 12 月 21 日 00:15（UTC）に実施され�
 
 <a id="quickstart"></a>
 
-### クイックスタート
+## 60 秒で接続（クイックスタート）
 
-**[ソースをダウンロード](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [キーを作成](https://folkbench.com/ja/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-keys#keys)**　｜　各クライアント設定：[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+**[ZIP をダウンロード](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [無料キーを作成](https://folkbench.com/ja/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-keys#keys)**　｜　各クライアント設定：[Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
 
-1. **MCP キーを発行**：[Folkbench に登録](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)してメール認証を済ませ、「マイページ → アクセスキー」からキーを作成します（全文表示は一度限りなのでその場で保管してください）。
-2. **ソースを展開して環境変数を設定**：Node.js 22.18+（または 24 LTS）が必要です。リポジトリを展開するだけで動かせるため、**`npm install` は不要**です。クライアント起動時に読める環境変数 `FOLKBENCH_MCP_KEY` にキーを設定します。
-3. **クライアント設定へ追加**：パスをローカルの絶対パスに書き換えて設定へ追加します。Codex（`~/.codex/config.toml`）の例：
+### 1. リポジトリ取得と MCP キー発行（`npm install` 不要）
+
+**Node.js 22.18+ または 24 LTS** を用意し、リポジトリを取得（または ZIP を展開）します：
+
+```bash
+git clone https://github.com/realMatthewhsu/folkbench-mcp.git
+```
+
+[Folkbench に登録](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)してメール認証後、「マイページ → アクセスキー」でキーを発行（表示は一度限り）し、環境変数 `FOLKBENCH_MCP_KEY` に設定します。
+
+### 2. クライアント設定へ追加
+
+パスをローカルの `folkbench-mcp/src/server.ts` の絶対パスに置き換えます（Cursor / VS Code は `docs/clients.md` を参照）：
+
+**Claude Code**（`.mcp.json`）
+
+```json
+{
+  "mcpServers": {
+    "folkbench": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/absolute/path/to/folkbench-mcp/src/server.ts"],
+      "env": { "FOLKBENCH_MCP_KEY": "${FOLKBENCH_MCP_KEY}" }
+    }
+  }
+}
+```
+
+**Codex**（`~/.codex/config.toml`）
 
 ```toml
 [mcp_servers.folkbench]
@@ -112,28 +149,63 @@ args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
 env_vars = ["FOLKBENCH_MCP_KEY"]
 ```
 
-4. **再起動して試す**：クライアントを再起動し、新しいチャットで次のように聞いてみてください。
-   > 「Folkbench の最新の日報を見て、実測データがある Claude モデルとそれぞれの測定事業者数を教えて。日付と出典も付けて。」
+### 3. 再起動して試す
+
+クライアントを再起動し、新しいチャットで次のように聞いてみてください：
+
+> 「Folkbench の最新の日報を見て、実測データがある Claude モデルとそれぞれの測定事業者数を教えて。日付と出典も付けて。」
 
 <a id="tools"></a>
 
+## 8 つの読み取り専用 MCP ツール
+
+接続すると、クライアントが以下の 8 ツールを自動認識し、質問に応じて組み合わせて呼び出します：
+
+| カテゴリ | ツール | エージェントに提供する機能 |
+| :--- | :--- | :--- |
+| **日報・スナップショット** | `get_daily_digest` | 最新または指定日の日報（モデル網羅・新規掲載・最新記事）。`model_id` 指定時は最大 5 社の実測値を取得。 |
+| | `list_snapshots` | 直近 30 日間（北京時間）に公開されたアーカイブ日付とバージョンを一覧表示。 |
+| **ランキング・比較** | `get_model_rankings` | モデルごとの実測グループ、件数、可用率、安定性、遅延、推定セッション費用を取得。 |
+| | `compare_relays` | 同一モデルについて 2〜5 社を横並び比較（元の順位を保持）。 |
+| **事業者・料金** | `get_station` | 事業者名やスラッグから対応モデル、グループ、データ安全性、返金条件を確認。 |
+| | `get_prices` | 公式参考価格と各グループの単価を単位・通貨・記録日付きで照合。 |
+| **プローブ・論文** | `get_integrity` | 同一事業者・モデル・グループ・直結方式の直接プローブ一致数と測定時刻を確認。 |
+| | `search_content` | キーワードと言語で Folkbench のブログや研究論文を検索し、要約とリンクを取得。 |
+
+<a id="skills"></a>
+
+## 3 つの Agent Skills
+
+MCP ツールに加え、日付合わせや通貨分離、出典明記の手順を組み込んだ 3 つの Agent Skills を同梱しています。
+
+**ワンコマンド導入：**
+
+```bash
+npx skills add realMatthewhsu/folkbench-mcp
+```
+
+手動で配置する場合は、各フォルダごとスキルディレクトリへコピーしてください：[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+| Skill | 得意なタスク | 呼び出し例 |
+| :--- | :--- | :--- |
+| [**folkbench-daily**](skills/folkbench-daily/SKILL.md) | 直近 2 回の日報を比較し可用率の変動を抽出 | 「直近 2 回の日報を比べて、可用率が大きく動いたグループを教えて」 |
+| [**folkbench-compare**](skills/folkbench-compare/SKILL.md) | 日次トークン量に応じた 2 グループの総額・安定性比較 | 「毎日入力 100 万・出力 20 万トークンだと、この 2 グループの費用差は？」 |
+| [**folkbench-research**](skills/folkbench-research/SKILL.md) | テーマ別に Folkbench 研究論文を検索・引用 | 「推論強度に関する Folkbench の研究を日付順で出典付きでまとめて」 |
+
+## Folkbench Web 版・FAQ
+
+ブラウザから直接ランキングを見たり、自分の接続先をテストしたりもできます：
+
+[ランキング](https://folkbench.com/ja/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-rankings) · [事業者の比較](https://folkbench.com/ja/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-compare) · [モデルの挙動](https://folkbench.com/ja/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-arena) · [クイックテスト](https://folkbench.com/ja/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-quick-test) · [研究論文](https://folkbench.com/ja/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-research)
+
 <details>
-<summary>8 つの読み取り専用ツールと 3 つの Agent Skills</summary>
+<summary>Web 版の目的別リンク（一覧・安定性・遅延・費用・評価方法）</summary>
 
-| ツール | できること |
-| :--- | :--- |
-| `get_daily_digest` | 最新または指定日の日報（モデル網羅・新規掲載・最新記事）。`model_id` 指定時は最大 5 社の実測値を取得。 |
-| `get_station` | 事業者名やスラッグから対応モデル、グループ、データ安全性、返金条件を確認。 |
-| `get_model_rankings` | モデルごとの実測グループ、件数、可用率、安定性、遅延、推定セッション費用を取得。 |
-| `compare_relays` | 同一モデルについて 2〜5 社を横並び比較（元の順位を保持）。 |
-| `get_integrity` | 同一事業者・モデル・グループ・直結方式の直接プローブ一致数と測定時刻を確認。 |
-| `get_prices` | 公式参考価格と各グループの単価を単位・通貨・記録日付きで照合。 |
-| `list_snapshots` | 直近 30 日間（北京時間）に公開されたアーカイブ日付とバージョンを一覧表示。 |
-| `search_content` | キーワードと言語で Folkbench のブログや研究論文を検索し、要約とリンクを取得。 |
+- 使いたいモデルを扱う事業者を探す：[中継サービス一覧](https://folkbench.com/ja/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stations) · [比較ページ](https://folkbench.com/ja/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-compare)
+- 長時間タスクやコストを比べる：[安定性](https://folkbench.com/ja/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-stability) · [応答速度](https://folkbench.com/ja/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-latency) · [セッション費用](https://folkbench.com/ja/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-cost)
+- 検証手法や実験レポートを読む：[評価方法](https://folkbench.com/ja/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-methods) · [ブログ](https://folkbench.com/ja/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-blog) · [研究論文](https://folkbench.com/ja/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-research)
 
-必要なフォルダごとクライアントのスキルディレクトリに配置すると、[日報比較（folkbench-daily）](skills/folkbench-daily/SKILL.md)、[料金比較（folkbench-compare）](skills/folkbench-compare/SKILL.md)、[論文検索（folkbench-research）](skills/folkbench-research/SKILL.md)の 3 つのスキルも使えます。
-
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+自分の接続先を確認するには[クイックテスト](https://folkbench.com/ja/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-quick-test)が使えます（未ログインで 1 日 2 回、[登録・ログイン](https://folkbench.com/register?lang=ja&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-register)で 1 日 5 回。MCP とは別枠です）。
 
 </details>
 

@@ -2,96 +2,102 @@
 
 <img src="docs/cover.svg" width="100%" alt="Folkbench MCP · Tagesberichte, Relay-Vergleiche und Agent Skills">
 
-[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/de/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
+[![Folkbench](https://img.shields.io/badge/folkbench.com-533afd?style=flat-square)](https://folkbench.com/de/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-badge) [![MCP](https://img.shields.io/badge/MCP-stdio-191921?style=flat-square)](#quickstart) [![Tools](https://img.shields.io/badge/MCP%20Tools-8%20Read--Only-21634e?style=flat-square)](#tools) [![Skills](https://img.shields.io/badge/Agent%20Skills-3-c8522b?style=flat-square)](#skills) [![Node](https://img.shields.io/badge/Node.js-22.18%2B-43524b?style=flat-square)](#quickstart) [![License](https://img.shields.io/badge/License-Apache--2.0-56566a?style=flat-square)](LICENSE)
 
-**[Sponsoren](#sponsors) · [Folkbench MCP](#mcp) · [Schnellstart](#quickstart)**
+**[Sponsoren](#sponsors) · [Funktionsweise](#mcp) · [Praxisbeispiel](#comparison) · [Schnellstart](#quickstart) · [8 MCP-Tools](#tools) · [Agent Skills](#skills)**
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · **Deutsch** · [Português](README.pt.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md)
 
 </div>
 
-# Folkbench · Benchmarks & Preise für KI-API-Relays
+# Folkbench MCP
 
-Bei Drittanbieter-Relays für Claude, GPT und Gemini kann selbst dasselbe Modell je nach Anbieter und Tarifgruppe völlig anders performen — Tempo, Stabilität bei langen Läufen und reale Kosten weichen oft stark ab. [Folkbench](https://folkbench.com/de/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-home) misst täglich Verfügbarkeit, Latenz, Preise und Modellkonsistenz. Du kannst die Ranglisten im Browser prüfen, deinen eigenen Endpunkt testen oder [Folkbench MCP](#mcp) anbinden und Vergleiche sowie Kostenrechnungen direkt im Coding-Assistenten erledigen.
+**Versorge deinen KI-Coding-Agenten mit aktuellen Messwerten, Preisen und Direktprüfungen für API-Relays.**
 
-[Ranglisten](https://folkbench.com/de/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-rankings) · [Anbieter vergleichen](https://folkbench.com/de/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-compare) · [Modellprüfungen](https://folkbench.com/de/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-arena) · [Schnelltest](https://folkbench.com/de/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-quick-test) · [Forschung](https://folkbench.com/de/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-research)
-
-<details>
-<summary>Direkteinstiege: Verzeichnis, Ranglisten, Schnelltest & Forschung</summary>
-
-| Was du prüfen willst | Direkt hin |
-| :--- | :--- |
-| Welche Anbieter haben genau mein Modell? | [Verzeichnis](https://folkbench.com/de/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-stations) · [Relays vergleichen](https://folkbench.com/de/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-compare) |
-| Halten lange Agent-Läufe durch? Wie schnell kommt das erste Token? | [Stabilität](https://folkbench.com/de/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-stability) · [Latenz](https://folkbench.com/de/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-latency) |
-| Was kostet eine echte Coding-Session? | [Sitzungskosten](https://folkbench.com/de/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-cost) |
-| Wie prüft Folkbench auf Modell-Downgrades? | [Modellprüfungen](https://folkbench.com/de/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-arena) · [Methodik](https://folkbench.com/de/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-methods) |
-| Wo finde ich detaillierte Auswertungen und Studien? | [Blog](https://folkbench.com/de/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-blog) · [Forschung](https://folkbench.com/de/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-research) · [Forschungsseite](https://research.folkbench.com/) |
-
-Wenn du eine bestehende Route kurz prüfen willst, nutze den [Schnelltest](https://folkbench.com/de/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-quick-test): ohne Anmeldung 2 Tests pro Tag, nach [Registrierung und Login](https://folkbench.com/register?lang=de&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-register) 5 pro Tag inklusive Abruf der Modellliste deines Endpunkts (Kontingent getrennt von MCP).
-
-</details>
+Folkbench MCP ist ein leichtgewichtiger, lokaler **Model Context Protocol (MCP)-Server** ohne Drittanbieter-Abhängigkeiten (**8 schreibgeschützte Tools**) samt **3 einsatzbereiten Agent Skills**, der **Claude Code, Codex, Cursor und VS Code** direkt mit den täglichen Messungen von [Folkbench](https://folkbench.com/de/?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-home) verbindet. Stelle eine Frage im Chat — dein Agent vergleicht 2–5 Anbieter im selben Zeitfenster, kalkuliert reale Token-Kosten, prüft Direktproben und zitiert Archivdatum, Version und Quell-URL.
 
 <a id="sponsors"></a>
 
 ## Sponsoren
 
-Diese Anbieter unterstützen die täglichen Messungen und den Betrieb von Folkbench. Beschreibungen und Angebote stammen von den jeweiligen Sponsoren (aktuelle Konditionen bitte auf deren Websites prüfen; Links können Provisionen enthalten). Gesponserte Einträge sind strikt von den gemessenen Ranglisten getrennt.
+Diese Anbieter unterstützen die täglichen Messungen und den Betrieb von Folkbench. Beschreibungen und Angebote stammen von den jeweiligen Sponsoren (aktuelle Bedingungen bitte direkt auf deren Websites prüfen; über die Links kann eine Provision anfallen). Bezahlte Platzierungen sind vollständig getrennt von den gemessenen Ranglisten und MCP-Daten.
 
 <table>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
-<p><a href="https://folkbench.com/go/modelflare?source=readme_de"><b>Modelflare</b></a> ist ein KI-Gateway der in den USA registrierten Havenbyte LLC mit über 80 Modellen auf einer Plattform — darunter GPT, Claude, Gemini, Grok sowie Bild- und Videomodelle — offen für globale Partnerschaften und Unternehmenskunden.</p>
-<p><b>Garantie der Cache-Trefferquote:</b> Ausgewählte OpenAI-Gruppen (Price Priority, Stable, Premium) garantieren je nach Gruppe 65 %, 75 % oder 85 % tägliche Cache-Trefferquote. Fällt berechtigter Traffic darunter, schreibt Modelflare die Differenz nach der Abrechnung automatisch im Nutzungs-Dashboard gut.</p>
-<p><b>Sondertarife:</b> Eine einmalige Aufladung ab US$20 schaltet die 0,015× GPT-Sondergruppe frei, ab US$50 die 0,1× Claude-Sondergruppe. Über <a href="https://folkbench.com/go/modelflare?source=readme_de">diesen exklusiven Link</a> gibt es US$0,25 Startguthaben.</p>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_de"><b>Modelflare</b></a> ist ein KI-Gateway von Havenbyte LLC, einem in den USA registrierten Unternehmen, das über eine Plattform mehr als 80 Modelle bietet — darunter GPT, Claude, Gemini, Grok sowie Bild- und Videomodelle. Geschäftspartnerschaften und Unternehmensanfragen aus aller Welt sind willkommen.</p>
+<p><b>Garantie der Cache-Trefferquote:</b> Ausgewählte OpenAI-Gruppen der Kategorien Price Priority, Stable und Premium garantieren eine tägliche Cache-Trefferquote von 65 %, 75 % oder 85 %, je nach Gruppe. Liegen berechtigte Anfragen unter dem Zielwert, schreibt Modelflare die Differenz nach der Abrechnung in der Nutzungsübersicht gut.</p>
+<p><b>Sondertarife:</b> Eine einzelne Aufladung von US$20 schaltet die GPT-Sondergruppe mit dem Preisfaktor 0,015× frei; eine einzelne Aufladung von US$50 schaltet die Claude-Sondergruppe mit dem Preisfaktor 0,1× frei. Bei Registrierung über <a href="https://folkbench.com/go/modelflare?source=readme_de">diesen exklusiven Link</a> gibt es US$0,25 Startguthaben.</p>
 </td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
-<td><a href="https://folkbench.com/go/fluxlane?source=readme_de"><b>FluxLane</b></a><br>API-Gateway für Entwicklerteams mit GPT, Claude, Gemini, DeepSeek und GLM — inklusive Policy-Routing, Multi-Route-Failover und Modellprüfberichten. Unternehmen und Hochschulen in China können Verträge, Rechnungen und Überweisungen anfragen. Preisfaktoren ab 0,1×, plus US$2 Testguthaben für Neukunden.</td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme_de"><b>FluxLane</b></a><br>Ein API-Gateway für Entwicklerteams, die GPT, Claude, Gemini, DeepSeek und GLM nutzen — mit richtlinienbasiertem Routing, Ausweichrouten und Modellprüfberichten. Unternehmen und Hochschulen in China können Verträge, Rechnungen und Überweisungen anfragen. Preisfaktoren beginnen bei 0,1×, neue Nutzer erhalten US$2 Testguthaben.</td>
 </tr>
 </table>
 
-Interesse an einer Sponsoren-Platzierung? Alle Infos zum erweiterten Tarif gibt es unter [Dienst registrieren](https://folkbench.com/de/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-sponsors) (Freischaltung nach Prüfung).
+Interesse an einem Sponsoring? Auf [Dienst registrieren](https://folkbench.com/de/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-sponsors) findest du alle Details zum erweiterten Tarif und zu README-Sponsorenplätzen (Veröffentlichung nach Prüfung).
 
 <a id="mcp"></a>
 
-## Folkbench MCP
+## Warum Folkbench MCP?
 
-Mit Folkbench in **Claude Code, Codex, Cursor oder VS Code** fragst du tägliche Messwerte, Anbietervergleiche, reale Token-Kosten und Folkbench-Studien direkt im Chat ab — immer mit Archivdatum und Quellenlink.
+Sprachmodelle haben statisches Trainingswissen, während sich Drittanbieter-API-Relays für Claude, GPT und Gemini täglich ändern: Dasselbe Modell verhält sich je nach Anbieter und Tarifgruppe bei Latenz, Langzeitstabilität und Preis völlig unterschiedlich. Ohne aktuelle Daten kann ein Coding-Agent nur raten, welche Route diese Woche stabil lief oder was 100 Durchläufe kosten.
 
-Der Server ist quelloffen, läuft leichtgewichtig lokal über stdio ohne Drittanbieter-Abhängigkeiten und arbeitet **strikt lesend**: Er liest nur veröffentlichte Folkbench-Daten, leitet keine Inferenzanfragen weiter, ändert keine Routen und startet keine neuen Tests. Du brauchst lediglich einen Folkbench-MCP-Schlüssel; deine Modell-API-Keys bleiben in deinem lokalen Client.
+**Folkbench MCP schließt genau diese Wissenslücke.** Es stellt Folkbenchs tägliche Messungen zu Verfügbarkeit, Stabilität, Latenz, Preisen, Direktprüfungen und Forschungsberichten als **8 strukturierte, schreibgeschützte MCP-Tools** bereit, die dein Agent direkt aufruft.
+
+```mermaid
+flowchart LR
+    A["KI-Coding-Agent<br/>Claude Code / Codex / Cursor / VS Code"]
+    B["folkbench-mcp (lokal)<br/>stdio · JSON-RPC · 0 Abhängigkeiten"]
+    C["Folkbench MCP API<br/>folkbench.com/api/mcp"]
+    D["8 Schreibgeschützte Tools<br/>Digest · Ranglisten · Vergleich · Preise · Proben · Forschung"]
+
+    A -- "lokales stdio (nur Toolname & Argumente)" --> B
+    B -- "HTTPS + FOLKBENCH_MCP_KEY" --> C
+    C --> D
+    D -- "Ergebnisse mit Archivdatum, Version & Quelle" --> A
+```
+
+- **Keine Drittanbieter-Abhängigkeiten:** Läuft als `src/server.ts` direkt auf Node.js 22.18+ / 24 LTS — ohne `npm install` und ohne Build-Schritt.
+- **Strikt schreibgeschützt:** Liest ausschließlich veröffentlichte Folkbench-Archive — **leitet keine Inferenzanfragen weiter, wechselt keine Routen und startet keine neuen Tests**.
+- **Saubere Schlüsseltrennung:** Benötigt nur einen Folkbench-MCP-Schlüssel; API-Schlüssel deiner Modellanbieter bleiben sicher im lokalen Client.
 
 <a id="comparison"></a>
 
-> Vergleiche mit Folkbench GPT-6.3 Astra bei Modelflare und FluxLane. Ich plane 100 Code-Reviews mit je ca. 100.000 Eingabe- und 20.000 Ausgabetokens — welche Gruppe war stabiler, und wie groß ist der Preisunterschied insgesamt?
+## Praxisbeispiel: ein Prompt, verifizierter Vergleich & Kostenrechnung
 
-**Beispielantwort**: Laut den [Messungen vom 21. Dezember 2026](https://folkbench.com/data/v1/daily/2026-12-21.json) lag **Modelflare bei der Stabilität 14,10 Prozentpunkte vorn**, während FluxLane die höhere Verfügbarkeit erreichte. Zu den Tagestarifen sind 100 Reviews bei Modelflare rund **0,06 CNY günstiger**.
+> Vergleiche mit Folkbench GPT-6.3 Astra bei Modelflare und FluxLane. Ich brauche 100 Code-Reviews, jedes mit 100.000 Eingabe- und 20.000 Ausgabetokens. Welche Gruppe war stabiler, und wie groß ist der Unterschied bei den Gesamtkosten?
 
-| Anbieter und Gruppe | Stichproben | Verfügbarkeit | Stabilität | Kosten (100 Reviews) |
+Dein Agent lädt automatisch dasselbe Messfenster und rechnet nach:
+
+**Beispielantwort** · In den [Messungen vom 21. Dezember 2026](https://folkbench.com/data/v1/daily/2026-12-21.json) lag **Modelflare bei der Stabilität 14,10 Prozentpunkte höher**, während FluxLane die höhere Verfügbarkeit erreichte. Zu den erfassten Preisen wären 100 Reviews bei Modelflare etwa **0,06 CNY günstiger**.
+
+| Anbieter und Gruppe | Stichproben | Verfügbarkeit | Stabilität | Kosten für 100 Reviews |
 | :--- | ---: | ---: | ---: | ---: |
 | [Modelflare](https://folkbench.com/de/services/modelflare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-example-modelflare) · `openai-first-topup` | 157 | 98,09 % | 95,45 % | 15,94 CNY |
 | [FluxLane](https://folkbench.com/de/services/fluxlane?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-example-fluxlane) · `GPT-PLUS｜优选线路` | 46 | 100 % | 81,35 % | 16,00 CNY |
 
 <details>
-<summary>Rechenweg, veröffentlichte Ränge und Prüfergebnisse ansehen</summary>
+<summary>Tool-Argumente, Rechnung, veröffentlichte Ränge und Prüfergebnisse ansehen</summary>
 
-Beide [GPT-6.3 Astra](https://folkbench.com/de/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-example-model)-Gruppen wurden im selben 24h-Fenster gemessen: 20. Dezember 13:00 bis 21. Dezember 13:00 UTC. Preise in CNY pro Million Tokens:
+Beide Gruppen von [GPT-6.3 Astra](https://folkbench.com/de/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-example-model) teilen dasselbe 24-Stunden-Fenster vom 20. Dezember, 13:00 Uhr, bis zum 21. Dezember, 13:00 Uhr UTC. Preise in CNY je Million Tokens:
 
-| Rang | Anbieter | Eingabe | Ausgabe | Übereinstimmungen / vergleichbar |
+| Rang | Anbieter | Eingabe | Ausgabe | Übereinstimmungen / vergleichbare Antworten |
 | ---: | :--- | ---: | ---: | ---: |
-| 1 | Modelflare | 0,7968 | 3,984 | 689 / 690 |
+| 1 | Modelflare | 0,7968 | 3,984 | 689/690 |
 | 6 | FluxLane | 0,80 | 4,00 | Keine Daten |
 
-100 Reviews entsprechen 10 Mio. Eingabe- und 2 Mio. Ausgabetokens, gerechnet mit ungerundeten Sätzen (ohne Cache-Rabatte, Retries oder Zusatzgebühren):
+100 Reviews verbrauchen 10 Millionen Eingabe- und 2 Millionen Ausgabetokens, berechnet aus ungerundeten Sätzen (ohne Cache-Rabatte, Wiederholungen und Zusatzgebühren):
 
 - Modelflare: `10 × 0,7968 + 2 × 3,984 = 15,936 CNY`
 - FluxLane: `10 × 0,80 + 2 × 4,00 = 16,00 CNY`
 
-Die Direktprüfung für Modelflare lief am 21. Dezember um 00:15 UTC; für diese FluxLane-Gruppe enthält das Archiv keine vergleichbare Direktprüfung.
+Die Direktprüfung von Modelflare wurde am 21. Dezember um 00:15 UTC gemessen; dieses Archiv enthält keine vergleichbare Direktprüfung für diese FluxLane-Gruppe.
 
 - Snapshot: `public-eede3a37868bac4e481bc6f4d221ace3d528703bccb1086b18c49891e38e3932`
-- Reproduzierbare Argumente für `compare_relays` (nach 30 Tagen über das obige Archiv-JSON prüfbar; aktuelle Daten über `list_snapshots`):
+- Reproduzierbare `compare_relays`-Argumente (nach 30 Tagen über den Archivlink oben prüfen; für aktuelle Daten `list_snapshots` aufrufen):
 
 ```json
 {"model_id":"gpt-6-3-astra","date":"2026-12-21","station_slugs":["modelflare","fluxlane"]}
@@ -99,15 +105,52 @@ Die Direktprüfung für Modelflare lief am 21. Dezember um 00:15 UTC; für diese
 
 </details>
 
+### Weitere Prompts für deinen Agenten
+
+| Ziel | Direkt in den Assistenten kopieren | Aufgerufene Tools |
+| :--- | :--- | :--- |
+| Tagesabdeckung prüfen | Liste Claude-Modelle mit gemessenen Routen im neuesten Folkbench-Bericht. Lass mich eines wählen und vergleiche dann Stichproben, Verfügbarkeit und Stabilität jeder Gruppe an diesem Datum. Verlinke die Quelle. | `get_daily_digest` → `get_model_rankings` |
+| Token-Kosten schätzen | Vergleiche auf Folkbench die Preise von GPT-6.3 Astra für 100.000 Eingabe- und 20.000 Ausgabetokens. Gruppiere die Schätzungen nach Währung und markiere fehlende Preise. | `get_prices` |
+| Gemini-Latenz vergleichen | Finde mit Folkbench Gemini-Modelle mit Messungen. Lass mich eines wählen und vergleiche dann die Zeit bis zum ersten Token, die Stichprobe und das Beobachtungsfenster auf der aktuellen Liste. Markiere fehlende Daten. | `get_daily_digest` → `get_model_rankings` |
+| Direktprüfungen ansehen | Frag mich nach Anbieter, Modell und Gruppe. Hole die passenden Direktprüfungen von Folkbench. Zeige Übereinstimmungen, vergleichbare Antworten, Zeitstempel und Quellen. Markiere fehlende Belege. | `get_integrity` |
+| Forschung durchsuchen | Finde Folkbench-Forschung zur Reasoning-Intensität. Gib mir zu jeder Arbeit Datum, Zusammenfassung und den Link zum Original. | `search_content` |
+
 <a id="quickstart"></a>
 
-### Schnellstart
+## Einrichtung in 60 Sekunden
 
-**[Quellcode laden](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [Schlüssel erstellen](https://folkbench.com/de/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-keys#keys)**　|　Client-Vorlagen: [Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
+**[ZIP herunterladen](https://github.com/realMatthewhsu/folkbench-mcp/archive/refs/heads/main.zip) · [Kostenlosen Schlüssel erstellen](https://folkbench.com/de/account?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-keys#keys)**　|　Clients: [Claude Code](docs/clients.md#claude-code) · [Codex](docs/clients.md#codex) · [Cursor](docs/clients.md#cursor) · [VS Code](docs/clients.md#vs-code)
 
-1. **MCP-Schlüssel holen:** [Bei Folkbench registrieren](https://folkbench.com/register?lang=de&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-register), E-Mail bestätigen und unter **Persönlicher Bereich → Zugriffsschlüssel** einen Schlüssel erstellen (wird nur einmal angezeigt, sofort speichern).
-2. **Entpacken & Umgebungsvariable setzen:** Voraussetzung ist Node.js 22.18+ (oder 24 LTS). Repo laden und entpacken — **kein `npm install` und kein Build nötig**. Den Schlüssel als `FOLKBENCH_MCP_KEY` in der Startumgebung deines Clients setzen.
-3. **Im Client eintragen:** Vorlage aus der [Client-Konfiguration](docs/clients.md#setup) übernehmen und den absoluten Pfad einsetzen. Für [Codex](https://developers.openai.com/codex/mcp/) reicht dieser Block in `~/.codex/config.toml`:
+### 1. Code holen & MCP-Schlüssel anlegen (ohne `npm install`)
+
+Benötigt **Node.js 22.18+ oder 24 LTS**. Repository klonen (oder ZIP herunterladen und entpacken):
+
+```bash
+git clone https://github.com/realMatthewhsu/folkbench-mcp.git
+```
+
+Anschließend [bei Folkbench registrieren](https://folkbench.com/register?lang=de&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-register), E-Mail bestätigen, unter **Persönlicher Bereich → Zugriffsschlüssel** einen Schlüssel erstellen (wird nur einmal angezeigt) und als Umgebungsvariable `FOLKBENCH_MCP_KEY` setzen.
+
+### 2. Client verbinden
+
+Ersetze den Beispielpfad durch deinen absoluten Pfad zu `folkbench-mcp/src/server.ts` (für Cursor und VS Code siehe die [Anleitung zur Client-Konfiguration](docs/clients.md#setup)):
+
+**Claude Code** (`.mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "folkbench": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/absolute/path/to/folkbench-mcp/src/server.ts"],
+      "env": { "FOLKBENCH_MCP_KEY": "${FOLKBENCH_MCP_KEY}" }
+    }
+  }
+}
+```
+
+**Codex** (`~/.codex/config.toml` · [Codex MCP-Doku](https://developers.openai.com/codex/mcp/))
 
 ```toml
 [mcp_servers.folkbench]
@@ -116,69 +159,90 @@ args = ["/absolute/path/to/folkbench-mcp/src/server.ts"]
 env_vars = ["FOLKBENCH_MCP_KEY"]
 ```
 
-4. **Neu starten & ausprobieren:** Client neu starten und im neuen Chat fragen:
-   > „Schau in den neuesten Folkbench-Tagesbericht: Welche Claude-Modelle haben aktuelle Messungen, wie viele Anbieter gibt es je Modell, und was sind Archivdatum und Quelle?“
+### 3. Neu starten & testen
 
-### Typische Fragen für den Alltag
+Starte deinen Client neu, öffne einen frischen Chat und frage:
 
-| Aufgabe | Direkt in den Chat kopieren |
-| :--- | :--- |
-| Tagesbericht prüfen | Schau im neuesten Folkbench-Bericht nach Claude-Modellen mit Messwerten. Sobald ich eines auswähle, vergleiche Stichproben, Verfügbarkeit und Stabilität je Gruppe mit Quellenlink. |
-| Token-Kosten schätzen | Hol mir bei Folkbench die Ein- und Ausgabepreise für GPT-6.3 Astra und rechne 100.000 Eingabe- plus 20.000 Ausgabetokens nach Währung getrennt durch (fehlende Preise überspringen). |
-| Gemini-Latenz vergleichen | Such bei Folkbench gemessene Gemini-Modelle heraus und vergleiche im aktuellen Ranking Zeit bis zum ersten Token, Stichprobengröße und Zeitfenster. |
-| Direktprüfungen ansehen | Prüf bei Folkbench die Direktproben für einen bestimmten Anbieter, ein Modell und eine Gruppe — zeig Trefferquote, Stichproben, Zeitstempel und sag Bescheid, falls nichts vorliegt. |
-| Studien durchsuchen | Such Folkbench-Studien zur Reasoning-Intensität heraus und gib mir Datum, Kernaussagen und Originallink. |
+> „Liste anhand des neuesten Folkbench-Berichts die Claude-Modelle mit Messungen, die Zahl der Anbieter je Modell, das Archivdatum und die Quelle.“
 
 <a id="tools"></a>
 
-<details>
-<summary>8 integrierte Read-only-Tools</summary>
+## 8 integrierte schreibgeschützte MCP-Tools
 
-| Tool | Zweck |
-| :--- | :--- |
-| `get_daily_digest` | Tagesbericht für heute oder ein bestimmtes Datum: Abdeckung, neue Relays und Artikel (mit `model_id` bis zu 5 gemessene Relays). |
-| `get_station` | Anbieter nach Name oder Slug: gelistete Modelle, Gruppen, Datensicherheit und Erstattungsregeln. |
-| `get_model_rankings` | Gemessene Gruppen eines Modells mit Stichproben, Verfügbarkeit, Stabilität, Latenz und geschätzten Sitzungskosten. |
-| `compare_relays` | Vergleicht 2–5 Anbieter für genau ein Modell unter Beibehaltung der ursprünglichen Ränge. |
-| `get_integrity` | Datierte Direktprüfungen für denselben Anbieter, dasselbe Modell, Protokoll und dieselbe Gruppe. |
-| `get_prices` | Offizielle Referenzpreise neben Gruppenangeboten mit Einheit, Währung und Datum. |
-| `list_snapshots` | Veröffentlichte Archivdaten und Versionen der letzten 30 Kalendertage (Pekinger Zeit). |
-| `search_content` | Durchsucht Blogartikel und Forschung nach Stichwort und Sprache samt Zusammenfassung und Link. |
+Nach der Verbindung erkennt dein Client alle 8 Tools automatisch und ruft sie bei Bedarf auf:
 
-</details>
+| Kategorie | Tool | Funktion für deinen Agenten |
+| :--- | :--- | :--- |
+| **Tagesbericht & Snapshots** | `get_daily_digest` | Aktueller oder datierter Tagesbericht: Modellabdeckung, neue Relays und aktuelle Artikel (mit `model_id` bis zu 5 gemessene Relays). |
+| | `list_snapshots` | Veröffentlichte Archivdaten und Snapshot-Versionen der letzten 30 Kalendertage nach Pekinger Zeit. |
+| **Ranglisten & Vergleich** | `get_model_rankings` | Gemessene Gruppen eines Modells mit Stichproben, Verfügbarkeit, Stabilität, Latenz und geschätzten Sitzungskosten. |
+| | `compare_relays` | Direkter Vergleich von 2–5 Anbietern für genau ein Modell unter Beibehaltung der ursprünglichen Ränge. |
+| **Anbieter & Preise** | `get_station` | Suche nach Name oder Slug: gelistete Modelle, Gruppen, Datensicherheit und Erstattungsbedingungen. |
+| | `get_prices` | Offizielle Referenzpreise neben Gruppenangeboten mit Einheit, Währung und Datum. |
+| **Prüfungen & Forschung** | `get_integrity` | Datierte Direktprüfungen für dieselbe Station, dasselbe Modell, dasselbe Protokoll und dieselbe Gruppe. |
+| | `search_content` | Stichwort- und Sprachsuche in Folkbench-Blogartikeln und Forschungsberichten samt Zusammenfassungen und Quelllinks. |
 
 <a id="skills"></a>
 
-### 3 optionale Agent Skills
+## 3 einsatzbereite Agent Skills
 
-Für wiederkehrende Tagesvergleiche, Kostenrechnungen oder Quellenrecherchen kannst du die gewünschten Ordner (inkl. `SKILL.md`) einfach ins Skills-Verzeichnis deines Clients legen:
+Zusätzlich zu den MCP-Tools enthält dieses Repository 3 Workflow-Skills nach der Agent-Skills-Spezifikation, damit dein Agent Daten sauber abgleicht, Währungen trennt und Quellen korrekt zitiert.
 
-[Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+**Installation mit einem Befehl:**
 
-- [**folkbench-daily**](skills/folkbench-daily/SKILL.md) — Vergleicht die letzten beiden Tagesberichte auf deutliche Verfügbarkeits-Ausreißer
-- [**folkbench-compare**](skills/folkbench-compare/SKILL.md) — Rechnet den Tagespreisunterschied für dein Token-Volumen (z. B. 1 Mio. Ein- / 200k Ausgabetokens)
-- [**folkbench-research**](skills/folkbench-research/SKILL.md) — Findet und zitiert Folkbench-Studien etwa zur Reasoning-Intensität
+```bash
+npx skills add realMatthewhsu/folkbench-mcp
+```
+
+Alternativ kannst du jeden Skill-Ordner (inklusive `SKILL.md`) manuell kopieren: [Codex](https://developers.openai.com/codex/skills/) → `~/.agents/skills/` · [Claude Code](https://code.claude.com/docs/en/skills) → `~/.claude/skills/`
+
+| Skill | Ideal für | Beispiel-Prompt |
+| :--- | :--- | :--- |
+| [**folkbench-daily**](skills/folkbench-daily/SKILL.md) | Vergleich der letzten beiden Tagesberichte auf Verfügbarkeitsänderungen | „Vergleiche Abdeckung und Verfügbarkeit der letzten beiden Veröffentlichungsdaten.“ |
+| [**folkbench-compare**](skills/folkbench-compare/SKILL.md) | Kosten- und Stabilitätsvergleich für dein tägliches Token-Volumen | „Vergleiche diese beiden Gruppen bei 1 Mio. Eingabe- und 200.000 Ausgabetokens pro Tag.“ |
+| [**folkbench-research**](skills/folkbench-research/SKILL.md) | Gezieltes Finden und Zitieren von Folkbench-Studien nach Thema | „Finde Folkbench-Studien zur Reasoning-Intensität und liste sie mit Datum und Quelllink.“ |
+
+## Folkbench im Web & FAQ
+
+Lieber direkt im Browser stöbern oder einen eigenen Endpunkt testen?
+
+[Ranglisten](https://folkbench.com/de/rankings?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-rankings) · [Anbieter vergleichen](https://folkbench.com/de/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-compare) · [Modellprüfungen](https://folkbench.com/de/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-arena) · [Schnelltest](https://folkbench.com/de/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-quick-test) · [Forschung](https://folkbench.com/de/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-research)
 
 <details>
-<summary>FAQ & Nutzungsgrenzen</summary>
+<summary>Verzeichnis, Messungen und Methodik im Überblick</summary>
 
-**Ist Platz 1 im Ranking automatisch am besten für meine Last?**
-Schau zuerst auf das exakte Modell und die Gruppe. Für lange Agent-Läufe zählen Stabilität und Stichprobengröße; für interaktive Nutzung vor allem die Zeit bis zum ersten Token. Mit `compare_relays` vergleichst du 2–5 Anbieter am selben Tag, mit `get_prices` prüfst du die Tarife.
+| Frage | Hier nachsehen |
+| :--- | :--- |
+| Wer bietet dieses Modell an? | [Verzeichnis](https://folkbench.com/de/stations?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-stations) · [Relays vergleichen](https://folkbench.com/de/stations/compare?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-compare) |
+| Wie halten lange Aufgaben durch? Wie schnell beginnt die Antwort? | [Stabilität](https://folkbench.com/de/rankings/stability?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-stability) · [Latenz](https://folkbench.com/de/rankings/latency?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-latency) |
+| Was kann eine Coding-Sitzung kosten? | [Sitzungskosten](https://folkbench.com/de/rankings/cost?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-cost) |
+| Wie prüft Folkbench das Modellverhalten? | [Modellprüfungen](https://folkbench.com/de/arena?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-arena) · [Methodik](https://folkbench.com/de/methodology?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-methods) |
+| Wo kann ich die Experimente nachlesen? | [Blog](https://folkbench.com/de/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-blog) · [Forschung](https://folkbench.com/de/research?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-research) · [Forschungsseite](https://research.folkbench.com/) |
 
-**Erkennt der Server sicher, ob ein Anbieter Modelle austauscht?**
-Er liefert veröffentlichte Direktprüfungen für Anbieter, Modell, Gruppe und Protokoll — eine einzelne Antwort oder Quote ist noch kein Beweis. Für deinen eigenen Endpunkt nutze den Website-Schnelltest und poste keine Anbieter-API-Keys in den Chat.
+Mit einem [Schnelltest](https://folkbench.com/de/evaluations/api-quality?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-quick-test) prüfst du eine Route, die du bereits nutzt — Gäste haben 2 Prüfungen pro Tag, [nach der Registrierung](https://folkbench.com/register?lang=de&mode=register&utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-register) 5 pro Tag plus Zugriff auf die Modellliste deines eigenen Endpunkts (getrenntes Kontingent von MCP).
+
+</details>
+
+<details>
+<summary>FAQ und kostenlose Nutzungsgrenzen</summary>
+
+**Sollte ich einfach Platz 1 der Rangliste wählen?**
+Prüfe zuerst das genaue Modell und die Tarifgruppe. Für lange Agent-Läufe zählen Stabilität und Stichprobengröße; für interaktive Chats die Zeit bis zum ersten Token. Nutze `compare_relays` für den Vergleich von 2–5 Anbietern am selben Datum und `get_prices` für aktuelle Angebote.
+
+**Kann der MCP-Server einen Modellaustausch beweisen?**
+Er liefert veröffentlichte Direktprüfungen für einen bestimmten Anbieter, ein Modell, eine Gruppe und ein Protokoll — eine einzelne Antwort oder Quote allein ist kein Beweis. Teste deinen eigenen Endpunkt über den Website-Schnelltest und halte Anbieterschlüssel aus Chats heraus.
 
 **Ist das derselbe Bericht wie in Telegram?**
-In Telegram rotiert um 10:00 und 18:00 Uhr Pekinger Zeit jeweils ein Modell. MCP liest das [Tagesarchiv](https://folkbench.com/data/v1/daily.json) auf Abruf für das gewünschte Modell. Das Archiv wird um 20:30 Uhr aktualisiert (bleibt unverändert, falls es keine neuen Daten gibt oder ein Lauf fehlschlägt — siehe [veröffentlichte Daten](https://folkbench.com/data/v1/history.json)). MCP liest und schreibt keine Gruppennachrichten.
+Die Telegram-Gruppe veröffentlicht um 10:00 und 18:00 Uhr Pekinger Zeit abwechselnd ausgewählte Modelle. MCP liest das [Tagesarchiv](https://folkbench.com/data/v1/daily.json) auf Abruf für jedes gefragte Modell. Die Veröffentlichung erfolgt um 20:30 Uhr Pekinger Zeit (bei unveränderten Daten oder Fehlern bleibt der vorherige Stand aktiv — siehe [veröffentlichte Daten](https://folkbench.com/data/v1/history.json)). MCP liest und schreibt keine Gruppennachrichten.
 
-**Worauf achten beim Vergleichen und Zitieren?**
-Bitte nenne Folkbench, Archivdatum, Version und Quell-URL. Gemessene Vergleiche enthalten nur veröffentlichte Routen mit gemessener Verfügbarkeit und mindestens 3 Stichproben; reine Preisangebote erscheinen separat in Preisabfragen. Die Listenreihenfolge kann kommerzielle oder redaktionelle Platzierungen enthalten — prüfe daher immer Modell, Gruppe, Zeitfenster und Einheiten; fehlende Werte bleiben leer.
+**Wie zitiere oder interpretiere ich einen Vergleich?**
+Nenne Folkbench, Archivdatum, Snapshot-Version und Quell-URL. Gemessene Tabellen enthalten nur veröffentlichte Routen mit gemessener Verfügbarkeit und mindestens 3 Stichproben; reine Katalogeinträge erscheinen separat bei den Preisen. Die veröffentlichte Reihenfolge kann kommerzielle oder redaktionelle Platzierungen enthalten — prüfe daher immer Modell, Gruppe, Zeitfenster, Währung und Einheiten (fehlende Felder bleiben leer).
 
-**Preise & Limits**
-Die erste Version ist kostenlos und getrennt von den Website-Tests kontingentiert:
-- Bis zu **3 aktive Schlüssel** je bestätigtem Konto, gemeinsam **30 Aufrufe/Min., 500/Tag und 3 parallel** (Reset um Mitternacht Pekinger Zeit).
-- Handshake und Tool-Erkennung sind frei; angenommene Tool-Aufrufe zählen auch bei Ausführungsfehlern.
-- Das Dashboard speichert 30 Tage Metadaten, aber weder Argumente noch Antworten.
+**Preise & Nutzungsgrenzen**
+Die erste Version ist kostenlos und zählt getrennt von den Website-Schnelltests:
+- Bis zu **3 aktive Schlüssel** pro bestätigtem Konto teilen sich **30 Aufrufe/Min., 500 Aufrufe/Tag und 3 gleichzeitige Aufrufe** (Reset um Mitternacht Pekinger Zeit).
+- Handshakes und Tool-Erkennung sind kostenlos; angenommene Tool-Aufrufe zählen auch bei Ausführungsfehlern.
+- Das Dashboard speichert 30 Tage Aufruf-Metadaten, niemals aber Argumente oder Antworten.
 
 </details>
 
@@ -186,8 +250,8 @@ Die erste Version ist kostenlos und getrennt von den Website-Tests kontingentier
 
 [Telegram](https://t.me/+C_E8eL1ZevM4MTY9) · [QQ 203286875](https://qm.qq.com/q/71NzSTrPVK) · [Folkbench-Blog](https://folkbench.com/de/blog?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-blog)
 
-Bei Bugs oder Problemen gib im Issue bitte Client-Version, Modell, Archivdatum und Schritte zur Reproduktion an — und entferne vorab alle Schlüssel sowie persönlichen Daten.
+Fehler gefunden? Eröffne ein Issue mit Client-Version, Modell, Archivdatum und Schritten zur Reproduktion (Schlüssel und personenbezogene Daten vorher entfernen).
 
-Code und Skills stehen unter [Apache-2.0](LICENSE), öffentliche Snapshots unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Name, Logo und Markenmaterial von Folkbench sowie Inhalte Dritter bleiben vorbehalten.
+Quellcode und Skills stehen unter [Apache-2.0](LICENSE); öffentliche Snapshots unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Name, Logo und Markenbilder von Folkbench sowie Materialien Dritter bleiben vorbehalten.
 
 <p align="center"><b><a href="https://folkbench.com/de/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=folkbench-mcp&amp;utm_content=de-footer">folkbench.com ↗</a></b></p>
