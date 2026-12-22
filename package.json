@@ -1,0 +1,13 @@
+{
+  "name": "folkbench-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read Folkbench daily AI relay benchmarks from a local MCP client.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Folkbench Daily"
+  short_description: "Read a dated Folkbench report for an AI model"
+  default_prompt: "Use $folkbench-daily to summarize the latest Folkbench measurements for my model."

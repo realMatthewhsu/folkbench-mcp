@@ -1,0 +1,4 @@
+interface:
+  display_name: "Folkbench Research"
+  short_description: "Find and cite Folkbench reports and research"
+  default_prompt: "Use $folkbench-research to find recent Folkbench research on model reliability and link the original reports."

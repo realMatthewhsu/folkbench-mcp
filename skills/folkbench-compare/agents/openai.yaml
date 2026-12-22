@@ -1,0 +1,4 @@
+interface:
+  display_name: "Folkbench Compare"
+  short_description: "Compare measured AI relay groups on Folkbench"
+  default_prompt: "Use $folkbench-compare to compare two relay groups with their sample sizes and prices."

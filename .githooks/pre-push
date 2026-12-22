@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+while read -r local_ref sha remote_ref remote_sha; do
+  case "$sha" in
+    0000000000000000000000000000000000000000) continue ;;
+  esac
+  git diff --exit-code --quiet "$sha" -- src test skills docs 'README*.md' package.json || {
+    echo "Run checks against the exact source and documentation being pushed." >&2
+    exit 1
+  }
+  node --test test/*.test.ts
+done
