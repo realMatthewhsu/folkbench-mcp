@@ -3,7 +3,7 @@
   "name": "folkbench-mcp",
   "visibility": "public",
   "default_branch": "main",
-  "description": "AI中转站稳定性排行榜｜API中转站成本排行榜｜Claude Code 中转站推荐｜GPT 中转站评测、比价与降智检测记录｜MCP Server",
+  "description": "MCP 服务器（MCP Server）｜中转测评工具，查API价格与评测｜AI中转站稳定性排行榜、GPT中转站成本排行榜｜Claude Code 中转站推荐、中转站测评与比价、降智检测记录",
   "homepage": "https://folkbench.com",
   "topics": [
     "ai-api",
