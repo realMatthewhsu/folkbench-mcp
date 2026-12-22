@@ -1,6 +1,6 @@
 # MCP Server 安装与配置 · Folkbench
 
-[简体中文](../README.md) · [English](../README.en.md) · [日本語](../README.ja.md) · [Español](../README.es.md) · [Русский](../README.ru.md)
+[简体中文](../README.md) · [English](../README.en.md) · [繁體中文](../README.zh-Hant.md) · [Español](../README.es.md) · [Deutsch](../README.de.md) · [Português](../README.pt.md) · [Français](../README.fr.md) · [Русский](../README.ru.md) · [日本語](../README.ja.md) · [한국어](../README.ko.md) · [Bahasa Indonesia](../README.id.md) · [Tiếng Việt](../README.vi.md)
 
 **[Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [VS Code](#vs-code) · [English setup](#setup)**
 
