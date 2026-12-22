@@ -36,7 +36,11 @@
 <table>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
-<td><a href="https://folkbench.com/go/modelflare?source=readme_ru"><b>Modelflare</b></a><br>Сервис американской компании Havenbyte LLC поддерживает GPT, Claude, Gemini, Grok и более 40 моделей для изображений и видео. Есть резервные маршруты и журнал расходов. В отдельных группах OpenAI предлагается компенсация при доле попаданий в кеш ниже 65 %, 75 % или 85 %. Первое пополнение на US$20 открывает тариф GPT с коэффициентом 0,015, на US$50 — Claude с коэффициентом 0,03.</td>
+<td>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_ru"><b>Modelflare</b></a> — надёжный ИИ-шлюз под управлением Havenbyte LLC, компании, зарегистрированной в США. На одной платформе доступно более 80 моделей, включая GPT, Claude, Gemini, Grok и модели для генерации изображений и видео. Мы приветствуем предложения о сотрудничестве и запросы от компаний со всего мира.</p>
+<p><b>Гарантия доли попаданий в кеш</b> · Для отдельных групп OpenAI категорий Price Priority, Stable и Premium гарантированная суточная доля попаданий в кеш составляет 65 %, 75 % и 85 % соответственно. Если для запросов, подпадающих под условия гарантии, показатель окажется ниже целевого, Modelflare зачислит разницу на баланс. После расчёта сумма компенсации появится на панели использования.</p>
+<p><b>Специальные тарифы</b> · Разовое пополнение на 20 долларов США открывает доступ к специальной группе GPT с ценовым коэффициентом 0,015×. Разовое пополнение на 50 долларов США открывает доступ к специальной группе Claude с коэффициентом 0,1×. Зарегистрируйтесь по <a href="https://folkbench.com/go/modelflare?source=readme_ru">этой специальной ссылке</a> и получите 0,25 доллара США на баланс.</p>
+</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>

@@ -36,7 +36,11 @@
 <table>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_ja"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
-<td><a href="https://folkbench.com/go/modelflare?source=readme_ja"><b>Modelflare</b></a><br>米国の Havenbyte LLC が運営。GPT、Claude、Gemini、Grok や40種類以上の画像・動画モデルに対応。予備の経路を設定でき、ログで応答時間や費用を確認できます。一部の OpenAI グループはキャッシュヒット率が各基準（65%、75%、85%）を下回ると補償があります。初回入金額が US$20 なら GPT の0.015倍、US$50 なら Claude の0.03倍の料金グループを利用できます。</td>
+<td>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_ja"><b>Modelflare</b></a> は、米国で登記された Havenbyte LLC が運営する信頼性の高い AI ゲートウェイです。GPT、Claude、Gemini、Grok のほか、画像・動画生成モデルを含む80種類以上のモデルをひとつのプラットフォームから利用できます。世界各地からの業務提携のご提案や法人のお問い合わせを歓迎します。</p>
+<p><b>キャッシュヒット率保証</b>　OpenAI の Price Priority、Stable、Premium の対象グループでは、1日ごとのキャッシュヒット率をそれぞれ65%、75%、85%保証します。対象リクエストのヒット率が基準に届かなかった場合、Modelflare が差額をクレジットで補填します。精算後、利用状況ダッシュボードで補填額を確認できます。</p>
+<p><b>特別料金</b>　1回のチャージ額が US$20 で料金倍率 0.015 倍の GPT 特別料金グループ、US$50 で料金倍率 0.1 倍の Claude 特別料金グループが利用可能になります。<a href="https://folkbench.com/go/modelflare?source=readme_ja">こちらの専用リンク</a>から登録すると、US$0.25 分のクレジットを受け取れます。</p>
+</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ja"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>

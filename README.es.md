@@ -36,7 +36,11 @@ Estos proveedores apoyan a Folkbench y facilitaron las descripciones y ofertas. 
 <table>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
-<td><a href="https://folkbench.com/go/modelflare?source=readme_es"><b>Modelflare</b></a><br>Havenbyte LLC (EE. UU.) ofrece GPT, Claude, Gemini, Grok y más de 40 modelos de imagen y video. Admite rutas de respaldo y registra latencia, uso y costo. Algunos grupos de OpenAI compensan aciertos de caché inferiores al 65 %, 75 % u 85 %. Una primera recarga de US$20 o US$50 habilita GPT a 0,015× o Claude a 0,03×, respectivamente.</td>
+<td>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_es"><b>Modelflare</b></a> es una pasarela de IA confiable operada por Havenbyte LLC, una empresa registrada en Estados Unidos. Accede a más de 80 modelos desde una sola plataforma, incluidos GPT, Claude, Gemini, Grok y modelos de generación de imágenes y videos. Recibimos propuestas de colaboración comercial y consultas de empresas de todo el mundo.</p>
+<p><b>Garantía de aciertos de caché</b> · Algunos grupos de OpenAI de las categorías Price Priority, Stable y Premium garantizan tasas diarias de aciertos de caché del 65 %, 75 % y 85 %, respectivamente. Si las solicitudes que cumplen los requisitos no alcanzan la meta, Modelflare abona la diferencia. Una vez liquidada, la compensación aparece en tu panel de uso.</p>
+<p><b>Tarifas especiales</b> · Una sola recarga de US$20 desbloquea el grupo de tarifa especial de GPT con un multiplicador de 0,015×. Una sola recarga de US$50 desbloquea el grupo de tarifa especial de Claude con un multiplicador de 0,1×. Regístrate a través de <a href="https://folkbench.com/go/modelflare?source=readme_es">este enlace exclusivo</a> para recibir US$0,25 en créditos.</p>
+</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>

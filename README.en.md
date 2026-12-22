@@ -40,7 +40,11 @@ These providers support Folkbench. They supplied the descriptions and offers bel
 <table>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
-<td><a href="https://folkbench.com/go/modelflare?source=readme_en"><b>Modelflare</b></a><br>Havenbyte LLC (US) supports GPT, Claude, Gemini, Grok and 40+ image and video models. One key can use ordered fallback and backup groups. Logs show latency, usage and costs. Selected OpenAI groups offer compensation below 65%, 75% or 85% cache hit rates. First deposits of US$20 or US$50 unlock GPT at 0.015× or Claude at 0.03× respectively.</td>
+<td>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_en"><b>Modelflare</b></a> is a reliable AI gateway operated by Havenbyte LLC, a U.S.-registered company. Access 80+ models through one platform, including GPT, Claude, Gemini, Grok, and image and video generation models. We welcome business partnerships and enterprise inquiries worldwide.</p>
+<p><b>Cache hit-rate guarantee:</b> Select OpenAI Price Priority, Stable, and Premium groups offer daily cache hit-rate guarantees of 65%, 75%, or 85%, depending on the group. If eligible requests fall short of the target, Modelflare credits the difference. Once settled, the credit appears in your usage dashboard.</p>
+<p><b>Special rates:</b> A single US$20 top-up unlocks the GPT special-rate group with a 0.015× price multiplier. A single US$50 top-up unlocks the Claude special-rate group with a 0.1× price multiplier. Sign up through <a href="https://folkbench.com/go/modelflare?source=readme_en">this exclusive link</a> to receive US$0.25 in credits.</p>
+</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>

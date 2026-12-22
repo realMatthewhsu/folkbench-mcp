@@ -42,7 +42,11 @@
 <table>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
-<td><a href="https://folkbench.com/go/modelflare?source=readme"><b>Modelflare</b></a><br>由美国 Havenbyte LLC 运营，支持 GPT、Claude、Gemini、Grok 和 40 多种图片及视频模型。可配置多模型回退和备用分组，日志可查延迟、用量和费用。部分 OpenAI 分组提供 65%、75%、85% 三档缓存命中率补偿。首次单笔充值 US$20 或 US$50 可分别解锁 0.015 倍 GPT 或 0.03 倍 Claude 特惠分组。</td>
+<td>
+<p><a href="https://folkbench.com/go/modelflare?source=readme"><b>Modelflare</b></a> 是由美国注册公司 Havenbyte LLC 运营的可靠 AI 网关。通过一个平台即可接入 80 多款模型，涵盖 GPT、Claude、Gemini、Grok 以及图片和视频生成模型。欢迎全球商业伙伴和企业客户洽谈合作。</p>
+<p><b>缓存命中率保障</b>　部分 OpenAI 价格优先、稳定和高级分组分别提供 65%、75% 和 85% 的每日缓存命中率保障。若符合条件的请求未达到目标，Modelflare 会补偿差额。结算后，可在用量面板查看补偿金额。</p>
+<p><b>特惠分组</b>　单笔充值 US$20 即可解锁 0.015 倍费率的 GPT 特惠分组。单笔充值 US$50 即可解锁 0.1 倍费率的 Claude 特惠分组。通过 <a href="https://folkbench.com/go/modelflare?source=readme">专属链接注册</a> 可获 US$0.25 额度。</p>
+</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
