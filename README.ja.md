@@ -35,6 +35,13 @@ Folkbench MCP は軽量・外部依存ゼロのローカル **Model Context Prot
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ja"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_ja"><b>FluxLane</b></a><br>開発チーム向けの API ゲートウェイ。GPT・Claude・Gemini・DeepSeek・GLM に対応し、ポリシールーティング、フェイルオーバー、モデル評価レポートを提供します。中国の企業・大学向けの契約・請求書・振込にも対応。倍率は最低 0.1 倍、新規登録で US$2 分の試用クレジット付き。</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ja"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_ja"><b>CheapAI</b></a> は、大規模言語モデルの API を低価格で手軽に使える中継サービスです。20 人民元からチャージでき、複数の一般的な決済方法に対応しています。日常的にコードを書く方や、スクリプトを一括実行する方、予算を抑えたい開発者に適しています。</p>
+<p><b>変動料金制</b>を採用し、アカウントプールの空き状況に応じて料金をリアルタイムで自動調整します。GPT の料金倍率は最低 0.06 倍まで下がることがあり、サービスの可用性をできる限り維持しながら API の利用コストを抑えることを目指しています。</p>
+</td>
+</tr>
 </table>
 
 スポンサー掲載をご希望の方は、[サービス登録](https://folkbench.com/ja/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-sponsors)から上位プランまたは単独スポンサー枠をご確認ください（審査後に掲載されます）。

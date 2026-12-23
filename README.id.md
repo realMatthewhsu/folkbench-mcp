@@ -35,6 +35,13 @@ Penyedia berikut turut mendukung pengujian harian dan operasional Folkbench. Des
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_id"><b>FluxLane</b></a><br>Gateway API untuk tim pengembang yang memakai GPT, Claude, Gemini, DeepSeek, dan GLM, dilengkapi perutean berbasis kebijakan, jalur cadangan multi-rute, dan laporan uji model. Perusahaan dan universitas di Tiongkok dapat meminta kontrak, faktur, dan transfer bank. Pengali mulai dari 0,1×, dengan kredit uji US$2 untuk pengguna baru.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_id"><b>CheapAI</b></a> menyediakan akses API yang terjangkau dan mudah digunakan untuk model bahasa besar. Isi ulang saldo mulai dari 20 CNY dengan beberapa metode pembayaran yang umum digunakan. Layanan ini cocok untuk pengembang yang sering menulis kode, menjalankan skrip secara massal, atau memiliki anggaran terbatas.</p>
+<p>Dengan <b>tarif dinamis</b>, sistem otomatis menyesuaikan pengali harga berdasarkan kapasitas yang tersedia di kumpulan akun secara real time. Pengali untuk GPT bisa turun hingga 0,06×. Tujuannya adalah menekan biaya per panggilan sekaligus menjaga ketersediaan layanan.</p>
+</td>
+</tr>
 </table>
 
 Tertarik menjadi sponsor? Kunjungi [Daftarkan layanan Anda](https://folkbench.com/id/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=id-sponsors) untuk info paket lanjutan dan slot sponsor README (diterbitkan setelah ditinjau).

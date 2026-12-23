@@ -35,6 +35,13 @@ Folkbench MCP 是一个轻量、零依赖的本地 **Model Context Protocol (MCP
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme"><b>智流 FluxLane</b></a><br>面向开发者与团队的 AI API 网关，支持 GPT、Claude、Gemini、DeepSeek 与 GLM，提供策略路由、多线路容灾及模型能力检测报告，支持企业与高校签合同、对公转账及开票。部分线路低至 0.1 倍，新用户可领 US$2 体验额度。</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme"><b>CheapAI</b></a> 主打低价与低门槛上手的大模型 API 中转，¥20 即可起充，支持多种常见支付方式，适合高频 Coding、跑批量脚本及预算敏感的开发者。</p>
+<p><b>动态倍率机制</b>：根据实时号池水位自动调价，GPT 最低倍率可下探至 0.06x，在压低调用成本的同时尽量兼顾可用率。</p>
+</td>
+</tr>
 </table>
 
 想合作展示赞助位？前往[站长入驻](https://folkbench.com/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-cn-sponsors)了解高级套餐或单独赞助方案（审核通过后上线）。

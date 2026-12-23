@@ -35,6 +35,13 @@ Estos proveedores apoyan las mediciones diarias y la operación de Folkbench. La
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_es"><b>FluxLane</b></a><br>Pasarela de API para desarrolladores y equipos que usan GPT, Claude, Gemini, DeepSeek y GLM, con enrutamiento por políticas, respaldo multirruta e informes de evaluación. Empresas y universidades en China pueden solicitar contratos, facturas y transferencias bancarias. Tarifas desde 0,1× y US$2 de prueba para nuevos usuarios.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_es"><b>CheapAI</b></a> ofrece acceso económico y sencillo a grandes modelos de lenguaje a través de una API. Acepta recargas desde 20 CNY y varios medios de pago habituales. Es una opción para quienes programan con frecuencia, ejecutan scripts por lotes o tienen un presupuesto ajustado.</p>
+<p>El <b>multiplicador dinámico</b> se ajusta automáticamente según la capacidad disponible en tiempo real en el conjunto de cuentas. Para GPT puede bajar hasta 0,06× con el objetivo de reducir el costo por solicitud y mantener la disponibilidad del servicio.</p>
+</td>
+</tr>
 </table>
 
 ¿Quieres patrocinar un espacio en el README? Revisa el plan avanzado en [Registra tu servicio](https://folkbench.com/es/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-sponsors) (se publica tras revisión).

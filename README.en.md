@@ -35,6 +35,13 @@ These providers help fund Folkbench's daily testing and operations. Descriptions
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_en"><b>FluxLane</b></a><br>An API gateway built for developer teams using GPT, Claude, Gemini, DeepSeek, and GLM, featuring policy routing, multi-route failover, and model test reports. Companies and universities in China can request contracts, invoices, and bank transfers. Rates start at 0.1×, with US$2 in trial credit for new users.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_en"><b>CheapAI</b></a> offers low-cost, easy-to-use API access to large language models. Top-ups start at CNY 20, with several common payment methods available. It’s designed for developers who code frequently, run scripts in batches, or work on a tight budget.</p>
+<p>CheapAI adjusts its <b>dynamic price multiplier</b> in real time based on available capacity in its account pool. For GPT, the multiplier can fall as low as 0.06×. The aim is to cut costs per call while keeping the service available.</p>
+</td>
+</tr>
 </table>
 
 Interested in sponsoring? Visit [Vendor Join](https://folkbench.com/en/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-sponsors) to learn about the Advanced plan and README sponsorship slots (published after review).

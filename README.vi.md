@@ -35,6 +35,13 @@ Các nhà cung cấp dưới đây góp phần duy trì hoạt động đo lư�
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_vi"><b>FluxLane</b></a><br>Cổng API dành cho nhóm phát triển dùng GPT, Claude, Gemini, DeepSeek và GLM, hỗ trợ định tuyến theo chính sách, chuyển tuyến dự phòng đa đường và báo cáo kiểm tra mô hình. Doanh nghiệp và trường đại học tại Trung Quốc có thể yêu cầu hợp đồng, hóa đơn và chuyển khoản. Hệ số từ 0,1×, người dùng mới nhận US$2 tín dụng dùng thử.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_vi"><b>CheapAI</b></a> cung cấp dịch vụ trung chuyển API cho các mô hình ngôn ngữ lớn với chi phí thấp và cách sử dụng đơn giản. Bạn có thể nạp từ 20 CNY qua nhiều phương thức thanh toán phổ biến. Dịch vụ phù hợp với lập trình viên thường xuyên viết mã, chạy tập lệnh hàng loạt hoặc có ngân sách hạn chế.</p>
+<p>Hệ thống tự động điều chỉnh <b>hệ số giá</b> theo thời gian thực dựa trên dung lượng còn trống của nhóm tài khoản. Hệ số áp dụng cho GPT có thể giảm xuống còn 0,06×. Mục tiêu là giảm chi phí mỗi lần gọi API và cố gắng duy trì độ sẵn sàng của dịch vụ.</p>
+</td>
+</tr>
 </table>
 
 Quan tâm đến tài trợ? Xem [Đăng ký dịch vụ](https://folkbench.com/vi/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=vi-sponsors) để tìm hiểu gói nâng cao và vị trí tài trợ trên README (hiển thị sau khi duyệt).

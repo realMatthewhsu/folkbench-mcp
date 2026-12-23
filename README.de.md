@@ -35,6 +35,13 @@ Diese Anbieter unterstützen die täglichen Messungen und den Betrieb von Folkbe
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_de"><b>FluxLane</b></a><br>Ein API-Gateway für Entwicklerteams, die GPT, Claude, Gemini, DeepSeek und GLM nutzen — mit richtlinienbasiertem Routing, Ausweichrouten und Modellprüfberichten. Unternehmen und Hochschulen in China können Verträge, Rechnungen und Überweisungen anfragen. Preisfaktoren beginnen bei 0,1×, neue Nutzer erhalten US$2 Testguthaben.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_de"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_de"><b>CheapAI</b></a> bietet einen günstigen, einfachen API-Zugang zu großen Sprachmodellen. Guthaben lässt sich ab 20 CNY mit mehreren gängigen Zahlungsmethoden aufladen. Das Angebot richtet sich an alle, die häufig programmieren, Skripte im Stapelbetrieb ausführen oder mit einem knappen Budget arbeiten.</p>
+<p>Der <b>dynamische Preisfaktor</b> passt sich automatisch in Echtzeit an die freie Kapazität im Kontenpool an. Bei GPT kann er auf 0,06× sinken. Ziel ist es, die Kosten pro Aufruf zu senken und die Verfügbarkeit des Dienstes möglichst zu erhalten.</p>
+</td>
+</tr>
 </table>
 
 Interesse an einem Sponsoring? Auf [Dienst registrieren](https://folkbench.com/de/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-sponsors) findest du alle Details zum erweiterten Tarif und zu README-Sponsorenplätzen (Veröffentlichung nach Prüfung).

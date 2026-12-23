@@ -35,6 +35,13 @@ Folkbench MCP는 가볍고 외부 의존성이 없는 로컬 **Model Context Pro
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ko"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_ko"><b>FluxLane</b></a><br>GPT·Claude·Gemini·DeepSeek·GLM을 쓰는 개발자와 팀을 위한 AI API 게이트웨이입니다. 정책 라우팅, 다중 경로 장애 전환, 모델 검사 보고서를 제공하며, 중국 기업과 대학은 계약·청구서·계좌 이체도 요청할 수 있습니다. 최저 0.1× 배수, 신규 가입 시 US$2 체험 크레딧 제공.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ko"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_ko"><b>CheapAI</b></a>는 저렴한 비용으로 쉽게 시작할 수 있는 대규모 언어 모델 API 중계 서비스입니다. 20위안부터 충전할 수 있고 널리 쓰이는 결제 수단을 여러 가지 지원합니다. 코드를 자주 작성하거나 스크립트를 일괄 실행하는 개발자, 예산이 한정된 개발자에게 적합합니다.</p>
+<p><b>동적 요금 배율</b>은 계정 풀의 가용 용량에 따라 실시간으로 자동 조정됩니다. GPT 요금 배율은 최저 0.06배까지 내려갈 수 있으며, 서비스 가용성을 최대한 유지하면서 호출 비용을 낮추는 것이 목표입니다.</p>
+</td>
+</tr>
 </table>
 
 스폰서 등록에 관심이 있다면 [서비스 등록](https://folkbench.com/ko/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ko-sponsors)에서 상위 플랜 및 README 스폰서 구좌를 확인해 보세요(검토 후 게재).

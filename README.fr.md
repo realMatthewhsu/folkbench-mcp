@@ -35,6 +35,13 @@ Ces fournisseurs financent en partie les mesures quotidiennes et l’exploitatio
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_fr"><b>FluxLane</b></a><br>Passerelle API conçue pour les équipes utilisant GPT, Claude, Gemini, DeepSeek et GLM, avec routage par règles, bascule multi-routes et rapports d’évaluation des modèles. Les entreprises et universités en Chine peuvent demander contrats, factures et virements. Les coefficients commencent à 0,1×, avec 2 US$ de crédit d’essai pour les nouveaux comptes.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_fr"><b>CheapAI</b></a> propose un accès simple et économique aux grands modèles de langage via une API. Les recharges commencent à 20 CNY et plusieurs moyens de paiement courants sont acceptés. Le service s’adresse aux développeurs qui codent souvent, exécutent des scripts par lots ou disposent d’un budget limité.</p>
+<p>Le <b>coefficient tarifaire dynamique</b> s’ajuste automatiquement en fonction de la capacité disponible en temps réel dans le groupe de comptes. Pour GPT, il peut descendre à 0,06× afin de réduire le coût des appels tout en préservant autant que possible la disponibilité du service.</p>
+</td>
+</tr>
 </table>
 
 Intéressé par un sponsoring ? Consultez [Enregistrer votre service](https://folkbench.com/fr/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=fr-sponsors) pour découvrir le forfait avancé et les emplacements sponsors dans le README (publiés après vérification).

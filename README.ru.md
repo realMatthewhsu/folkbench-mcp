@@ -35,6 +35,13 @@ Folkbench MCP — это лёгкий локальный **Model Context Protoco
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><b>FluxLane</b></a><br>API-шлюз для команд, работающих с GPT, Claude, Gemini, DeepSeek и GLM, с правилами маршрутизации, резервными каналами и отчётами об испытаниях моделей. Для компаний и вузов Китая доступны договоры, счета и безналичная оплата. Коэффициенты от 0,1, новым пользователям предлагается US$2 для пробы.</td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td>
+<p><a href="https://folkbench.com/go/cheapai?source=readme_ru"><b>CheapAI</b></a> предлагает простой и недорогой доступ к большим языковым моделям через API. Баланс можно пополнить на сумму от 20 юаней одним из нескольких распространённых способов оплаты. Сервис подходит разработчикам, которые часто пишут код, запускают скрипты в пакетном режиме или работают с ограниченным бюджетом.</p>
+<p><b>Динамический ценовой коэффициент</b> автоматически меняется в зависимости от доступных ресурсов пула аккаунтов в реальном времени. Для GPT он может снижаться до 0,06×. Цель такой настройки — сократить стоимость запросов и по возможности сохранить доступность сервиса.</p>
+</td>
+</tr>
 </table>
 
 Интересует спонсорство? Откройте [Регистрация сервиса](https://folkbench.com/ru/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ru-sponsors), чтобы узнать о расширенном тарифе и размещении в README (публикуется после проверки).
