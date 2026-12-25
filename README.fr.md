@@ -24,7 +24,7 @@ Ces fournisseurs financent en partie les mesures quotidiennes et l’exploitatio
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_fr"><b>Modelflare</b></a> est une passerelle d’IA exploitée par Havenbyte LLC, société enregistrée aux États-Unis, donnant accès à plus de 80 modèles — dont GPT, Claude, Gemini, Grok ainsi que la génération d’images et de vidéos — sur une seule plateforme. Les partenariats commerciaux et demandes d’entreprises du monde entier sont les bienvenus.</p>
 <p><b>Garantie de taux de succès du cache :</b> certains groupes OpenAI des catégories Price Priority, Stable et Premium garantissent un taux quotidien de succès du cache de 65 %, 75 % ou 85 %, selon le groupe. Si les requêtes éligibles restent sous l’objectif, Modelflare crédite automatiquement la différence dans votre tableau d’utilisation après règlement.</p>
@@ -32,11 +32,11 @@ Ces fournisseurs financent en partie les mesures quotidiennes et l’exploitatio
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_fr"><b>FluxLane</b></a><br>Passerelle API conçue pour les équipes utilisant GPT, Claude, Gemini, DeepSeek et GLM, avec routage par règles, bascule multi-routes et rapports d’évaluation des modèles. Les entreprises et universités en Chine peuvent demander contrats, factures et virements. Les coefficients commencent à 0,1×, avec 2 US$ de crédit d’essai pour les nouveaux comptes.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_fr"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_fr"><b>CheapAI</b></a> propose un accès simple et économique aux grands modèles de langage via une API. Les recharges commencent à 20 CNY et plusieurs moyens de paiement courants sont acceptés. Le service s’adresse aux développeurs qui codent souvent, exécutent des scripts par lots ou disposent d’un budget limité.</p>
 <p>Le <b>coefficient tarifaire dynamique</b> s’ajuste automatiquement en fonction de la capacité disponible en temps réel dans le groupe de comptes. Pour GPT, il peut descendre à 0,06× afin de réduire le coût des appels tout en préservant autant que possible la disponibilité du service.</p>

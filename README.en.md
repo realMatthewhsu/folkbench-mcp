@@ -24,7 +24,7 @@ These providers help fund Folkbench's daily testing and operations. Descriptions
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_en"><b>Modelflare</b></a> is an AI gateway operated by U.S.-registered Havenbyte LLC, offering 80+ models—including GPT, Claude, Gemini, Grok, and image/video generation—on a single platform, with global business and enterprise partnerships welcome.</p>
 <p><b>Cache hit-rate guarantee:</b> Select OpenAI Price Priority, Stable, and Premium groups guarantee 65%, 75%, or 85% daily cache hit rates respectively. If eligible traffic falls below target, Modelflare automatically credits the difference to your usage dashboard after settlement.</p>
@@ -32,11 +32,11 @@ These providers help fund Folkbench's daily testing and operations. Descriptions
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_en"><b>FluxLane</b></a><br>An API gateway built for developer teams using GPT, Claude, Gemini, DeepSeek, and GLM, featuring policy routing, multi-route failover, and model test reports. Companies and universities in China can request contracts, invoices, and bank transfers. Rates start at 0.1×, with US$2 in trial credit for new users.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_en"><b>CheapAI</b></a> offers low-cost, easy-to-use API access to large language models. Top-ups start at CNY 20, with several common payment methods available. It’s designed for developers who code frequently, run scripts in batches, or work on a tight budget.</p>
 <p>CheapAI adjusts its <b>dynamic price multiplier</b> in real time based on available capacity in its account pool. For GPT, the multiplier can fall as low as 0.06×. The aim is to cut costs per call while keeping the service available.</p>

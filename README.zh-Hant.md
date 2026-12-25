@@ -24,7 +24,7 @@ Folkbench MCP 是一個輕量、零依賴的本機 **Model Context Protocol (MCP
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_zh-hant"><b>Modelflare</b></a> 由美國註冊公司 Havenbyte LLC 營運，單一平台涵蓋 80+ 模型，包含 GPT、Claude、Gemini、Grok 與圖片、影片生成模型，歡迎全球商業夥伴與企業洽談合作。</p>
 <p><b>快取命中率保障</b>：部分 OpenAI 價格優先、穩定與進階分組分別承諾 65%、75%、85% 的每日快取命中率。符合條件的請求若未達標，平台會按差額自動補償，結算後可在用量面板查看明細。</p>
@@ -32,11 +32,11 @@ Folkbench MCP 是一個輕量、零依賴的本機 **Model Context Protocol (MCP
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_zh-hant"><b>智流 FluxLane</b></a><br>面向開發者與團隊的 AI API 閘道，支援 GPT、Claude、Gemini、DeepSeek 與 GLM，提供策略路由、多線路備援及模型能力檢測報告，支援企業與高校簽合約、對公轉帳與開立發票。部分線路低至 0.1 倍，新使用者可領 US$2 體驗額度。</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_zh-hant"><b>CheapAI</b></a> 主打價格實惠、容易上手的大型語言模型 API 中轉服務。最低儲值金額為人民幣 20 元，支援多種常見的付款方式，適合經常寫程式、批次執行指令碼或預算有限的開發者。</p>
 <p><b>動態費率機制</b>會依帳號池的即時可用容量自動調整價格，GPT 的計費倍率最低可降至 0.06 倍，在降低呼叫成本的同時盡量維持服務可用率。</p>

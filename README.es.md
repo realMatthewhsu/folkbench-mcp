@@ -24,7 +24,7 @@ Estos proveedores apoyan las mediciones diarias y la operación de Folkbench. La
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_es"><b>Modelflare</b></a> es una pasarela de IA operada por Havenbyte LLC (empresa registrada en EE. UU.), con más de 80 modelos en una sola plataforma —incluidos GPT, Claude, Gemini, Grok y generación de imagen y video— abierta a alianzas comerciales y empresas de todo el mundo.</p>
 <p><b>Garantía de caché</b>: algunos grupos de OpenAI (Price Priority, Stable y Premium) garantizan tasas diarias de acierto de caché del 65 %, 75 % y 85 % respectivamente. Si las solicitudes elegibles quedan por debajo, Modelflare abona automáticamente la diferencia en tu panel de uso tras la liquidación.</p>
@@ -32,11 +32,11 @@ Estos proveedores apoyan las mediciones diarias y la operación de Folkbench. La
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_es"><b>FluxLane</b></a><br>Pasarela de API para desarrolladores y equipos que usan GPT, Claude, Gemini, DeepSeek y GLM, con enrutamiento por políticas, respaldo multirruta e informes de evaluación. Empresas y universidades en China pueden solicitar contratos, facturas y transferencias bancarias. Tarifas desde 0,1× y US$2 de prueba para nuevos usuarios.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_es"><b>CheapAI</b></a> ofrece acceso económico y sencillo a grandes modelos de lenguaje a través de una API. Acepta recargas desde 20 CNY y varios medios de pago habituales. Es una opción para quienes programan con frecuencia, ejecutan scripts por lotes o tienen un presupuesto ajustado.</p>
 <p>El <b>multiplicador dinámico</b> se ajusta automáticamente según la capacidad disponible en tiempo real en el conjunto de cuentas. Para GPT puede bajar hasta 0,06× con el objetivo de reducir el costo por solicitud y mantener la disponibilidad del servicio.</p>

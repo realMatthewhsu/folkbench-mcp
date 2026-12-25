@@ -24,7 +24,7 @@ Folkbench MCP — это лёгкий локальный **Model Context Protoco
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_ru"><b>Modelflare</b></a> — ИИ-шлюз под управлением Havenbyte LLC, компании, зарегистрированной в США. На одной платформе доступно более 80 моделей, включая GPT, Claude, Gemini, Grok и модели генерации изображений и видео; приветствуются партнёрства и запросы от компаний со всего мира.</p>
 <p><b>Гарантия доли попаданий в кеш:</b> для отдельных групп OpenAI категорий Price Priority, Stable и Premium гарантирована суточная доля попаданий в кеш 65 %, 75 % или 85 % соответственно. Если подходящие запросы окажутся ниже цели, Modelflare автоматически зачислит разницу на панель использования после расчёта.</p>
@@ -32,11 +32,11 @@ Folkbench MCP — это лёгкий локальный **Model Context Protoco
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><b>FluxLane</b></a><br>API-шлюз для команд, работающих с GPT, Claude, Gemini, DeepSeek и GLM, с правилами маршрутизации, резервными каналами и отчётами об испытаниях моделей. Для компаний и вузов Китая доступны договоры, счета и безналичная оплата. Коэффициенты от 0,1, новым пользователям предлагается US$2 для пробы.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_ru"><b>CheapAI</b></a> предлагает простой и недорогой доступ к большим языковым моделям через API. Баланс можно пополнить на сумму от 20 юаней одним из нескольких распространённых способов оплаты. Сервис подходит разработчикам, которые часто пишут код, запускают скрипты в пакетном режиме или работают с ограниченным бюджетом.</p>
 <p><b>Динамический ценовой коэффициент</b> автоматически меняется в зависимости от доступных ресурсов пула аккаунтов в реальном времени. Для GPT он может снижаться до 0,06×. Цель такой настройки — сократить стоимость запросов и по возможности сохранить доступность сервиса.</p>

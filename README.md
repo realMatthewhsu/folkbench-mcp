@@ -24,7 +24,7 @@ Folkbench MCP 是一个轻量、零依赖的本地 **Model Context Protocol (MCP
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme"><b>Modelflare</b></a> 由美国注册公司 Havenbyte LLC 运营，单平台覆盖 80+ 模型，包含 GPT、Claude、Gemini、Grok 及图片、视频生成模型，支持全球商业伙伴与企业合作。</p>
 <p><b>缓存命中率保障</b>：部分 OpenAI 价格优先、稳定及高级分组分别承诺 65%、75%、85% 的每日缓存命中率。符合条件的请求若未达标，平台会按差额自动补偿，结算后可在用量面板查看明细。</p>
@@ -32,11 +32,11 @@ Folkbench MCP 是一个轻量、零依赖的本地 **Model Context Protocol (MCP
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme"><b>智流 FluxLane</b></a><br>面向开发者与团队的 AI API 网关，支持 GPT、Claude、Gemini、DeepSeek 与 GLM，提供策略路由、多线路容灾及模型能力检测报告，支持企业与高校签合同、对公转账及开票。部分线路低至 0.1 倍，新用户可领 US$2 体验额度。</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme"><b>CheapAI</b></a> 主打低价与低门槛上手的大模型 API 中转，¥20 即可起充，支持多种常见支付方式，适合高频 Coding、跑批量脚本及预算敏感的开发者。</p>
 <p><b>动态倍率机制</b>：根据实时号池水位自动调价，GPT 最低倍率可下探至 0.06x，在压低调用成本的同时尽量兼顾可用率。</p>

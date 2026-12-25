@@ -24,7 +24,7 @@ Các nhà cung cấp dưới đây góp phần duy trì hoạt động đo lư�
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_vi"><b>Modelflare</b></a> là cổng AI do Havenbyte LLC (công ty đăng ký tại Hoa Kỳ) vận hành, cung cấp hơn 80 mô hình — gồm GPT, Claude, Gemini, Grok cùng tạo ảnh và video — trên một nền tảng duy nhất; chào đón hợp tác thương mại và doanh nghiệp toàn cầu.</p>
 <p><b>Bảo đảm tỷ lệ trúng bộ nhớ đệm:</b> Một số nhóm OpenAI thuộc Price Priority, Stable và Premium bảo đảm tỷ lệ trúng bộ nhớ đệm mỗi ngày lần lượt là 65%, 75% hoặc 85%. Nếu lưu lượng đủ điều kiện thấp hơn mục tiêu, Modelflare tự động ghi có phần chênh lệch vào bảng sử dụng sau khi tất toán.</p>
@@ -32,11 +32,11 @@ Các nhà cung cấp dưới đây góp phần duy trì hoạt động đo lư�
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_vi"><b>FluxLane</b></a><br>Cổng API dành cho nhóm phát triển dùng GPT, Claude, Gemini, DeepSeek và GLM, hỗ trợ định tuyến theo chính sách, chuyển tuyến dự phòng đa đường và báo cáo kiểm tra mô hình. Doanh nghiệp và trường đại học tại Trung Quốc có thể yêu cầu hợp đồng, hóa đơn và chuyển khoản. Hệ số từ 0,1×, người dùng mới nhận US$2 tín dụng dùng thử.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_vi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_vi"><b>CheapAI</b></a> cung cấp dịch vụ trung chuyển API cho các mô hình ngôn ngữ lớn với chi phí thấp và cách sử dụng đơn giản. Bạn có thể nạp từ 20 CNY qua nhiều phương thức thanh toán phổ biến. Dịch vụ phù hợp với lập trình viên thường xuyên viết mã, chạy tập lệnh hàng loạt hoặc có ngân sách hạn chế.</p>
 <p>Hệ thống tự động điều chỉnh <b>hệ số giá</b> theo thời gian thực dựa trên dung lượng còn trống của nhóm tài khoản. Hệ số áp dụng cho GPT có thể giảm xuống còn 0,06×. Mục tiêu là giảm chi phí mỗi lần gọi API và cố gắng duy trì độ sẵn sàng của dịch vụ.</p>

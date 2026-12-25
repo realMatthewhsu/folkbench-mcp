@@ -24,7 +24,7 @@ Estes provedores ajudam a financiar as medições diárias e a operação do Fol
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_pt"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_pt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_pt"><b>Modelflare</b></a> é um gateway de IA operado pela Havenbyte LLC, empresa registrada nos Estados Unidos, oferecendo mais de 80 modelos — incluindo GPT, Claude, Gemini, Grok e modelos de imagem e vídeo — em uma só plataforma. Parcerias comerciais e consultas corporativas do mundo todo são bem-vindas.</p>
 <p><b>Garantia de taxa de acerto de cache:</b> grupos selecionados de OpenAI nas categorias Price Priority, Stable e Premium garantem taxas diárias de acerto de cache de 65%, 75% ou 85%, conforme o grupo. Se solicitações elegíveis ficarem abaixo da meta, a Modelflare credita automaticamente a diferença no painel de uso após a liquidação.</p>
@@ -32,11 +32,11 @@ Estes provedores ajudam a financiar as medições diárias e a operação do Fol
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_pt"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_pt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_pt"><b>FluxLane</b></a><br>Gateway de API pensado para equipes que usam GPT, Claude, Gemini, DeepSeek e GLM, com roteamento por política, contingência multi-rota e relatórios de teste de modelos. Empresas e universidades na China podem solicitar contratos, notas fiscais e transferências. Os multiplicadores começam em 0,1×, com US$2 de crédito de teste para novos usuários.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_pt"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_pt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_pt"><b>CheapAI</b></a> oferece acesso simples e econômico a grandes modelos de linguagem via API. As recargas começam em 20 CNY, com várias formas de pagamento populares. É uma opção para quem programa com frequência, executa scripts em lote ou tem um orçamento limitado.</p>
 <p>O <b>multiplicador dinâmico</b> se ajusta automaticamente à capacidade disponível no conjunto de contas em tempo real. Para o GPT, pode chegar a 0,06×. O objetivo é reduzir o custo por chamada e preservar a disponibilidade do serviço sempre que possível.</p>

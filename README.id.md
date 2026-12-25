@@ -24,7 +24,7 @@ Penyedia berikut turut mendukung pengujian harian dan operasional Folkbench. Des
 
 <table>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/modelflare-dark.png"><img src="docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelflare?source=readme_id"><b>Modelflare</b></a> adalah gateway AI yang dioperasikan Havenbyte LLC, perusahaan terdaftar di Amerika Serikat, menyediakan lebih dari 80 model — termasuk GPT, Claude, Gemini, Grok, serta pembuatan gambar dan video — dalam satu platform. Kemitraan bisnis dan pertanyaan perusahaan dari seluruh dunia diterima.</p>
 <p><b>Jaminan rasio kena cache:</b> Grup OpenAI tertentu pada kategori Price Priority, Stable, dan Premium menjamin rasio kena cache harian 65%, 75%, atau 85%, sesuai grup. Jika permintaan yang memenuhi syarat berada di bawah target, Modelflare otomatis mengkredit selisihnya ke dasbor penggunaan Anda setelah penyelesaian.</p>
@@ -32,11 +32,11 @@ Penyedia berikut turut mendukung pengujian harian dan operasional Folkbench. Des
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/fluxlane-dark.png"><img src="docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
 <td><a href="https://folkbench.com/go/fluxlane?source=readme_id"><b>FluxLane</b></a><br>Gateway API untuk tim pengembang yang memakai GPT, Claude, Gemini, DeepSeek, dan GLM, dilengkapi perutean berbasis kebijakan, jalur cadangan multi-rute, dan laporan uji model. Perusahaan dan universitas di Tiongkok dapat meminta kontrak, faktur, dan transfer bank. Pengali mulai dari 0,1×, dengan kredit uji US$2 untuk pengguna baru.</td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/cheapai-dark.png"><img src="docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/cheapai?source=readme_id"><b>CheapAI</b></a> menyediakan akses API yang terjangkau dan mudah digunakan untuk model bahasa besar. Isi ulang saldo mulai dari 20 CNY dengan beberapa metode pembayaran yang umum digunakan. Layanan ini cocok untuk pengembang yang sering menulis kode, menjalankan skrip secara massal, atau memiliki anggaran terbatas.</p>
 <p>Dengan <b>tarif dinamis</b>, sistem otomatis menyesuaikan pengali harga berdasarkan kapasitas yang tersedia di kumpulan akun secara real time. Pengali untuk GPT bisa turun hingga 0,06×. Tujuannya adalah menekan biaya per panggilan sekaligus menjaga ketersediaan layanan.</p>
