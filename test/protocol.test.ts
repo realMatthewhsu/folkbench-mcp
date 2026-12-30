@@ -40,3 +40,13 @@ test('per-request discovery and version errors work without a handshake', () => 
   assert.match(discovery.result.instructions, /search_content.*"blog".*"research".*"brief"/)
   assert.equal(mismatch.error.code, -32022)
 })
+
+test('duplicate pending request ID error carries that ID', () => {
+  const replies = exchange(
+    { id: 0, method: 'initialize', params: { protocolVersion: '2025-11-25', capabilities: {}, clientInfo: client } },
+    { method: 'notifications/initialized' },
+    { id: 7, method: 'tools/list' },
+    { id: 7, method: 'tools/list' },
+  )
+  assert.ok(replies.some(row => row.id === 7 && row.error?.message === 'Duplicate request ID'))
+})

@@ -42,7 +42,8 @@ async function handle(line: string) {
     }
     return
   }
-  if (!validId(id) || pending.has(id)) return error(null, -32600, 'Invalid or duplicate request ID')
+  if (!validId(id)) return error(null, -32600, 'Invalid request ID')
+  if (pending.has(id)) return error(id, -32600, 'Duplicate request ID')
   if (!record(params)) return error(id, -32602, 'Expected an object for params')
 
   // Older clients establish a session. Current clients put their version on every request.
