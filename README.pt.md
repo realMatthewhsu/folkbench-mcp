@@ -42,6 +42,16 @@ Estes provedores ajudam a financiar as medições diárias e a operação do Fol
 <p>O <b>multiplicador dinâmico</b> se ajusta automaticamente à capacidade disponível no conjunto de contas em tempo real. Para o GPT, pode chegar a 0,06×. O objetivo é reduzir o custo por chamada e preservar a disponibilidade do serviço sempre que possível.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_pt"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_pt"><b>Modelpure</b></a> oferece <b>mais de 200 modelos</b> para desenvolvedores e empresas do mundo todo, com novidades frequentes. Há 48 modelos de linguagem como GPT, Claude, Gemini e DeepSeek, 71 de imagem como GPT Image, Nano Banana, Wan e Seedream e 86 de vídeo como Seedance, Kling, Wan e MiniMax.</p>
+<p>Conecte <b>mais de 60 agentes</b>, entre eles WorkBuddy, Doubao Work, Qwen Work, Codex e Claude Code, com um único comando da CLI ou por configuração manual. Acompanhe o consumo e o custo de cada agente.</p>
+<p>Alguns grupos de GPT garantem uma <b>taxa diária de acertos de cache de até 85%</b> para solicitações elegíveis. Se a meta não for atingida, a diferença é creditada automaticamente.</p>
+<p>Uma única recarga a partir de US$ 20 libera o <b>Claude Start (0,085×)</b>. A partir de US$ 50 em uma recarga, você libera o <b>GPT Start (0,015×)</b>. O bônus varia conforme o valor e chega a 15%. Recargas elegíveis com criptomoedas rendem mais 3%, até o total de 18%.<br>Por tempo limitado, <a href="https://folkbench.com/go/modelpure?source=readme_pt">cadastre-se</a> e receba US$ 0,25 em créditos. Se um amigo se cadastrar pelo seu convite, cada um de vocês poderá receber créditos equivalentes a 8% do valor pago pelo amigo.</p>
+<p>Você pode solicitar o reembolso do saldo pago ainda não utilizado em até <b>24 horas</b> após uma recarga elegível. A taxa é de 5,5% (mínimo de US$ 0,80). Em geral, recargas com stablecoins não são reembolsáveis.</p>
+</td>
+</tr>
 </table>
 
 Interesse em patrocinar? Visite [Cadastre seu serviço](https://folkbench.com/pt/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=pt-sponsors) para conhecer o plano avançado e os espaços de patrocínio no README (publicados após revisão).

@@ -42,6 +42,16 @@ These providers help fund Folkbench's daily testing and operations. Descriptions
 <p>CheapAI adjusts its <b>dynamic price multiplier</b> in real time based on available capacity in its account pool. For GPT, the multiplier can fall as low as 0.06×. The aim is to cut costs per call while keeping the service available.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_en"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_en"><b>Modelpure</b></a> gives developers and businesses worldwide access to <b>200+ models</b>, with new releases added regularly. Choose from 48 language models (GPT, Claude, Gemini, DeepSeek and others), 71 image models (including GPT Image, Nano Banana, Wan and Seedream) and 86 video models (including Seedance, Kling, Wan and MiniMax).</p>
+<p>Use the CLI for one-command setup or configure tools manually. Connect <b>60+ agents</b> including WorkBuddy, Doubao Work, Qwen Work, Codex and Claude Code, and track usage and costs per agent.</p>
+<p>Select GPT groups guarantee a <b>daily cache hit rate of up to 85%</b> for eligible requests. Modelpure automatically credits the difference if the rate falls short.</p>
+<p>A single top-up of US$20 or more unlocks <b>Claude Start (0.085×)</b>. At US$50 or more, you unlock <b>GPT Start (0.015×)</b>. Tiered bonuses reach 15%, plus an extra 3% on eligible crypto top-ups, for up to 18% in total.<br>For a limited time, <a href="https://folkbench.com/go/modelpure?source=readme_en">sign up</a> for US$0.25 in credit. When a friend joins through your referral, you can each earn credits worth 8% of what your friend pays.</p>
+<p>You can request a refund of unused paid credit within <b>24 hours</b> of an eligible top-up. A 5.5% fee applies (US$0.80 minimum). Stablecoin top-ups are generally nonrefundable.</p>
+</td>
+</tr>
 </table>
 
 Interested in sponsoring? Visit [Vendor Join](https://folkbench.com/en/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=en-sponsors) to learn about the Advanced plan and README sponsorship slots (published after review).

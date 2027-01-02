@@ -42,6 +42,16 @@ Các nhà cung cấp dưới đây góp phần duy trì hoạt động đo lư�
 <p>Hệ thống tự động điều chỉnh <b>hệ số giá</b> theo thời gian thực dựa trên dung lượng còn trống của nhóm tài khoản. Hệ số áp dụng cho GPT có thể giảm xuống còn 0,06×. Mục tiêu là giảm chi phí mỗi lần gọi API và cố gắng duy trì độ sẵn sàng của dịch vụ.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_vi"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_vi"><b>Modelpure</b></a> cung cấp <b>hơn 200 mô hình</b> cho các nhà phát triển và doanh nghiệp trên toàn thế giới, đồng thời thường xuyên bổ sung mô hình mới. Bạn có thể chọn trong số 48 mô hình ngôn ngữ như GPT, Claude, Gemini và DeepSeek, 71 mô hình tạo ảnh như GPT Image, Nano Banana, Wan và Seedream, cùng 86 mô hình tạo video như Seedance, Kling, Wan và MiniMax.</p>
+<p>Kết nối <b>hơn 60 tác nhân AI</b> như WorkBuddy, Doubao Work, Qwen Work, Codex và Claude Code bằng một lệnh CLI hoặc cấu hình thủ công. Bạn có thể theo dõi mức sử dụng và chi phí của từng tác nhân.</p>
+<p>Một số nhóm GPT bảo đảm <b>tỷ lệ trúng bộ nhớ đệm hằng ngày lên tới 85%</b> cho các yêu cầu đủ điều kiện. Nếu tỷ lệ thực tế thấp hơn mục tiêu, Modelpure tự động bù phần chênh lệch.</p>
+<p>Nạp một lần từ 20 USD để mở khóa <b>Claude Start (0,085×)</b> hoặc từ 50 USD để mở khóa <b>GPT Start (0,015×)</b>. Mức thưởng theo bậc nạp lên tới 15%. Giao dịch nạp bằng tiền mã hóa đủ điều kiện được cộng thêm 3%, nâng tổng mức thưởng lên tối đa 18%.<br>Trong thời gian khuyến mãi, <a href="https://folkbench.com/go/modelpure?source=readme_vi">đăng ký</a> để nhận 0,25 USD tín dụng. Khi bạn bè đăng ký qua lời mời của bạn, mỗi người có thể nhận tín dụng bằng 8% số tiền người được mời thực trả.</p>
+<p>Với giao dịch đủ điều kiện, bạn có thể yêu cầu hoàn phần tiền đã nạp nhưng chưa sử dụng trong vòng <b>24 giờ</b> sau khi nạp. Phí hoàn tiền là 5,5% (tối thiểu 0,80 USD). Các khoản nạp bằng stablecoin thường không được hoàn lại.</p>
+</td>
+</tr>
 </table>
 
 Quan tâm đến tài trợ? Xem [Đăng ký dịch vụ](https://folkbench.com/vi/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=vi-sponsors) để tìm hiểu gói nâng cao và vị trí tài trợ trên README (hiển thị sau khi duyệt).

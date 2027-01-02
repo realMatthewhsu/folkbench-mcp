@@ -42,6 +42,16 @@ Estos proveedores apoyan las mediciones diarias y la operación de Folkbench. La
 <p>El <b>multiplicador dinámico</b> se ajusta automáticamente según la capacidad disponible en tiempo real en el conjunto de cuentas. Para GPT puede bajar hasta 0,06× con el objetivo de reducir el costo por solicitud y mantener la disponibilidad del servicio.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_es"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_es"><b>Modelpure</b></a> ofrece <b>más de 200 modelos</b> a desarrolladores y empresas de todo el mundo y añade novedades con frecuencia. Hay 48 modelos de lenguaje como GPT, Claude, Gemini y DeepSeek, 71 de imagen como GPT Image, Nano Banana, Wan y Seedream, y 86 de video como Seedance, Kling, Wan y MiniMax.</p>
+<p>Conecta <b>más de 60 agentes</b>, entre ellos WorkBuddy, Doubao Work, Qwen Work, Codex y Claude Code, con un solo comando de la CLI o mediante configuración manual. Consulta el consumo y el costo de cada agente por separado.</p>
+<p>Algunos grupos de GPT garantizan una <b>tasa diaria de aciertos de caché de hasta el 85 %</b> para las solicitudes que cumplan los requisitos. Si no se alcanza la meta, se acredita la diferencia automáticamente.</p>
+<p>Una sola recarga de al menos US$20 desbloquea <b>Claude Start (0,085×)</b>. A partir de US$50 en una recarga se desbloquea <b>GPT Start (0,015×)</b>. Recibe hasta un 15 % adicional según el monto y un 3 % extra en recargas elegibles con criptomonedas, hasta un 18 % en total.<br>Por tiempo limitado, <a href="https://folkbench.com/go/modelpure?source=readme_es">regístrate</a> y recibe US$0,25 en crédito. Si un amigo se registra con tu invitación, cada uno puede recibir un crédito equivalente al 8 % de lo que pague tu amigo.</p>
+<p>Puedes solicitar el reembolso del saldo pagado sin usar dentro de las <b>24 horas</b> posteriores a una recarga elegible. Se cobra una comisión del 5,5 % (mínimo US$0,80). Por lo general, las recargas con monedas estables no son reembolsables.</p>
+</td>
+</tr>
 </table>
 
 ¿Quieres patrocinar un espacio en el README? Revisa el plan avanzado en [Registra tu servicio](https://folkbench.com/es/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=es-sponsors) (se publica tras revisión).

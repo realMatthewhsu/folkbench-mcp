@@ -42,6 +42,16 @@
 <p><b>動態費率機制</b>會依帳號池的即時可用容量自動調整價格，GPT 的計費倍率最低可降至 0.06 倍，在降低呼叫成本的同時盡量維持服務可用率。</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_zh-hant"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_zh-hant"><b>Modelpure</b></a> 為全球開發者與企業提供 <b>200 多款模型</b>，並持續加入新款。48 款語言模型包括 GPT、Claude、Gemini 和 DeepSeek，71 款圖片模型包括 GPT Image、Nano Banana、Wan 和 Seedream，86 款影片模型包括 Seedance、Kling、Wan 和 MiniMax。</p>
+<p>可透過 CLI 一鍵設定或手動串接 WorkBuddy、豆包工作、千問辦公、Codex、Claude Code 等 <b>60 多款 AI 助理</b>，並在控制台分別查看各助理的用量與費用。</p>
+<p>指定 GPT 群組為符合條件的請求提供<b>最高 85% 的每日快取命中率保障</b>。未達標時，系統會自動補回差額。</p>
+<p>單筆儲值滿 US$20 可解鎖 <b>Claude Start（0.085×）</b>，滿 US$50 可解鎖 <b>GPT Start（0.015×）</b>。依儲值級距最高加贈 15%，符合條件的加密貨幣儲值再加贈 3%，合計最高 18%。<br>限時<a href="https://folkbench.com/go/modelpure?source=readme_zh-hant">註冊</a>贈 US$0.25 額度。邀請好友註冊後，雙方各可獲得相當於好友實付金額 8% 的額度。</p>
+<p>符合條件的儲值可在 <b>24 小時內</b>申請退還未使用的本金，手續費為 5.5%（最低 US$0.80）。穩定幣儲值通常無法退款。</p>
+</td>
+</tr>
 </table>
 
 想合作展示贊助位？前往[站長進駐](https://folkbench.com/zh-Hant/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=zh-hant-sponsors)了解進階方案或單獨贊助方案（審核通過後上線）。

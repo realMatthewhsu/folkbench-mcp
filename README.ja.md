@@ -42,6 +42,16 @@
 <p><b>変動料金制</b>を採用し、アカウントプールの空き状況に応じて料金をリアルタイムで自動調整します。GPT の料金倍率は最低 0.06 倍まで下がることがあり、サービスの可用性をできる限り維持しながら API の利用コストを抑えることを目指しています。</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_ja"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_ja"><b>Modelpure</b></a> は世界中の開発者や企業向けに <b>200 以上のモデル</b>を提供し、新しいモデルも随時追加しています。GPT、Claude、Gemini、DeepSeek などの言語モデル 48 種、GPT Image、Nano Banana、Wan、Seedream などの画像モデル 71 種、Seedance、Kling、Wan、MiniMax などの動画モデル 86 種を利用できます。</p>
+<p>WorkBuddy、Doubao Work、Qwen Work、Codex、Claude Code など <b>60 以上のエージェント</b>に対応。CLI のコマンド 1 つで設定でき、手動設定も可能です。使用量と料金はエージェントごとに確認できます。</p>
+<p>一部の GPT グループでは、対象リクエストの<b>日次キャッシュヒット率を最大 85% まで保証</b>します。目標を下回ると、差額が自動で補填されます。</p>
+<p>1 回のチャージ額が US$20 以上で <b>Claude Start（0.085 倍）</b>、US$50 以上で <b>GPT Start（0.015 倍）</b>が利用できます。金額に応じて最大 15% のボーナスが付き、対象の暗号資産でのチャージならさらに 3% が加わり、合計で最大 18% になります。<br>期間限定で<a href="https://folkbench.com/go/modelpure?source=readme_ja">新規登録</a>時に US$0.25 分のクレジットを進呈。紹介した友人が登録すると、友人の実際の支払額の 8% 相当を双方がクレジットで受け取れます。</p>
+<p>対象のチャージは <b>24 時間以内</b>に未使用の有料残高の返金を申請できます。手数料は 5.5%（最低 US$0.80）です。ステーブルコインでのチャージは原則として返金対象外です。</p>
+</td>
+</tr>
 </table>
 
 スポンサー掲載をご希望の方は、[サービス登録](https://folkbench.com/ja/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=ja-sponsors)から上位プランまたは単独スポンサー枠をご確認ください（審査後に掲載されます）。

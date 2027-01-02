@@ -42,6 +42,16 @@ Ces fournisseurs financent en partie les mesures quotidiennes et l’exploitatio
 <p>Le <b>coefficient tarifaire dynamique</b> s’ajuste automatiquement en fonction de la capacité disponible en temps réel dans le groupe de comptes. Pour GPT, il peut descendre à 0,06× afin de réduire le coût des appels tout en préservant autant que possible la disponibilité du service.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_fr"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_fr"><b>Modelpure</b></a> propose <b>plus de 200 modèles</b> aux développeurs et aux entreprises du monde entier et enrichit régulièrement son catalogue. Il comprend 48 modèles de langage dont GPT, Claude, Gemini et DeepSeek, 71 modèles d’image dont GPT Image, Nano Banana, Wan et Seedream, et 86 modèles vidéo dont Seedance, Kling, Wan et MiniMax.</p>
+<p>Connectez <b>plus de 60 agents</b>, dont WorkBuddy, Doubao Work, Qwen Work, Codex et Claude Code, en une commande via la CLI ou par configuration manuelle. Suivez la consommation et les coûts de chaque agent.</p>
+<p>Pour les requêtes éligibles, certains groupes GPT garantissent un <b>taux quotidien de succès du cache allant jusqu’à 85 %</b>. Si l’objectif n’est pas atteint, Modelpure crédite automatiquement la différence.</p>
+<p>Une recharge d’au moins 20 $ US en une fois donne accès à <b>Claude Start (0,085×)</b>. Une recharge d’au moins 50 $ US débloque <b>GPT Start (0,015×)</b>. Le bonus peut atteindre 15 % selon le montant. Les recharges en cryptomonnaies éligibles donnent droit à 3 % supplémentaires, soit jusqu’à 18 % au total.<br>Pour une durée limitée, <a href="https://folkbench.com/go/modelpure?source=readme_fr">inscrivez-vous</a> et recevez 0,25 $ US de crédit. Si un ami s’inscrit sur votre invitation, vous pouvez recevoir chacun un crédit de 8 % du montant effectivement payé par votre ami.</p>
+<p>Vous pouvez demander le remboursement du solde payé et inutilisé dans les <b>24 heures</b> suivant une recharge éligible. Les frais sont de 5,5 % (minimum 0,80 $ US). Les recharges en stablecoins sont généralement exclues.</p>
+</td>
+</tr>
 </table>
 
 Intéressé par un sponsoring ? Consultez [Enregistrer votre service](https://folkbench.com/fr/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=fr-sponsors) pour découvrir le forfait avancé et les emplacements sponsors dans le README (publiés après vérification).

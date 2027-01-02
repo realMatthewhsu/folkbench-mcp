@@ -42,6 +42,16 @@ Penyedia berikut turut mendukung pengujian harian dan operasional Folkbench. Des
 <p>Dengan <b>tarif dinamis</b>, sistem otomatis menyesuaikan pengali harga berdasarkan kapasitas yang tersedia di kumpulan akun secara real time. Pengali untuk GPT bisa turun hingga 0,06×. Tujuannya adalah menekan biaya per panggilan sekaligus menjaga ketersediaan layanan.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_id"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_id"><b>Modelpure</b></a> menyediakan <b>lebih dari 200 model</b> untuk pengembang dan perusahaan di seluruh dunia serta rutin menambahkan model baru. Pilih dari 48 model bahasa seperti GPT, Claude, Gemini, dan DeepSeek, 71 model gambar seperti GPT Image, Nano Banana, Wan, dan Seedream, serta 86 model video seperti Seedance, Kling, Wan, dan MiniMax.</p>
+<p>Hubungkan <b>lebih dari 60 agen</b> termasuk WorkBuddy, Doubao Work, Qwen Work, Codex, dan Claude Code dengan satu perintah CLI atau konfigurasi manual. Pantau penggunaan dan biaya tiap agen secara terpisah.</p>
+<p>Grup GPT tertentu menjamin <b>rasio cache hit harian hingga 85%</b> untuk permintaan yang memenuhi syarat. Jika target tidak tercapai, Modelpure otomatis mengembalikan selisih biaya ke saldo Anda.</p>
+<p>Isi saldo dalam satu transaksi minimal US$20 untuk membuka <b>Claude Start (0,085×)</b> atau minimal US$50 untuk membuka <b>GPT Start (0,015×)</b>. Bonus bertingkat mencapai 15% sesuai nominal isi saldo. Pembayaran dengan kripto yang memenuhi syarat mendapat tambahan 3%, sehingga total bonus bisa mencapai 18%.<br>Selama masa promo, <a href="https://folkbench.com/go/modelpure?source=readme_id">daftar</a> untuk mendapatkan kredit US$0,25. Jika teman mendaftar lewat undangan Anda, Anda berdua masing-masing bisa mendapatkan kredit senilai 8% dari jumlah yang dibayarkan teman tersebut.</p>
+<p>Untuk isi saldo yang memenuhi syarat, Anda dapat mengajukan pengembalian dana atas saldo berbayar yang belum digunakan dalam <b>24 jam</b> sejak transaksi. Biayanya 5,5% (minimal US$0,80). Isi saldo dengan stablecoin umumnya tidak dapat dikembalikan.</p>
+</td>
+</tr>
 </table>
 
 Tertarik menjadi sponsor? Kunjungi [Daftarkan layanan Anda](https://folkbench.com/id/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=id-sponsors) untuk info paket lanjutan dan slot sponsor README (diterbitkan setelah ditinjau).

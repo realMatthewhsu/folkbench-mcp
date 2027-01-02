@@ -42,6 +42,16 @@ Diese Anbieter unterstützen die täglichen Messungen und den Betrieb von Folkbe
 <p>Der <b>dynamische Preisfaktor</b> passt sich automatisch in Echtzeit an die freie Kapazität im Kontenpool an. Bei GPT kann er auf 0,06× sinken. Ziel ist es, die Kosten pro Aufruf zu senken und die Verfügbarkeit des Dienstes möglichst zu erhalten.</p>
 </td>
 </tr>
+<tr>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_de"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_de"><b>Modelpure</b></a> bietet Entwicklern und Unternehmen weltweit <b>über 200 Modelle</b> und erweitert das Angebot laufend. Zur Auswahl stehen 48 Sprachmodelle wie GPT, Claude, Gemini und DeepSeek, 71 Bildmodelle wie GPT Image, Nano Banana, Wan und Seedream sowie 86 Videomodelle wie Seedance, Kling, Wan und MiniMax.</p>
+<p>Verbinde <b>über 60 Agenten</b> wie WorkBuddy, Doubao Work, Qwen Work, Codex und Claude Code per CLI-Befehl oder richte sie manuell ein. Verbrauch und Kosten siehst du für jeden Agenten einzeln.</p>
+<p>Für berechtigte Anfragen garantieren ausgewählte GPT-Gruppen eine <b>tägliche Cache-Trefferquote von bis zu 85 %</b>. Wird das Ziel verfehlt, schreibt Modelpure die Differenz automatisch gut.</p>
+<p>Eine einzelne Aufladung ab 20 US$ schaltet <b>Claude Start (0,085×)</b> frei, ab 50 US$ auch <b>GPT Start (0,015×)</b>. Je nach Betrag gibt es bis zu 15 % Bonus. Bei berechtigten Krypto-Aufladungen kommen 3 % hinzu, insgesamt bis zu 18 %.<br>Für kurze Zeit erhältst du bei der <a href="https://folkbench.com/go/modelpure?source=readme_de">Registrierung</a> 0,25 US$ Startguthaben. Meldet sich jemand über deine Einladung an, könnt ihr beide jeweils 8 % des tatsächlich gezahlten Betrags der eingeladenen Person als Guthaben erhalten.</p>
+<p>Bei berechtigten Aufladungen kannst du innerhalb von <b>24 Stunden</b> die Erstattung des ungenutzten, bezahlten Guthabens beantragen. Die Gebühr beträgt 5,5 % (mindestens 0,80 US$). Aufladungen mit Stablecoins sind in der Regel ausgeschlossen.</p>
+</td>
+</tr>
 </table>
 
 Interesse an einem Sponsoring? Auf [Dienst registrieren](https://folkbench.com/de/vendor-join?utm_source=github&utm_medium=readme&utm_campaign=folkbench-mcp&utm_content=de-sponsors) findest du alle Details zum erweiterten Tarif und zu README-Sponsorenplätzen (Veröffentlichung nach Prüfung).
