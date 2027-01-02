@@ -26,7 +26,7 @@
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_ko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
-<p><a href="https://folkbench.com/go/modelflare?source=readme_ko"><b>Modelflare</b></a>는 미국 등록 법인 Havenbyte LLC가 운영하는 AI 게이트웨이로, GPT·Claude·Gemini·Grok과 이미지·동영상 생성 모델을 포함해 80개 이상의 모델을 단일 플랫폼에서 제공합니다. 글로벌 파트너십과 기업 문의를 환영합니다.</p>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_ko"><b>Modelflare</b></a>는 미국 등록 법인 Havenbyte LLC가 운영하는 AI 게이트웨이로, GPT·Claude·Gemini·Grok과 이미지·동영상 생성 모델을 포함해 200개 이상의 모델을 단일 플랫폼에서 제공합니다. 글로벌 파트너십과 기업 문의를 환영합니다. 인보이스 발급도 가능합니다.</p>
 <p><b>캐시 적중률 보장</b>: 일부 OpenAI Price Priority·Stable·Premium 그룹은 그룹별로 일일 65%·75%·85% 캐시 적중률을 보장합니다. 조건을 충족한 요청이 목표치에 미달하면 차액이 크레딧으로 자동 보전되며, 정산 후 사용량 대시보드에서 확인할 수 있습니다.</p>
 <p><b>특별 요금</b>: 단일 US$20 충전 시 0.015× GPT 특별 그룹, US$50 충전 시 0.1× Claude 특별 그룹이 열립니다. <a href="https://folkbench.com/go/modelflare?source=readme_ko">전용 링크</a>로 가입하면 US$0.25 체험 크레딧을 받을 수 있습니다.</p>
 </td>

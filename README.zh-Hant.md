@@ -26,7 +26,7 @@
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelflare?source=readme_zh-hant"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/modelflare-light.png" width="140" alt="Modelflare"></picture></a></td>
 <td>
-<p><a href="https://folkbench.com/go/modelflare?source=readme_zh-hant"><b>Modelflare</b></a> 由美國註冊公司 Havenbyte LLC 營運，單一平台涵蓋 80+ 模型，包含 GPT、Claude、Gemini、Grok 與圖片、影片生成模型，歡迎全球商業夥伴與企業洽談合作。</p>
+<p><a href="https://folkbench.com/go/modelflare?source=readme_zh-hant"><b>Modelflare</b></a> 由美國註冊公司 Havenbyte LLC 營運，單一平台涵蓋 200+ 模型，包含 GPT、Claude、Gemini、Grok 與圖片、影片生成模型，歡迎全球商業夥伴與企業洽談合作。可開立發票。</p>
 <p><b>快取命中率保障</b>：部分 OpenAI 價格優先、穩定與進階分組分別承諾 65%、75%、85% 的每日快取命中率。符合條件的請求若未達標，平台會按差額自動補償，結算後可在用量面板查看明細。</p>
 <p><b>特惠分組</b>：單筆儲值 US$20 解鎖 0.015 倍費率 GPT 特惠分組，單筆儲值 US$50 解鎖 0.1 倍費率 Claude 特惠分組。透過<a href="https://folkbench.com/go/modelflare?source=readme_zh-hant">專屬連結註冊</a>另贈 US$0.25 體驗額度。</p>
 </td>
