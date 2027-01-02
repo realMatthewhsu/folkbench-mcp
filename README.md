@@ -33,7 +33,7 @@
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="智流 FluxLane"></picture></a></td>
-<td><a href="https://folkbench.com/go/fluxlane?source=readme"><b>智流 FluxLane</b></a><br>面向开发者与团队的 AI API 网关，支持 GPT、Claude、Gemini、DeepSeek 与 GLM，提供策略路由、多线路容灾及模型能力检测报告，支持企业与高校签合同、对公转账及开票。部分线路低至 0.1 倍，新用户可领 US$2 体验额度。</td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme"><b>智流 FluxLane</b></a><br>面向开发者与团队的 AI API 网关，支持 GPT、Claude、Gemini、DeepSeek 与 GLM，提供策略路由、多线路容灾及模型能力检测报告，支持企业与高校签合同、对公转账及开票。部分线路低至 0.1 倍，新用户可领 ¥2 体验额度。</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
@@ -43,7 +43,7 @@
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-light.png" width="140" alt="Modelpure"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelpure?source=readme"><b>Modelpure</b></a> 面向全球开发者及企业，提供200+模型选择，支持GPT、Claude、Gemini、DeepSeek等48项语言模型，gpt-image、nano-banana、wan、seedream等71项图片模型，seedance、kling、wan、MiniMax等86项视频模型，模型覆盖广，热门模型持续上新。</p>
 <p><b>Agent 生态：</b> 站内提供包含一键式agent接入cli等多种接入方式，快速支持WorkBuddy、豆包工作、千问办公、codex、Claude code 等60+主流agent ，支持按 Agent 独立分析用量与成本。让用户在熟悉的工具中接入使用更好的模型。</p>

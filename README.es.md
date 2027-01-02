@@ -33,7 +33,7 @@ Estos proveedores apoyan las mediciones diarias y la operación de Folkbench. La
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
-<td><a href="https://folkbench.com/go/fluxlane?source=readme_es"><b>FluxLane</b></a><br>Pasarela de API para desarrolladores y equipos que usan GPT, Claude, Gemini, DeepSeek y GLM, con enrutamiento por políticas, respaldo multirruta e informes de evaluación. Empresas y universidades en China pueden solicitar contratos, facturas y transferencias bancarias. Tarifas desde 0,1× y US$2 de prueba para nuevos usuarios.</td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme_es"><b>FluxLane</b></a><br>Pasarela de API para desarrolladores y equipos que usan GPT, Claude, Gemini, DeepSeek y GLM, con enrutamiento por políticas, respaldo multirruta e informes de evaluación. Empresas y universidades en China pueden solicitar contratos, facturas y transferencias bancarias. Tarifas desde 0,1× y CN¥2 de prueba para nuevos usuarios.</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
@@ -43,7 +43,7 @@ Estos proveedores apoyan las mediciones diarias y la operación de Folkbench. La
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_es"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-light.png" width="140" alt="Modelpure"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelpure?source=readme_es"><b>Modelpure</b></a> ofrece a desarrolladores y empresas de todo el mundo más de 200 modelos, entre ellos 48 de lenguaje como GPT, Claude, Gemini y DeepSeek, 71 de imagen como gpt-image, nano-banana, wan y seedream y 86 de video como seedance, kling, wan y MiniMax. El amplio catálogo se actualiza continuamente con modelos populares.</p>
 <p><b>Ecosistema de agentes</b> · Hay varias formas de conexión, incluida una CLI para integrar agentes con un clic. Conecta rápidamente más de 60 agentes populares como WorkBuddy, Doubao Work, Qwen Work, Codex y Claude Code, y analiza el consumo y los costos de cada uno por separado. Usa mejores modelos en las herramientas que ya conoces.</p>

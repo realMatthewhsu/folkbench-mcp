@@ -33,7 +33,7 @@
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
-<td><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><b>FluxLane</b></a><br>API-шлюз для команд, работающих с GPT, Claude, Gemini, DeepSeek и GLM, с правилами маршрутизации, резервными каналами и отчётами об испытаниях моделей. Для компаний и вузов Китая доступны договоры, счета и безналичная оплата. Коэффициенты от 0,1, новым пользователям предлагается US$2 для пробы.</td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme_ru"><b>FluxLane</b></a><br>API-шлюз для команд, работающих с GPT, Claude, Gemini, DeepSeek и GLM, с правилами маршрутизации, резервными каналами и отчётами об испытаниях моделей. Для компаний и вузов Китая доступны договоры, счета и безналичная оплата. Коэффициенты от 0,1, новым пользователям предлагается CN¥2 для пробы.</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
@@ -43,7 +43,7 @@
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_ru"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_ru"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-light.png" width="140" alt="Modelpure"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelpure?source=readme_ru"><b>Modelpure</b></a> предлагает разработчикам и компаниям по всему миру более 200 моделей на выбор. В каталоге 48 языковых моделей, включая GPT, Claude, Gemini и DeepSeek, 71 модель для работы с изображениями, включая gpt-image, nano-banana, wan и seedream, и 86 видеомоделей, включая seedance, kling, wan и MiniMax. Широкий ассортимент регулярно пополняется популярными новинками.</p>
 <p><b>Экосистема агентов</b> · Среди способов подключения есть CLI для настройки агентов в один клик. Можно быстро подключить более 60 популярных агентов, включая WorkBuddy, Doubao Work, Qwen Work, Codex и Claude Code, и анализировать объём использования и расходы по каждому агенту отдельно. Используйте более совершенные модели в привычных инструментах.</p>

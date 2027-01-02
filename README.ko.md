@@ -33,7 +33,7 @@
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/fluxlane?source=readme_ko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/fluxlane-light.png" width="140" alt="FluxLane"></picture></a></td>
-<td><a href="https://folkbench.com/go/fluxlane?source=readme_ko"><b>FluxLane</b></a><br>GPT·Claude·Gemini·DeepSeek·GLM을 쓰는 개발자와 팀을 위한 AI API 게이트웨이입니다. 정책 라우팅, 다중 경로 장애 전환, 모델 검사 보고서를 제공하며, 중국 기업과 대학은 계약·청구서·계좌 이체도 요청할 수 있습니다. 최저 0.1× 배수, 신규 가입 시 US$2 체험 크레딧 제공.</td>
+<td><a href="https://folkbench.com/go/fluxlane?source=readme_ko"><b>FluxLane</b></a><br>GPT·Claude·Gemini·DeepSeek·GLM을 쓰는 개발자와 팀을 위한 AI API 게이트웨이입니다. 정책 라우팅, 다중 경로 장애 전환, 모델 검사 보고서를 제공하며, 중국 기업과 대학은 계약·청구서·계좌 이체도 요청할 수 있습니다. 최저 0.1× 배수, 신규 가입 시 CN¥2 체험 크레딧 제공.</td>
 </tr>
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/cheapai?source=readme_ko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@3092fb97d56d7997acd6dbea0e9ad03e98deade9/docs/images/sponsors/cheapai-light.png" width="140" alt="CheapAI"></picture></a></td>
@@ -43,7 +43,7 @@
 </td>
 </tr>
 <tr>
-<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_ko"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
+<td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_ko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-dark.png"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@15b07c2f647c4b3df89179130bce9f82c671f89a/docs/images/sponsors/modelpure-light.png" width="140" alt="Modelpure"></picture></a></td>
 <td>
 <p><a href="https://folkbench.com/go/modelpure?source=readme_ko"><b>Modelpure</b></a>는 전 세계 개발자와 기업에 200개 이상의 모델을 제공합니다. GPT, Claude, Gemini, DeepSeek 등 언어 모델 48종, gpt-image, nano-banana, wan, seedream 등 이미지 모델 71종, seedance, kling, wan, MiniMax 등 동영상 모델 86종을 폭넓게 지원하며 인기 모델을 꾸준히 추가합니다.</p>
 <p><b>에이전트 생태계</b> · 클릭 한 번으로 에이전트를 연결하는 CLI 등 다양한 연동 방식을 제공합니다. WorkBuddy, Doubao Work, Qwen Work, Codex, Claude Code 등 주요 에이전트 60개 이상을 빠르게 연결하고 에이전트별 사용량과 비용을 따로 분석할 수 있습니다. 익숙한 도구에서 더 나은 모델을 사용할 수 있습니다.</p>
