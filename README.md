@@ -45,11 +45,11 @@
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
 <td>
-<p><a href="https://folkbench.com/go/modelpure?source=readme"><b>Modelpure</b></a> 为全球开发者和企业提供 <b>200+ 款模型</b>，并持续上新。48 款语言模型涵盖 GPT、Claude、Gemini、DeepSeek 等系列，71 款图片模型包括 GPT Image、Nano Banana、Wan、Seedream 等，86 款视频模型包括 Seedance、Kling、Wan、MiniMax 等。</p>
-<p>可通过 CLI 一键配置或手动接入 WorkBuddy、豆包工作、千问办公、Codex、Claude Code 等 <b>60+ 款 Agent</b>，并在控制台分别查看每款 Agent 的用量和费用。</p>
-<p>指定 GPT 分组为符合条件的请求提供<b>最高 85% 的每日缓存命中率保障</b>。未达标时，系统自动补回差额。</p>
-<p>单笔充值满 US$20 解锁 <b>Claude Start（0.085×）</b>，满 US$50 解锁 <b>GPT Start（0.015×）</b>。阶梯充值最高赠 15%，符合条件的加密货币充值额外赠 3%，合计最高赠 18%。<br>活动期间<a href="https://folkbench.com/go/modelpure?source=readme">注册</a>即赠 US$0.25 额度。邀请好友注册后，双方各可获得相当于好友实付金额 8% 的赠额。</p>
-<p>符合条件的充值可在 <b>24 小时内</b>申请退还未使用的本金，手续费为 5.5%（最低 US$0.80）。稳定币充值通常不可退。</p>
+<p><a href="https://folkbench.com/go/modelpure?source=readme"><b>Modelpure</b></a> 面向全球开发者及企业，提供200+模型选择，支持GPT、Claude、Gemini、DeepSeek等48项语言模型，gpt-image、nano-banana、wan、seedream等71项图片模型，seedance、kling、wan、MiniMax等86项视频模型，模型覆盖广，热门模型持续上新。</p>
+<p><b>Agent 生态：</b> 站内提供包含一键式agent接入cli等多种接入方式，快速支持WorkBuddy、豆包工作、千问办公、codex、Claude code 等60+主流agent ，支持按 Agent 独立分析用量与成本。让用户在熟悉的工具中接入使用更好的模型。</p>
+<p><b>缓存保障：</b> GPT 指定分组提供最高 85% 的每日缓存命中率保障，未达标部分自动补偿。</p>
+<p><b>充值保障：</b> 支持24小时无理由退款，<a href="https://folkbench.com/go/modelpure?source=readme">限时注册即赠 US$0.25 额度</a>，邀请好友注册双方可得实付金额 8% 赠额。</p>
+<p><b>模型特惠：</b>单笔充值满 US$20 解锁 0.085 倍率 Claude 分组，满 US$50 解锁 0.015 倍率 GPT 分组。阶梯充值最高赠送 15%，加密货币充值额外赠送 3%，叠加最高赠送 18%</p>
 </td>
 </tr>
 </table>

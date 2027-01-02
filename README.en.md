@@ -45,11 +45,11 @@ These providers help fund Folkbench's daily testing and operations. Descriptions
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_en"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
 <td>
-<p><a href="https://folkbench.com/go/modelpure?source=readme_en"><b>Modelpure</b></a> gives developers and businesses worldwide access to <b>200+ models</b>, with new releases added regularly. Choose from 48 language models (GPT, Claude, Gemini, DeepSeek and others), 71 image models (including GPT Image, Nano Banana, Wan and Seedream) and 86 video models (including Seedance, Kling, Wan and MiniMax).</p>
-<p>Use the CLI for one-command setup or configure tools manually. Connect <b>60+ agents</b> including WorkBuddy, Doubao Work, Qwen Work, Codex and Claude Code, and track usage and costs per agent.</p>
-<p>Select GPT groups guarantee a <b>daily cache hit rate of up to 85%</b> for eligible requests. Modelpure automatically credits the difference if the rate falls short.</p>
-<p>A single top-up of US$20 or more unlocks <b>Claude Start (0.085×)</b>. At US$50 or more, you unlock <b>GPT Start (0.015×)</b>. Tiered bonuses reach 15%, plus an extra 3% on eligible crypto top-ups, for up to 18% in total.<br>For a limited time, <a href="https://folkbench.com/go/modelpure?source=readme_en">sign up</a> for US$0.25 in credit. When a friend joins through your referral, you can each earn credits worth 8% of what your friend pays.</p>
-<p>You can request a refund of unused paid credit within <b>24 hours</b> of an eligible top-up. A 5.5% fee applies (US$0.80 minimum). Stablecoin top-ups are generally nonrefundable.</p>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_en"><b>Modelpure</b></a> offers developers and businesses worldwide a choice of 200+ models, including 48 language models such as GPT, Claude, Gemini and DeepSeek, 71 image models such as gpt-image, nano-banana, wan and seedream, and 86 video models such as seedance, kling, wan and MiniMax. The broad selection keeps growing as popular new models become available.</p>
+<p><b>Agent ecosystem</b> · Modelpure offers several ways to connect, including a CLI for one-click agent setup. Quickly connect 60+ popular agents such as WorkBuddy, Doubao Work, Qwen Work, Codex and Claude Code, and analyze usage and costs separately for each agent. Use better models in the tools you already know.</p>
+<p><b>Cache guarantee</b> · Select GPT groups guarantee daily cache hit rates of up to 85%, with automatic compensation for any shortfall.</p>
+<p><b>Top-up guarantee</b> · Refunds are available within 24 hours, no reason required. <a href="https://folkbench.com/go/modelpure?source=readme_en">Sign up for US$0.25 in credit</a> for a limited time. Invite a friend to register and you can each receive bonus credit equal to 8% of the amount paid.</p>
+<p><b>Model deals</b> · A single top-up of at least US$20 unlocks the 0.085× Claude group, and at least US$50 unlocks the 0.015× GPT group. Tiered top-up bonuses reach 15%, with an extra 3% for crypto top-ups, for a combined bonus of up to 18%.</p>
 </td>
 </tr>
 </table>

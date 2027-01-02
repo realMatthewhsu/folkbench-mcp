@@ -45,11 +45,11 @@
 <tr>
 <td width="164" align="center"><a href="https://folkbench.com/go/modelpure?source=readme_ko"><img src="https://cdn.jsdelivr.net/gh/realMatthewhsu/folkbench-mcp@main/docs/images/sponsors/modelpure.png" width="26" height="26" align="middle" alt="Modelpure"></a>&nbsp;<b>Modelpure</b></td>
 <td>
-<p><a href="https://folkbench.com/go/modelpure?source=readme_ko"><b>Modelpure</b></a>는 전 세계 개발자와 기업에 <b>200개 이상의 모델</b>을 제공하고 새 모델을 꾸준히 추가합니다. GPT, Claude, Gemini, DeepSeek 등 언어 모델 48종, GPT Image, Nano Banana, Wan, Seedream 등 이미지 모델 71종, Seedance, Kling, Wan, MiniMax 등 동영상 모델 86종을 이용할 수 있습니다.</p>
-<p>WorkBuddy, Doubao Work, Qwen Work, Codex, Claude Code 등 <b>60개 이상의 에이전트</b>를 지원합니다. CLI 명령 하나로 설정하거나 직접 연동할 수 있으며, 에이전트별 사용량과 비용을 확인할 수 있습니다.</p>
-<p>일부 GPT 그룹은 조건을 충족하는 요청에 <b>최대 85%의 일일 캐시 적중률</b>을 보장합니다. 목표에 미달하면 차액을 자동으로 보상합니다.</p>
-<p>한 번에 US$20 이상 충전하면 <b>Claude Start(0.085배)</b>, US$50 이상 충전하면 <b>GPT Start(0.015배)</b>를 이용할 수 있습니다. 충전액에 따라 최대 15%를 추가로 지급하며, 대상 암호화폐로 충전하면 3%를 더해 최대 18%를 받을 수 있습니다.<br>기간 한정으로 <a href="https://folkbench.com/go/modelpure?source=readme_ko">신규 가입</a> 시 US$0.25의 크레딧을 드립니다. 초대한 친구가 가입하면 두 사람 모두 친구의 실결제액 중 8%에 해당하는 크레딧을 받을 수 있습니다.</p>
-<p>환불 대상인 경우 충전 후 <b>24시간 이내</b>에 미사용 유료 잔액의 환불을 신청할 수 있습니다. 수수료는 5.5%(최소 US$0.80)이며, 스테이블코인 충전은 원칙적으로 환불되지 않습니다.</p>
+<p><a href="https://folkbench.com/go/modelpure?source=readme_ko"><b>Modelpure</b></a>는 전 세계 개발자와 기업에 200개 이상의 모델을 제공합니다. GPT, Claude, Gemini, DeepSeek 등 언어 모델 48종, gpt-image, nano-banana, wan, seedream 등 이미지 모델 71종, seedance, kling, wan, MiniMax 등 동영상 모델 86종을 폭넓게 지원하며 인기 모델을 꾸준히 추가합니다.</p>
+<p><b>에이전트 생태계</b> · 클릭 한 번으로 에이전트를 연결하는 CLI 등 다양한 연동 방식을 제공합니다. WorkBuddy, Doubao Work, Qwen Work, Codex, Claude Code 등 주요 에이전트 60개 이상을 빠르게 연결하고 에이전트별 사용량과 비용을 따로 분석할 수 있습니다. 익숙한 도구에서 더 나은 모델을 사용할 수 있습니다.</p>
+<p><b>캐시 보장</b> · 지정된 GPT 그룹은 최대 85%의 일일 캐시 적중률을 보장하며 미달분을 자동으로 보상합니다.</p>
+<p><b>충전 보장</b> · 24시간 이내에는 사유를 밝히지 않아도 환불을 신청할 수 있습니다. 기간 한정으로 <a href="https://folkbench.com/go/modelpure?source=readme_ko">가입 즉시 US$0.25 크레딧을 지급합니다</a>. 초대한 친구가 가입하면 두 사람 모두 실결제 금액의 8%에 해당하는 보너스 크레딧을 받을 수 있습니다.</p>
+<p><b>모델 특별 혜택</b> · 한 번에 US$20 이상 충전하면 0.085배 요율의 Claude 그룹을, US$50 이상 충전하면 0.015배 요율의 GPT 그룹을 이용할 수 있습니다. 충전 금액에 따라 최대 15%의 보너스를 지급하며 암호화폐로 충전하면 3%를 더해 최대 18%를 지급합니다.</p>
 </td>
 </tr>
 </table>
